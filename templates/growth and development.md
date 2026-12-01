@@ -1,0 +1,24 @@
+# Growth and development
+
+## Define the age or stage
+- Name the age range and setting. Note when gestational or corrected age matters.
+- State whether the note covers routine surveillance or a specific concern.
+
+## Describe the expected trajectory
+- Explain which measurements to track and which chart or reference applies. Focus on change over time.
+- Group milestones by movement, language, social interaction, and learning or adaptive skills as relevant.
+- Describe normal variation and the next skills to watch for.
+
+## Assess a concern
+1. Ask what the caregiver or child has noticed, when it started, and how it affects daily life.
+2. Compare serial growth and skill acquisition. Note stalled progress or loss of an acquired skill.
+3. Check for factors that could affect what you observe, such as hearing, vision, feeding, or the language used in assessment.
+4. State when a focused examination, a standardized screen, or a referral is appropriate. Give the source for specific age cutoffs.
+
+## Plan follow-up and anticipatory guidance
+- Record what to discuss now, such as nutrition, sleep, safety, or caregiver support.
+- Identify what to recheck, when to reassess, and which findings warrant earlier review.
+- Link the relevant preventive guidance or referral pathway.
+
+## Sources
+- Record the growth reference, developmental resource, or local guideline and its version.

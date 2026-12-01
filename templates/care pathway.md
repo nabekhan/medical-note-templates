@@ -19,6 +19,7 @@
 - Specify which results or changes in status move the patient to a different branch.
 - Identify thresholds, time windows, and exceptions that come from the source.
 - Note where local resources or referral criteria change the next step.
+- For longitudinal care, use follow-up milestones as triggers. Include the checks and decisions due at each stage.
 
 ## Reassess and escalate
 - State what to reassess, when, and what shows the plan is working.

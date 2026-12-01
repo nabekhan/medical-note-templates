@@ -19,9 +19,11 @@
 ### Decision points
 - Identify the findings that split the differential into useful branches.
 - For each branch, state what moves up the differential and the next question, exam finding, or test.
+- When location drives the differential, identify the likely structure or site before listing causes.
 
 ### History
 - Ask about onset, evolution, associated symptoms, exposures, medications, and risk factors that change the ranking.
+- If an exposure could explain the presentation, relate tasks and exposure timing to when symptoms appear or improve.
 
 ### Physical examination
 - List targeted findings and key negatives. State what each adds to the differential.

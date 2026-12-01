@@ -21,6 +21,7 @@
 - Describe expected findings and meaningful abnormal patterns. Explain relevant mechanisms.
 - Give units and the applicable reference interval. Distinguish reference intervals, decision thresholds, and critical reporting values.
 - Describe high, low, or equivocal results and how a trend or paired test changes interpretation.
+- For imaging, check the view and technical quality first. Describe the review sequence, then name the finding, location, and any change from prior images.
 
 ## Limits and next steps
 - Explain common false positives and negatives, including effects of timing, technique, and pretest probability.

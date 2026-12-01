@@ -10,7 +10,7 @@
 ## Assess fit
 - Specify the conditions, symptoms, or goals for which the approach is used.
 - Describe patient preferences, access barriers, or clinical concerns that affect fit.
-- Explain when to adapt the therapy, use an alternative, or combine it with other care.
+- Explain when to adapt the therapy, use an alternative, or combine it with other care. If combined treatment is relevant, explain the role of each part.
 
 ## Describe the course
 ### Delivery

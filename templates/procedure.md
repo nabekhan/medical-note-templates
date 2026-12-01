@@ -8,6 +8,7 @@
 - Explain benefits, risks, alternatives, and consent.
 - Specify site, position, equipment, personnel, and any analgesia or anaesthesia.
 - Record safety checks that matter for this procedure, such as laterality, allergies, or relevant tests.
+- For an operation, note relevant preoperative risk, what needs optimization, and what would change or defer the plan.
 
 ## Perform
 1. Establish the field and identify landmarks.
@@ -19,6 +20,7 @@
 - For important complications, state the signs, immediate response, and when to stop or get help.
 
 ## Aftercare and documentation
-- Specify monitoring, specimen handling, and follow-up when applicable.
+- Specify monitoring, specimen handling, pain control, and follow-up when applicable.
+- For an operation, note expected recovery milestones, early and late complications, and restrictions that affect discharge or return to activity.
 - Record site, technique, findings, complications, and disposition.
 - Link the technique reference or local protocol.

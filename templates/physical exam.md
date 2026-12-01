@@ -3,6 +3,7 @@
 ## Purpose
 - Name the system, region, or manoeuvre and the clinical question it addresses.
 - Identify the structure or function being tested and why the result matters.
+- Specify whether this is a screening examination, a focused exam, or an individual manoeuvre.
 
 ## Set up
 - Explain the examination, obtain consent, and position the patient.
@@ -15,6 +16,7 @@
 
 ## Interpret findings
 - Describe the expected response and what an abnormal response suggests. Link abnormal findings to anatomy or physiology.
+- When appearance is the clue, describe what you see and where it is before naming the likely diagnosis.
 - Identify findings that need urgent action and combinations that distinguish common possibilities.
 - Explain what a normal result leaves open. Note technique or patient factors that can make the exam misleading.
 

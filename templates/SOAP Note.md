@@ -22,6 +22,7 @@
 ### For each problem
 - Pair tests and treatments with their purpose. Include counselling or referral when relevant.
 - Record decisions made with the patient and any barriers that affect the plan.
+- When goals of care shape the plan, document the patient's priorities, the decision reached, and what remains open.
 
 ### Follow-up and safety
 - State when and where to reassess and who will act on pending results.

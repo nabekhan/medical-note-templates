@@ -12,7 +12,9 @@ Reusable Markdown outlines for medical study, teaching, and clinical documentati
 | A lab, imaging study, or other investigation | [Investigation](templates/investigation.md) |
 | A regional exam or individual bedside manoeuvre | [Physical examination](templates/physical%20exam.md) |
 | A drug or drug class | [Medication](templates/medication.md) |
-| A clinical procedure | [Procedure](templates/procedure.md) |
+| A clinical procedure, including an operation | [Procedure](templates/procedure.md) |
+| Growth, milestones, or developmental surveillance | [Growth and development](templates/growth%20and%20development.md) |
+| Daily abilities, support needs, and rehabilitation goals | [Functional assessment](templates/functional%20assessment.md) |
 | Recommendations from a clinical guideline, including screening and prevention | [Guideline summary](templates/guideline%20summary.md) |
 
 ## Study, teaching, and documentation
@@ -34,6 +36,8 @@ Use **Condition** to understand a diagnosis, **Approach** to work out what a pre
 There is also an [audio embed snippet](snippets/audio.md).
 
 ## Design references
+
+The [cross-specialty review](docs/template-review.md) lists the chapters sampled and the decision for each template.
 
 - [Harrison’s chapter on hypertension](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=294354164) illustrates the depth that belongs in a condition note, from physiology and prevalence through measurement and treatment.
 - [Symptom to Diagnosis](https://accessmedicine.mhmedical.com/content.aspx?bookid=2715&sectionid=249057621) informed the diagnostic branches in Approach. [Primary Care Alberta](https://www.primarycarealberta.ca/pathways/about) informed the separate Care Pathway template for applying ordered actions in a specific setting.

@@ -15,6 +15,7 @@
 
 ## Explain function
 - Connect position and structure to movement, sensation, or organ function.
+- For a joint or region, map movement to the relevant structures and show how they work together. Use a labelled view or table if it helps.
 - Describe variants only when they affect identification, function, or clinical care.
 
 ## Apply it
