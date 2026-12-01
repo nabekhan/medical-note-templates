@@ -59,7 +59,7 @@ The review sampled chapter outlines and relevant sections across specialties. It
 
 | Template | Decision |
 | --- | --- |
-| Condition | Keep the approved sequence and VITAMIN C/D. Use for a known diagnosis, including surgical and oncologic conditions. |
+| Condition | Keep the reasoning sequence and VITAMIN C/D. Add measurement and confirmation, what staging changes, and recurrence or late effects when they affect care. |
 | Approach | Keep and refine. Use for a symptom or finding. Add localization and exposure timing when they drive the differential. |
 | Investigation | Keep lab and imaging together. Add a reading sequence when reviewing images. |
 | Medication | Keep. Describe shared class effects and compare drugs only where the differences affect a choice. |
@@ -91,5 +91,5 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | --- | --- |
 | SOAP Note | Keep for documenting an encounter, including care preferences when they affect the plan. |
 | Psychotherapy | Keep for treatment models, sessions, techniques, and monitoring progress. |
-| Evidence Appraisal | Keep for judging a single study and its applicability. |
+| Evidence Appraisal | Keep for judging a single study and its applicability. Use prompts suited to quantitative, qualitative, or diagnostic research. |
 | Guideline Summary | Keep for what an organization recommends. Include screening and prevention rather than creating a separate file. |

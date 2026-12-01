@@ -6,20 +6,20 @@ tags:
 - Brief definition of the condition and what distinguishes it from related conditions.
 
 ### Etiology
-- Main causes and clinically relevant subtypes.
+- Main causes and clinically relevant subtypes. Explain which distinctions change the workup or treatment.
 
 ### Pathophysiology
 - Explain how the cause leads to the condition and which systems are involved.
 - Include molecular or cellular mechanisms when they explain a finding, complication, or treatment.
 
 ### Epidemiology
-- Frequency and distribution across relevant ages, populations, or settings.
+- Incidence or prevalence when useful. Give the population, setting, and time frame for any estimate.
 
 ### Risk Factors
 - Modifiable and non-modifiable factors that raise suspicion in an individual patient.
 
 # Presentation
-- Typical onset, time course, progression, and severity.
+- Typical onset, time course, progression, and severity. Include an asymptomatic phase or route to detection when relevant.
 - Hallmark patterns, important atypical presentations, and relevant comorbidities.
 
 # Clinical Features
@@ -29,7 +29,7 @@ tags:
 
 # Diagnostic Criteria
 - What establishes the diagnosis? Include formal criteria or classification when applicable.
-- Distinguish criteria for diagnosis from those used for severity or staging.
+- Distinguish criteria for diagnosis from those used for severity or staging. Explain what a stage or risk category changes in care.
 
 # Differential Diagnosis
 - Use **VITAMIN C/D** to scan for plausible mimics. Include up to three meaningful alternatives per category.
@@ -60,6 +60,7 @@ tags:
 
 ### Labs, Imaging, and Other Tests
 - First-line and confirmatory tests. State what a positive, negative, or equivocal result would change.
+- If diagnosis depends on measurement, specify the method, setting, and when a reading needs to be repeated or confirmed another way.
 - Include additional testing when it affects staging, treatment, or monitoring.
 
 # Management
@@ -80,6 +81,7 @@ tags:
 
 ### Follow-up
 - What to monitor, when to reassess, and which findings would change the plan.
+- Include disease recurrence and late effects of treatment when they change surveillance. Link a [care pathway](care%20pathway.md) if follow-up needs its own timeline.
 
 ### Prognosis
 - Expected course, recovery, or recurrence risk.

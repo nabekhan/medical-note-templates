@@ -14,7 +14,7 @@
 - Distinguish the original rule from action thresholds set by a separate guideline.
 
 ## Limits
-- Describe where performance may differ, including populations and settings.
+- State where the rule has been validated. If you report a performance estimate, name the validation population and threshold.
 - State when a result should prompt reassessment or when the rule does not apply.
 
 ## Sources

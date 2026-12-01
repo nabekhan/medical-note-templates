@@ -31,11 +31,11 @@
 ### Investigations
 - Start with tests that could change treatment or disposition. Link each to a question.
 - Explain what to do with positive, negative, or equivocal results. Include a next step if the initial workup is unrevealing.
-- Name any decision rule and who it applies to.
+- Name any [decision rule](scores.md) and who it applies to.
 
 ## Manage and reassess
 ### Initial management
-- Describe what to do while the cause is uncertain. Link to condition notes for diagnosis-specific treatment.
+- Describe what to do while the cause is uncertain. Link [condition notes](condition.md) for diagnosis-specific treatment.
 - Link a [care pathway](care%20pathway.md) when the sequence, timing, or handoff needs its own note.
 
 ### Reassessment and disposition

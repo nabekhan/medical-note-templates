@@ -8,7 +8,7 @@
 - List the indications covered. Distinguish authorized uses from off-label uses when relevant.
 - Identify where it sits in treatment and when a similar option is a better fit.
 - Describe the expected benefit and time to response. Note trade-offs that affect selection, such as sedation, monitoring, or access.
-- For a drug class, explain what members share, then compare representative drugs on differences that change the choice. Keep individual regimens with the specific drug and indication.
+- For a drug class, explain what members share. Compare representative drugs on differences that change the choice, such as onset, duration, route, or safety. Keep prescribing regimens with the specific drug and indication.
 
 ## How to prescribe
 - Specify the indication, population, formulation, route, and schedule for each regimen.

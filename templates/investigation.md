@@ -22,6 +22,7 @@
 - Give units and the applicable reference interval. Distinguish reference intervals, decision thresholds, and critical reporting values.
 - Describe high, low, or equivocal results and how a trend or paired test changes interpretation.
 - For imaging, check the view and technical quality first. Describe the review sequence, then name the finding, location, and any change from prior images.
+- Separate what the study shows from what you infer. Note how poor quality, a normal variant, or an incidental finding changes the next step.
 
 ## Limits and next steps
 - Explain common false positives and negatives, including effects of timing, technique, and pretest probability.

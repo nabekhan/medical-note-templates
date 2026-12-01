@@ -7,13 +7,13 @@
 ## Describe the expected trajectory
 - Explain which measurements to track and which chart or reference applies. Focus on change over time.
 - Group milestones by movement, language, social interaction, and learning or adaptive skills as relevant.
-- Describe normal variation and the next skills to watch for.
+- Describe normal variation and the next skills to watch for. Give context for age ranges and note when an apparent delay needs follow-up.
 
 ## Assess a concern
 1. Ask what the caregiver or child has noticed, when it started, and how it affects daily life.
 2. Compare serial growth and skill acquisition. Note stalled progress or loss of an acquired skill.
 3. Check for factors that could affect what you observe, such as hearing, vision, feeding, or the language used in assessment.
-4. State when a focused examination, a standardized screen, or a referral is appropriate. Give the source for specific age cutoffs.
+4. Identify findings from routine surveillance. State when to use a standardized screening tool, examine further, or refer. Give the source for specific age cutoffs.
 
 ## Plan follow-up and anticipatory guidance
 - Record what to discuss now, such as nutrition, sleep, safety, or caregiver support.

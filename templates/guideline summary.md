@@ -23,5 +23,5 @@
 
 ## Compare versions or guidance
 - If comparing sources, identify the specific decision on which they differ.
-- Record whether population, evidence date, or local resources might explain the difference.
+- Record whether population, evidence date, benefits and harms, or local resources might explain the difference. Keep each recommendation tied to its own source.
 - List questions the guideline leaves open.

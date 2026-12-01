@@ -7,7 +7,7 @@
 ## Compare baseline with current function
 - Describe mobility, self-care, and daily tasks such as managing meals, medications, or transport.
 - Note changes in communication, cognition, mood, or symptoms that affect these tasks.
-- Describe what the person can do independently, with equipment, or with another person's help.
+- Describe what the person can do independently, with equipment, or with another person's help. Distinguish what they can do in an assessment from what they manage at home or in the community.
 
 ## Identify barriers and supports
 - Link each important limitation to contributing impairments or environmental barriers.
