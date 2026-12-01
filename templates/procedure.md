@@ -3,6 +3,7 @@
 ## Purpose and selection
 - Name the procedure and what a successful result would accomplish.
 - List indications, reasonable alternatives, and contraindications. Identify when additional expertise or a different setting is needed.
+- When more than one procedure is reasonable, explain which patient or setting factors favour each option.
 
 ## Prepare
 - Explain benefits, risks, alternatives, and consent.

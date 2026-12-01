@@ -7,6 +7,7 @@
 ## When to order it
 - State whether the aim is screening, diagnosis, severity assessment, or monitoring.
 - Identify when the result changes care. Note when another test or no test is preferable.
+- If choosing between tests, compare what each can detect, what it misses, and which result would change the next step.
 
 ## Preparation and collection
 ### Laboratory tests

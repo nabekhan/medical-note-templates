@@ -41,7 +41,6 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | --- | --- |
 | Ann Reynolds, Abigail Angulo, and Meghan Breheney, [Child Development & Behavior](https://accessmedicine.mhmedical.com/content.aspx?bookid=3480&sectionid=291699505), [The Newborn Infant](https://accessmedicine.mhmedical.com/content.aspx?bookid=3480&sectionid=291698876), and the [Rourke Baby Record](https://www.rourkebabyrecord.ca/about) | Growth and Development needs a separate structure for expected trajectories, normal variation, surveillance, and reassessment. |
 | David B. Reuben, Ryan J. Uyan, and Valerie S. Wong, [Principles of Geriatric Assessment, Hazzard’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=3201&sectionid=266645055), and Elliot Roth and Raj Mitra, [Stroke Rehabilitation](https://accessmedicine.mhmedical.com/content.aspx?bookid=2550&sectionid=206759347) | Functional Assessment needs a baseline, current abilities, goals, supports, and reassessment. That structure works across diagnoses. |
-| [Effective Communication for Serious Illness, Hazzard’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=3201&sectionid=266877995) | The encounter document should capture the person’s priorities and the decision reached. Put this prompt inside SOAP rather than creating another encounter format. |
 | [MedEdPORTAL illness scripts](https://www.mededportal.org/doi/full/10.15766/mep_2374-8265.10445), the [AI medical education study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10852982/), and [CASP checklists](https://casp-uk.net/casp-tools-checklists/) | Preserve staged case decisions, focused practice questions, and design-specific appraisal. The AI study tested examples of these tasks and reported gaps in generated study guides. It did not validate this repository’s templates. |
 
 ### Additional specialty checks
@@ -51,7 +50,7 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | [Ophthalmic Emergencies, Vaughan & Asbury](https://accessmedicine.mhmedical.com/content.aspx?bookid=2186&sectionid=165516310), and [Approach to the Patient with Arthritis, CURRENT Rheumatology](https://accessmedicine.mhmedical.com/content.aspx?bookid=506&sectionid=42584887) | Use Approach for red flags and distinguishing findings. Use Physical Examination when teaching the technique itself. |
 | Sima P. Porten and Kirsten L. Greene, [Urologic Laboratory Examination, Smith & Tanagho](https://accessmedicine.mhmedical.com/content.aspx?bookid=508&sectionid=41088082), and Yazdany et al., [Allergy Testing, Current Medical Diagnosis & Treatment](https://accessmedicine.mhmedical.com/content.aspx?bookid=3594&sectionid=299788723) | Use Investigation for specimen or testing conditions and what the result means in context. |
 | Muhammad Sohail Yaqub and Bruce A. Molitoris, [Acute Kidney Injury, CURRENT Nephrology](https://accessmedicine.mhmedical.com/content.aspx?bookid=2287&sectionid=177427024), and [Approach to Endocrine Disorders, Harrison’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=295623398) | Use Condition for definition and staging. Use Concept for feedback loops and Investigation for interpretation of measurements. |
-| Rahul S. Dalal, Jerry S. Trier, and Jessica R. Allegretti, [Acute Diarrheal Disorders, CURRENT Gastroenterology](https://accessmedicine.mhmedical.com/content.aspx?bookid=3204&sectionid=266860473), and Chandawarkar et al., [Plastic and Reconstructive Surgery, Schwartz’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=2576&sectionid=216217749) | Use Approach for sorting causes of diarrhea. Use Comparison to weigh reconstructive options and Procedure to study a particular operation. |
+| Rahul S. Dalal, Jerry S. Trier, and Jessica R. Allegretti, [Acute Diarrheal Disorders, CURRENT Gastroenterology](https://accessmedicine.mhmedical.com/content.aspx?bookid=3204&sectionid=266860473), and Chandawarkar et al., [Plastic and Reconstructive Surgery, Schwartz’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=2576&sectionid=216217749) | Use Approach for sorting causes of diarrhea. Use Procedure to weigh reconstructive options and study a particular operation. |
 
 ## Decisions for the collection
 
@@ -82,14 +81,17 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Anatomy | Keep one file for structures and regions. Add movement mapping when it helps explain a joint. |
 | Concept | Keep for mechanisms, hormones, nutrients, and definitions. |
 | Case Reasoning | Keep for working through decisions as the case unfolds. |
-| Comparison | Keep for differences that change a single decision. Longer background belongs in the linked source notes. |
-| Teaching Session | Keep one layout for lectures, workshops, and bedside teaching. |
 
-### Documentation and evidence
+### Evidence and clinical guidance
 
 | Template | Decision |
 | --- | --- |
-| SOAP Note | Keep for documenting an encounter, including care preferences when they affect the plan. |
 | Psychotherapy | Keep for treatment models, sessions, techniques, and monitoring progress. |
 | Evidence Appraisal | Keep for judging a single study and its applicability. Use prompts suited to quantitative, qualitative, or diagnostic research. |
 | Guideline Summary | Keep for what an organization recommends. Include screening and prevention rather than creating a separate file. |
+
+## Scope cleanup
+
+- Remove **SOAP Note** and **Teaching Session**. Their organizing units are an encounter and a session. **Case Reasoning** stays because it teaches how findings change a clinical decision.
+- Merge **Comparison** into the relevant medical template. Compare diagnoses by distinguishing clues, tests by what their results change, and drugs or procedures by differences in benefits, risks, and practical fit.
+- Remove the generic audio embed snippet.
