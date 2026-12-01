@@ -24,7 +24,7 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Mike K. Liang et al., [The Appendix, Schwartz’s Principles of Surgery](https://accessmedicine.mhmedical.com/content.aspx?bookid=980&sectionid=59610872), and [Preoperative Assessment, Morgan & Mikhail](https://accessmedicine.mhmedical.com/content.aspx?bookid=3194&sectionid=266519236) | Use Condition for the disease. Use Procedure for selection, preparation, technique, and postoperative course. |
 | Claude Killu and Mark J. Ault, [Lumbar Puncture, Principles and Practice of Hospital Medicine](https://accessmedicine.mhmedical.com/content.aspx?bookid=1872&sectionid=146979039) | The same Procedure headings work for bedside procedures. Test selection and interpretation fit in Investigation when they need their own note. |
 | Nirav R. Bhakta and Eugene Choo, [Asthma and COPD Drugs, Katzung](https://accessmedicine.mhmedical.com/content.aspx?bookid=3382&sectionid=281749977), and [Health Canada monograph guidance](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/product-monograph/guidance-document-product-monograph.html) | Medication should handle both class-level comparisons and indication-specific prescribing. |
-| Travis Thompson and Steven D. Hollon, [Behavioral and Cognitive–Behavioral Interventions, CURRENT Psychiatry](https://accessmedicine.mhmedical.com/content.aspx?bookid=3507&sectionid=289850543) | A therapy note needs a model of change, core techniques, and how those techniques fit with other care. Keep Psychotherapy separate. |
+| Travis Thompson and Steven D. Hollon, [Behavioral and Cognitive–Behavioral Interventions, CURRENT Psychiatry](https://accessmedicine.mhmedical.com/content.aspx?bookid=3507&sectionid=289850543) | A therapy note needs a model of change, core techniques, and how those techniques fit with other care. The broader Non-drug Treatment template retains these prompts for psychotherapy. |
 
 ### Tests, pathways, and prevention
 
@@ -52,6 +52,15 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Muhammad Sohail Yaqub and Bruce A. Molitoris, [Acute Kidney Injury, CURRENT Nephrology](https://accessmedicine.mhmedical.com/content.aspx?bookid=2287&sectionid=177427024), and [Approach to Endocrine Disorders, Harrison’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=295623398) | Use Condition for definition and staging. Use Concept for feedback loops and Investigation for interpretation of measurements. |
 | Rahul S. Dalal, Jerry S. Trier, and Jessica R. Allegretti, [Acute Diarrheal Disorders, CURRENT Gastroenterology](https://accessmedicine.mhmedical.com/content.aspx?bookid=3204&sectionid=266860473), and Chandawarkar et al., [Plastic and Reconstructive Surgery, Schwartz’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=2576&sectionid=216217749) | Use Approach for sorting causes of diarrhea. Use Procedure to weigh reconstructive options and study a particular operation. |
 
+## Curriculum standard
+
+- **One purpose per template.** A template earns its own file when it produces a different kind of learning note. A short mention of a score or an investigation can stay inside an approach note.
+- **Core explanation first.** Explain the topic and the reasoning before listing exceptions or collecting details. A resident can add difficult branches, uncertainty, and limits of the evidence where those change the decision.
+- **Write for transfer.** Connect mechanisms to findings, findings to decisions, and actions to reassessment. For cases, ask what changes when one finding changes.
+- **Keep the essential answer in the note.** Use links to verify clinical claims and explore related subjects. Link to a versioned source for instructions that vary by population, protocol, or jurisdiction.
+
+The design draws on the [AAMC activities for entering residency](https://www.aamc.org/about-us/mission-areas/medical-education/cbme/core-epas) for examination, differential diagnosis, and test interpretation, and [CanMEDS](https://canmeds.royalcollege.ca/guide) for applying evidence, managing uncertainty, and following up. The [intervention description checklist](https://www.bmj.com/content/348/bmj.g1687) informed the prompts on delivery and adaptation in Non-drug Treatment. A [randomized study of retrieval practice](https://pubmed.ncbi.nlm.nih.gov/19930508/) informed the case practice prompt. These references informed the note design. The collection does not map every competency or replace a curriculum.
+
 ## Decisions for the collection
 
 ### Clinical reference
@@ -60,8 +69,9 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | --- | --- |
 | Condition | Keep the reasoning sequence and VITAMIN C/D. Add measurement and confirmation, what staging changes, and recurrence or late effects when they affect care. |
 | Approach | Keep and refine. Use for a symptom or finding. Add localization and exposure timing when they drive the differential. |
-| Investigation | Keep lab and imaging together. Add a reading sequence when reviewing images. |
-| Medication | Keep. Describe shared class effects and compare drugs only where the differences affect a choice. |
+| Diagnostic Test Selection and Interpretation | Broaden Investigation to cover lab tests, imaging, tracings, and functional studies. Keep one structure for when to order, how to interpret, and what changes next. |
+| Medication | Keep. Describe shared class effects and compare drugs where the differences affect a choice. |
+| Non-drug Treatment and Therapy | Broaden Psychotherapy to cover non-drug interventions across specialties. Keep therapy-specific prompts where the techniques or delivery differ. |
 | Clinical Prediction Scores and Decision Rules | Keep as a specialized reference. The [Ottawa Ankle Rules validation](https://pubmed.ncbi.nlm.nih.gov/8433468/) shows how defined findings lead to an imaging decision. [Wells rule validation](https://pubmed.ncbi.nlm.nih.gov/18217159/) shows why the version and interpretation matter. Use this template for the rule itself and Approach for the full workup. |
 
 ### Assessment and treatment
@@ -86,7 +96,6 @@ The review sampled chapter outlines and relevant sections across specialties. It
 
 | Template | Decision |
 | --- | --- |
-| Psychotherapy | Keep for treatment models, sessions, techniques, and monitoring progress. |
 | Evidence Appraisal | Keep for judging a single study and its applicability. Use prompts suited to quantitative, qualitative, or diagnostic research. |
 | Guideline Summary | Keep for what an organization recommends. Include screening and prevention rather than creating a separate file. |
 

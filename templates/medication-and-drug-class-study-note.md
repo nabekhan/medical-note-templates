@@ -29,6 +29,7 @@
 ## Monitoring and counselling
 - List baseline checks and follow-up measures for benefit and harm. Give timing and what would trigger an adjustment.
 - Explain how to take it, what improvement to expect, and when to seek advice.
+- State when to review whether the drug is still needed. Include the decision to reduce, switch, or stop when relevant.
 
 ## Sources
 - Link the product monograph or prescribing reference and guideline. Include version, jurisdiction, and population where they affect the recommendation.

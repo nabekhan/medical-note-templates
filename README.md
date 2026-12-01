@@ -1,6 +1,11 @@
 # Medical Note Templates
 
-Reusable Markdown outlines for learning and teaching medical topics, clinical reasoning, and evidence. Copy a template into your editor or Obsidian vault, rename its title, and keep the sections that fit your topic.
+Reusable Markdown notes for medical students and residents. Start with the template that matches what you want to understand or do.
+
+1. **Name the topic and scope.** Give the population or setting when it changes the answer.
+2. **Explain the essentials first.** State what it is, why it matters, and what helps distinguish it or decide the next step.
+3. **Add detail where it changes understanding or care.** Include thresholds, exceptions, follow-up, and uncertainty when they affect the decision.
+4. **Make the note usable on its own.** Define unfamiliar terms and include the essential reasoning in the note. Link references for verification and related notes for depth.
 
 ## Clinical topics and decisions
 
@@ -9,9 +14,10 @@ Reusable Markdown outlines for learning and teaching medical topics, clinical re
 | [Disease or condition study note](templates/disease-or-condition-study-note.md) | A known diagnosis, from cause and mechanism through presentation, workup, and management |
 | [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | A presentation that needs a differential and workup, such as dyspnea or anemia |
 | [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | An ordered plan with entry criteria, reassessment, escalation, or handoff |
-| [Lab test and imaging interpretation](templates/lab-test-and-imaging-interpretation.md) | When to order a test, how to read the result, and what it changes |
+| [Diagnostic test selection and interpretation](templates/diagnostic-test-selection-and-interpretation.md) | When to order a lab test, image, tracing, or functional study and how to interpret it |
 | [Physical examination and bedside manoeuvres](templates/physical-examination-and-bedside-manoeuvres.md) | How to perform and interpret a regional exam or named manoeuvre |
 | [Medication and drug class study note](templates/medication-and-drug-class-study-note.md) | How a drug works, when to choose it, how to prescribe it, and what to monitor |
+| [Non-drug treatment and therapy](templates/non-drug-treatment-and-therapy.md) | How psychotherapy, exercise therapy, or nutrition treatment works and is delivered |
 | [Clinical procedure and operation study note](templates/clinical-procedure-and-operation-study-note.md) | When and how a bedside procedure or operation is done, including recovery |
 
 ## Specialized clinical notes
@@ -20,7 +26,6 @@ Reusable Markdown outlines for learning and teaching medical topics, clinical re
 | --- | --- |
 | [Paediatric growth and development](templates/paediatric-growth-and-development.md) | Growth trajectories, milestones, normal variation, and when to reassess |
 | [Functional assessment and rehabilitation goals](templates/functional-assessment-and-rehabilitation-goals.md) | Daily abilities, support needs, and goals for recovery or independence |
-| [Psychotherapy models and techniques](templates/psychotherapy-models-and-techniques.md) | How a therapy works, who it suits, what sessions involve, and how progress is assessed |
 | [Clinical prediction scores and decision rules](templates/clinical-prediction-scores-and-decision-rules.md) | A reusable note on a tool such as the Wells score or Ottawa Ankle Rules |
 
 ## Foundations, cases, and evidence
@@ -33,9 +38,18 @@ Reusable Markdown outlines for learning and teaching medical topics, clinical re
 | [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | What a study found, how much to trust it, and where it applies |
 | [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | What a guideline recommends, for whom, and when to screen or follow up |
 
+## When formats overlap
+
+| If you are writing about… | Start here |
+| --- | --- |
+| A known diagnosis, a presenting problem, or an ordered protocol | Use **Disease** for what the condition is, **Diagnostic Approach** for how to work out the cause, and **Care Pathway** for what happens in order. |
+| An examination, a diagnostic test, or a prediction rule | Use **Physical Examination** for a bedside technique, **Diagnostic Test** for acquiring or interpreting results, and **Prediction Rules** for a reusable rule with defined inputs. |
+| Treatment or recovery | Use **Medication**, **Non-drug Treatment**, or **Procedure** for the intervention itself. Use **Functional Assessment** for abilities, barriers, supports, and rehabilitation goals. |
+| A source or learning exercise | Use **Guideline Summary** for recommendations, **Critical Appraisal** for a study, and **Case Reasoning** to practise decisions as findings appear. |
+
 ## Design references
 
-The [cross-specialty review](docs/template-review.md) lists the chapters sampled and the decision for each template.
+The [cross-specialty review](docs/template-review.md) lists the chapters sampled and the curriculum decision for each template.
 
 - [Harrison’s chapter on hypertension](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=294354164) illustrates the depth that belongs in a condition note, from physiology and prevalence through measurement and treatment.
 - [Symptom to Diagnosis](https://accessmedicine.mhmedical.com/content.aspx?bookid=2715&sectionid=249057621) informed the diagnostic branches in Approach. [Primary Care Alberta](https://www.primarycarealberta.ca/pathways/about) informed the separate Care Pathway template for applying ordered actions in a specific setting.

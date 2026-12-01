@@ -22,3 +22,4 @@
 ## Apply the result
 - Compare the study population and setting with the group you care about.
 - State what the results support doing now and what question remains open.
+- Say whether the size of the effect is likely to matter in practice. Describe the trade-off between benefit and harm if the study measured both.

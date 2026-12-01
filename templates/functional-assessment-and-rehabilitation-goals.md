@@ -21,6 +21,7 @@
 | | | | |
 
 - Choose a way to measure progress. Link a validated tool if useful.
+- Explain how each [intervention](non-drug-treatment-and-therapy.md) or support addresses a barrier to the task.
 
 ## Reassess and hand over
 - Name who will follow up and when. Specify what would trigger a change to the plan.

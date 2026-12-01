@@ -3,7 +3,8 @@ aliases:
 tags:
 ---
 # Description
-- Brief definition of the condition and what distinguishes it from related conditions.
+- Define the condition in one or two lines. Include the central mechanism or feature that distinguishes it.
+- Specify the population or setting if it changes how the condition presents or is managed.
 
 ### Etiology
 - Main causes and clinically relevant subtypes. Explain which distinctions change the workup or treatment.
@@ -72,6 +73,7 @@ tags:
 
 ### Non-pharmacologic
 - Education, lifestyle measures, rehabilitation, psychosocial support, and multidisciplinary care as relevant.
+- Explain what each intervention aims to change and who is likely to benefit. Link a [therapy note](non-drug-treatment-and-therapy.md) when delivery needs more detail.
 
 ### Pharmacologic
 - First-line options, alternatives, and cautions. Include dosing when it is central to understanding care.
@@ -88,6 +90,7 @@ tags:
 
 ### Complications
 - Common or serious complications and how they affect monitoring or counselling.
+- Distinguish complications of the disease from adverse effects of treatment when it changes what to look for.
 
 # Notes
 - Practical points that do not fit elsewhere.

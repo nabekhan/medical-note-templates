@@ -18,7 +18,7 @@
 
 - Specify which results or changes in status move the patient to a different branch.
 - Identify thresholds, time windows, and exceptions that come from the source.
-- Note where local resources or referral criteria change the next step.
+- Note where local resources or referral criteria change the next step. Mark departures from the source protocol as local adaptations.
 - For longitudinal care, use follow-up milestones as triggers. Include the checks and decisions due at each stage.
 
 ## Reassess and escalate

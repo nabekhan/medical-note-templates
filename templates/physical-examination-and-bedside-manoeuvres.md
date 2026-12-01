@@ -19,6 +19,7 @@
 - When appearance is the clue, describe what you see and where it is before naming the likely diagnosis.
 - Identify findings that need urgent action and combinations that distinguish common possibilities.
 - Explain what a normal result leaves open. Note technique or patient factors that can make the exam misleading.
+- If a finding changes the probability of a diagnosis, give its direction or magnitude only where supported. Specify the relevant setting.
 
 ## Document and follow up
 - Record the side, location, severity or grade, and meaningful negatives when relevant.

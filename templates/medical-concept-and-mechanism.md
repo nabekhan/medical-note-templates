@@ -7,6 +7,7 @@
 - Identify the inputs, key steps, and effects. Explain what regulates or limits the process.
 - For a hormone, trace production, stimulus, target, receptor effect, and feedback.
 - For a nutrient, trace sources, absorption, storage or metabolism, and physiological roles.
+- For a tissue or cellular process, link what triggers it to what changes in the tissue and what you can observe.
 
 ## Predict what changes
 - Explain what changes when the process is disrupted. Connect the mechanism to an observation or symptom.

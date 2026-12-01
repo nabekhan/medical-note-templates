@@ -6,7 +6,7 @@
 
 ## Describe the expected trajectory
 - Explain which measurements to track and which chart or reference applies. Focus on change over time.
-- Group milestones by movement, language, social interaction, and learning or adaptive skills as relevant.
+- Group milestones by movement, language, social interaction, and learning or adaptive skills as relevant. For an age-based summary, organize the routine checks by visit or developmental stage.
 - Describe normal variation and the next skills to watch for. Give context for age ranges and note when an apparent delay needs follow-up.
 
 ## Assess a concern

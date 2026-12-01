@@ -21,4 +21,5 @@
 ## Apply it
 - Connect a lesion to the expected deficit. Work backwards from a finding to a likely site when useful.
 - Identify landmarks used in examination, imaging, or procedures.
+- Describe what the reader should identify on a diagram or image. Name the view and key landmarks so the note can be reviewed by itself.
 - Link a labelled image, atlas plate, or practical reference.

@@ -6,7 +6,7 @@
 
 ## Extract the recommendations
 - Use one row per decision. Keep thresholds, timing, and exceptions with the recommendation they qualify.
-- Distinguish recommendation strength from evidence certainty when both are reported.
+- Distinguish recommendation strength from evidence certainty when both are reported. Leave the rating unspecified if the source does not give one.
 
 | Situation | Recommended action | Strength and certainty, if reported | Source section |
 | --- | --- | --- | --- |

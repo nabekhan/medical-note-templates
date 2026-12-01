@@ -2,7 +2,7 @@
 
 ## Present the case
 - Use a fictional or de-identified case. State the setting and the decision at hand.
-- Summarize the presentation in one sentence using context, time course, and key findings.
+- Present the initial findings without giving away the diagnosis. Summarize them in one sentence using context, time course, and key findings.
 
 ## Reason with the information available
 - Rank a short differential. Give evidence for and against each leading possibility.
@@ -20,4 +20,5 @@
 
 ## Apply the lesson
 - State one thing to do differently in a similar case.
+- Change one important finding. Ask how the differential or next action would change, then explain the answer.
 - Write one question to take to a supervisor or look up. Add the source and answer when available. Separate lessons from the case from recommendations that apply more broadly.

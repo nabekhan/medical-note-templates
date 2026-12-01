@@ -3,7 +3,7 @@
 ## Define the problem
 - Name the symptom, sign, or abnormal result. Specify the population and care setting.
 - Define useful cutoffs or subtypes when they change the approach.
-- Explain the mechanisms that give rise to the presentation.
+- Explain the mechanisms that give rise to the presentation. Show why the first diagnostic branch is useful.
 
 ## Identify immediate risks
 - List red flags. Pair each with the concern it raises and what needs to happen now.
@@ -31,6 +31,7 @@
 ### Investigations
 - Start with tests that could change treatment or disposition. Link each to a question.
 - Explain what to do with positive, negative, or equivocal results. Include a next step if the initial workup is unrevealing.
+- Identify when the initial findings support observation or reassessment. Link a [test note](diagnostic-test-selection-and-interpretation.md) for detailed interpretation.
 - Name any [decision rule](clinical-prediction-scores-and-decision-rules.md) and who it applies to.
 
 ## Manage and reassess
