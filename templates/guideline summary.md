@@ -16,6 +16,11 @@
 - Put related decisions in the order they occur. Include any reassessment, stopping, or escalation criteria.
 - Note resources, patient preferences, or setting details that affect whether the recommendation applies.
 
+## Screening and prevention, when relevant
+- Specify who is eligible, when to start and stop, and how often to repeat.
+- Note benefits and harms that affect the decision. Include options for people at higher risk when addressed.
+- State what happens after an abnormal result and who arranges follow-up.
+
 ## Compare versions or guidance
 - If comparing sources, identify the specific decision on which they differ.
 - Record whether population, evidence date, or local resources might explain the difference.

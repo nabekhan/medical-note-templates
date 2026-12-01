@@ -2,18 +2,25 @@
 
 Reusable Markdown outlines for medical study, teaching, and clinical documentation. Copy a template into your editor or Obsidian vault, rename its title, and keep the sections that fit your topic.
 
-## Choose a template
+## Core clinical templates
 
 | To write about… | Template |
 | --- | --- |
 | A known diagnosis, from mechanism and presentation through management | [Condition](templates/condition.md) |
-| A symptom, finding, or urgent assessment pathway | [Approach to a presentation](templates/approach.md) |
-| An anatomical structure or region | [Anatomy](templates/anatomy.md) |
-| A definition, mechanism, hormone, or nutrient | [Concept](templates/concept.md) |
+| A symptom or finding that needs a diagnostic approach | [Approach to a presentation](templates/approach.md) |
+| An ordered care plan with decision points, reassessment, or handoffs | [Care pathway](templates/care%20pathway.md) |
 | A lab, imaging study, or other investigation | [Investigation](templates/investigation.md) |
 | A regional exam or individual bedside manoeuvre | [Physical examination](templates/physical%20exam.md) |
 | A drug or drug class | [Medication](templates/medication.md) |
 | A clinical procedure | [Procedure](templates/procedure.md) |
+| Recommendations from a clinical guideline, including screening and prevention | [Guideline summary](templates/guideline%20summary.md) |
+
+## Study, teaching, and documentation
+
+| To write about… | Template |
+| --- | --- |
+| An anatomical structure or region | [Anatomy](templates/anatomy.md) |
+| A definition, mechanism, hormone, or nutrient | [Concept](templates/concept.md) |
 | A psychotherapeutic intervention | [Psychotherapy](templates/psychotherapy.md) |
 | A score or decision rule | [Clinical scores and decision rules](templates/scores.md) |
 | An encounter to document | [SOAP note](templates/SOAP%20Note.md) |
@@ -21,13 +28,16 @@ Reusable Markdown outlines for medical study, teaching, and clinical documentati
 | Similar diagnoses, tests, or treatments that are easy to confuse | [Comparison](templates/comparison.md) |
 | A lecture, workshop, or bedside teaching session | [Teaching session](templates/teaching%20session.md) |
 | A research paper for journal club or study | [Evidence appraisal](templates/evidence%20appraisal.md) |
-| Recommendations from a clinical guideline | [Guideline summary](templates/guideline%20summary.md) |
 
-Use **Condition** to study a diagnosis in depth. Use **Approach** when the main question is what to consider or do next, including time-critical assessment and reassessment.
+Use **Condition** to understand a diagnosis, **Approach** to work out what a presentation might mean, and **Care pathway** to record what to do in order. Use **Guideline summary** to capture what a source recommends.
 
 There is also an [audio embed snippet](snippets/audio.md).
 
 ## Design references
+
+- [Harrison’s chapter on hypertension](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=294354164) illustrates the depth that belongs in a condition note, from physiology and prevalence through measurement and treatment.
+- [Symptom to Diagnosis](https://accessmedicine.mhmedical.com/content.aspx?bookid=2715&sectionid=249057621) informed the diagnostic branches in Approach. [Primary Care Alberta](https://www.primarycarealberta.ca/pathways/about) informed the separate Care Pathway template for applying ordered actions in a specific setting.
+- [CURRENT Practice Guidelines in Primary Care](https://accessmedicine.mhmedical.com/content.aspx?bookid=3542&sectionid=291610482) and the [Canadian Task Force’s guideline methods](https://canadiantaskforce.ca/chapter-3-initiating-the-guideline-development-process-for-selected-topics/) informed the screening and prevention prompts in Guideline Summary.
 
 - [StudyVault](https://github.com/ctrlaltwill/StudyVault/tree/main/System/Templates) provided examples of condition, concept, lecture, and workshop notes. The lecture and workshop examples use the same basic outline, so one teaching session template covers both.
 - [UC San Diego’s illness script handout](https://ucsdim.com/wp-content/uploads/2019/11/clinical-reasoning-curriculum-diagnostic-schema-and-illness-scripts-handout.pdf), [Penn Frameworks](https://www.med.upenn.edu/frameworks/), and [The Clinical Problem Solvers](https://clinicalproblemsolving.com/reasoning-content/) informed the use of presentation-specific groupings in the approach template.

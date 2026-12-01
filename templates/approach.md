@@ -16,6 +16,10 @@
 - Give one clue for or against each leading possibility. Use `*` for common causes if helpful.
 
 ## Narrow the possibilities
+### Decision points
+- Identify the findings that split the differential into useful branches.
+- For each branch, state what moves up the differential and the next question, exam finding, or test.
+
 ### History
 - Ask about onset, evolution, associated symptoms, exposures, medications, and risk factors that change the ranking.
 
@@ -30,7 +34,7 @@
 ## Manage and reassess
 ### Initial management
 - Describe what to do while the cause is uncertain. Link to condition notes for diagnosis-specific treatment.
-- For a known emergency, give the trigger for definitive treatment and any important exceptions. Add a timeline only when the order or timing matters.
+- Link a [care pathway](care%20pathway.md) when the sequence, timing, or handoff needs its own note.
 
 ### Reassessment and disposition
 - Give reassessment targets, timing, and signs that the initial plan is failing.
