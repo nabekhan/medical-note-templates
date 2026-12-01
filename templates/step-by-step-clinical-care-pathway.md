@@ -1,4 +1,4 @@
-# Care pathway
+# Step-by-step clinical care pathway
 
 ## Identify the pathway
 - Name the problem and the decision the pathway supports.

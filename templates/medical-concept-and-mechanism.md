@@ -1,4 +1,4 @@
-# Concept
+# Medical concept and mechanism
 
 ## Define it
 - Name the term, process, or principle. Distinguish it from a term it is often confused with.

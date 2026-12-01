@@ -1,4 +1,4 @@
-# Investigation
+# Lab test and imaging interpretation
 
 ## What the test measures
 - Name the test and explain the physiology, anatomy, or measurement behind it.

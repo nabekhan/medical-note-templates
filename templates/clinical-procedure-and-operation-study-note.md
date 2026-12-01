@@ -1,4 +1,4 @@
-# Procedure
+# Clinical procedure and operation study note
 
 ## Purpose and selection
 - Name the procedure and what a successful result would accomplish.
@@ -22,6 +22,6 @@
 
 ## Aftercare and documentation
 - Specify monitoring, specimen handling, pain control, and follow-up when applicable.
-- For an operation, note expected recovery milestones, early and late complications, and restrictions that affect discharge or return to activity. Use a [care pathway](care%20pathway.md) if recovery or follow-up needs its own timeline.
+- For an operation, note expected recovery milestones, early and late complications, and restrictions that affect discharge or return to activity. Use a [care pathway](step-by-step-clinical-care-pathway.md) if recovery or follow-up needs its own timeline.
 - Record site, technique, findings, complications, and disposition.
 - Link the technique reference or local protocol.

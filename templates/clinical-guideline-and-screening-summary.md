@@ -1,4 +1,4 @@
-# Guideline summary
+# Clinical guideline and screening summary
 
 ## Identify the source and scope
 - Record the organization, title, date or version, jurisdiction, and link.

@@ -81,7 +81,7 @@ tags:
 
 ### Follow-up
 - What to monitor, when to reassess, and which findings would change the plan.
-- Include disease recurrence and late effects of treatment when they change surveillance. Link a [care pathway](care%20pathway.md) if follow-up needs its own timeline.
+- Include disease recurrence and late effects of treatment when they change surveillance. Link a [care pathway](step-by-step-clinical-care-pathway.md) if follow-up needs its own timeline.
 
 ### Prognosis
 - Expected course, recovery, or recurrence risk.

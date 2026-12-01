@@ -1,4 +1,4 @@
-# Psychotherapy
+# Psychotherapy models and techniques
 
 ## Define the therapy
 - Name the approach, its intended goals, and where it fits in care.

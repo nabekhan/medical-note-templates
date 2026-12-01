@@ -1,4 +1,4 @@
-# Functional assessment
+# Functional assessment and rehabilitation goals
 
 ## Define the situation
 - Name the reason for assessment, setting, and relevant health conditions.

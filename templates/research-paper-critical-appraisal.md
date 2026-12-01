@@ -1,4 +1,4 @@
-# Evidence appraisal
+# Research paper critical appraisal
 
 ## Identify the paper and question
 - Record the citation and link. State what decision the study might inform.

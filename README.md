@@ -2,33 +2,36 @@
 
 Reusable Markdown outlines for learning and teaching medical topics, clinical reasoning, and evidence. Copy a template into your editor or Obsidian vault, rename its title, and keep the sections that fit your topic.
 
-## Core clinical templates
+## Clinical topics and decisions
 
-| To write about… | Template |
+| Template | Use it for |
 | --- | --- |
-| A known diagnosis, from mechanism and presentation through management | [Condition](templates/condition.md) |
-| A symptom or finding that needs a diagnostic approach | [Approach to a presentation](templates/approach.md) |
-| An ordered care plan with decision points, reassessment, or handoffs | [Care pathway](templates/care%20pathway.md) |
-| A lab, imaging study, or other investigation | [Investigation](templates/investigation.md) |
-| A regional exam or individual bedside manoeuvre | [Physical examination](templates/physical%20exam.md) |
-| A drug or drug class | [Medication](templates/medication.md) |
-| A clinical procedure, including an operation | [Procedure](templates/procedure.md) |
-| Growth, milestones, or developmental surveillance | [Growth and development](templates/growth%20and%20development.md) |
-| Daily abilities, support needs, and rehabilitation goals | [Functional assessment](templates/functional%20assessment.md) |
-| Recommendations from a clinical guideline, including screening and prevention | [Guideline summary](templates/guideline%20summary.md) |
+| [Disease or condition study note](templates/disease-or-condition-study-note.md) | A known diagnosis, from cause and mechanism through presentation, workup, and management |
+| [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | A presentation that needs a differential and workup, such as dyspnea or anemia |
+| [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | An ordered plan with entry criteria, reassessment, escalation, or handoff |
+| [Lab test and imaging interpretation](templates/lab-test-and-imaging-interpretation.md) | When to order a test, how to read the result, and what it changes |
+| [Physical examination and bedside manoeuvres](templates/physical-examination-and-bedside-manoeuvres.md) | How to perform and interpret a regional exam or named manoeuvre |
+| [Medication and drug class study note](templates/medication-and-drug-class-study-note.md) | How a drug works, when to choose it, how to prescribe it, and what to monitor |
+| [Clinical procedure and operation study note](templates/clinical-procedure-and-operation-study-note.md) | When and how a bedside procedure or operation is done, including recovery |
+
+## Specialized clinical notes
+
+| Template | Use it for |
+| --- | --- |
+| [Paediatric growth and development](templates/paediatric-growth-and-development.md) | Growth trajectories, milestones, normal variation, and when to reassess |
+| [Functional assessment and rehabilitation goals](templates/functional-assessment-and-rehabilitation-goals.md) | Daily abilities, support needs, and goals for recovery or independence |
+| [Psychotherapy models and techniques](templates/psychotherapy-models-and-techniques.md) | How a therapy works, who it suits, what sessions involve, and how progress is assessed |
+| [Clinical prediction scores and decision rules](templates/clinical-prediction-scores-and-decision-rules.md) | A reusable note on a tool such as the Wells score or Ottawa Ankle Rules |
 
 ## Foundations, cases, and evidence
 
-| To write about… | Template |
+| Template | Use it for |
 | --- | --- |
-| An anatomical structure or region | [Anatomy](templates/anatomy.md) |
-| A definition, mechanism, hormone, or nutrient | [Concept](templates/concept.md) |
-| A psychotherapeutic intervention | [Psychotherapy](templates/psychotherapy.md) |
-| A score or decision rule | [Clinical scores and decision rules](templates/scores.md) |
-| A case to learn from or discuss | [Case reasoning](templates/case%20reasoning.md) |
-| A research paper for journal club or study | [Evidence appraisal](templates/evidence%20appraisal.md) |
-
-Use **Condition** to understand a diagnosis, **Approach** to work out what a presentation might mean, and **Care pathway** to record what to do in order. Use **Guideline summary** to capture what a source recommends.
+| [Anatomical structures and regions](templates/anatomical-structures-and-regions.md) | Where a structure is, what it connects to, and what its location explains |
+| [Medical concept and mechanism](templates/medical-concept-and-mechanism.md) | How a process, feedback loop, hormone, or nutrient works |
+| [Clinical case reasoning](templates/clinical-case-reasoning.md) | How a case unfolds and why each new finding does or does not change the plan |
+| [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | What a study found, how much to trust it, and where it applies |
+| [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | What a guideline recommends, for whom, and when to screen or follow up |
 
 ## Design references
 

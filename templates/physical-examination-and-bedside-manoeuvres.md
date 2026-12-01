@@ -1,4 +1,4 @@
-# Physical examination
+# Physical examination and bedside manoeuvres
 
 ## Purpose
 - Name the system, region, or manoeuvre and the clinical question it addresses.

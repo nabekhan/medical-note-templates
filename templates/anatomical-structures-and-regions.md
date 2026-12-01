@@ -1,4 +1,4 @@
-# Anatomy
+# Anatomical structures and regions
 
 ## Orient yourself
 - Name the structure or region. Locate it using surface landmarks, boundaries, and adjacent compartments.

@@ -62,7 +62,7 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Approach | Keep and refine. Use for a symptom or finding. Add localization and exposure timing when they drive the differential. |
 | Investigation | Keep lab and imaging together. Add a reading sequence when reviewing images. |
 | Medication | Keep. Describe shared class effects and compare drugs only where the differences affect a choice. |
-| Clinical Scores and Decision Rules | Keep as a specialist reference. Its reusable output is the calculation, eligible population, and interpretation. Link it from an approach when needed. |
+| Clinical Prediction Scores and Decision Rules | Keep as a specialized reference. The [Ottawa Ankle Rules validation](https://pubmed.ncbi.nlm.nih.gov/8433468/) shows how defined findings lead to an imaging decision. [Wells rule validation](https://pubmed.ncbi.nlm.nih.gov/18217159/) shows why the version and interpretation matter. Use this template for the rule itself and Approach for the full workup. |
 
 ### Assessment and treatment
 
@@ -91,6 +91,8 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Guideline Summary | Keep for what an organization recommends. Include screening and prevention rather than creating a separate file. |
 
 ## Scope cleanup
+
+The index uses task-based names. The broader templates link to a specialized note when its subject needs more detail.
 
 - Remove **SOAP Note** and **Teaching Session**. Their organizing units are an encounter and a session. **Case Reasoning** stays because it teaches how findings change a clinical decision.
 - Merge **Comparison** into the relevant medical template. Compare diagnoses by distinguishing clues, tests by what their results change, and drugs or procedures by differences in benefits, risks, and practical fit.

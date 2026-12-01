@@ -1,4 +1,4 @@
-# Case reasoning
+# Clinical case reasoning
 
 ## Present the case
 - Use a fictional or de-identified case. State the setting and the decision at hand.

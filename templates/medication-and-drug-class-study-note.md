@@ -1,4 +1,4 @@
-# Medication
+# Medication and drug class study note
 
 ## What it is
 - Give the generic name, class, and relevant formulations.
