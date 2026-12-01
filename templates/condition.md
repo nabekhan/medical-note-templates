@@ -23,7 +23,7 @@ tags:
 - Hallmark patterns, important atypical presentations, and relevant comorbidities.
 
 # Clinical Features
-- List key symptoms and signs. Mark common findings with ⭐️.
+- List key symptoms and signs. Mark common findings with `*`.
 - Explain why each finding occurs when the mechanism is known and useful.
 - Highlight findings that help distinguish the condition, including uncommon ones.
 
