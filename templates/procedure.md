@@ -1,18 +1,24 @@
 # Procedure
 
-## When to use it
-- Indications, alternatives, contraindications, and when to get help.
+## Purpose and selection
+- Name the procedure and what a successful result would accomplish.
+- List indications, reasonable alternatives, and contraindications. Identify when additional expertise or a different setting is needed.
 
-## Preparation
-- Consent, equipment, positioning, and safety checks. Include analgesia or anaesthesia when relevant.
+## Prepare
+- Explain benefits, risks, alternatives, and consent.
+- Specify site, position, equipment, personnel, and any analgesia or anaesthesia.
+- Record safety checks that matter for this procedure, such as laterality, allergies, or relevant tests.
 
-## Technique
-- List the steps in order. Mark the checkpoints that confirm progress and when to stop or ask for help.
+## Perform
+1. Establish the field and identify landmarks.
+2. Describe the sequence and the cues that confirm each critical step.
+3. Give the endpoint and how to verify completion.
 
-## Complications and aftercare
-- What to monitor, how to recognize important complications, and the immediate response.
-- Completion criteria, follow-up, and instructions after the procedure.
+## Troubleshoot
+- Describe common ways the procedure fails and how to recognize them.
+- For important complications, state the signs, immediate response, and when to stop or get help.
 
-## Documentation and references
-- Details worth recording, such as site, technique, findings, specimens, and complications.
-- Link the procedure reference or local protocol.
+## Aftercare and documentation
+- Specify monitoring, specimen handling, and follow-up when applicable.
+- Record site, technique, findings, complications, and disposition.
+- Link the technique reference or local protocol.

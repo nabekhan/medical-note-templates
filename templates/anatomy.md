@@ -1,18 +1,23 @@
 # Anatomy
 
-## Orientation
-- Name the structure or region. Describe where it is, its boundaries, and useful landmarks.
+## Orient yourself
+- Name the structure or region. Locate it using surface landmarks, boundaries, and adjacent compartments.
+- Note the best plane, view, or image for identifying it.
 
-## Structures and relationships
-- Identify the parts, their neighbours, and key contents or routes through the region.
-- For a single structure, add its important course or attachments. For a region, group structures by compartment or function.
+## Map the structure
+- Describe its parts, layers, and relationships in a consistent direction.
+- For a region, group the contents by compartment and trace what enters or leaves.
+- For a single structure, trace its course and branches, or its attachments and termination.
 
-## Function
-- Describe the action or role. Add relevant innervation, blood supply, or drainage.
+## Trace supply and drainage
+- Identify relevant arterial supply, venous and lymphatic drainage, and innervation.
+- For nerves, trace origin and distribution. Distinguish motor, sensory, or autonomic functions when relevant.
 
-## Clinical application
-- Connect a lesion, examination finding, image, or procedure to the anatomy.
-- Include a variant only if it changes interpretation or technique.
+## Explain function
+- Connect position and structure to movement, sensation, or organ function.
+- Describe variants only when they affect identification, function, or clinical care.
 
-## Diagram or reference
-- Link a labelled image, atlas plate, or source if useful.
+## Apply it
+- Connect a lesion to the expected deficit. Work backwards from a finding to a likely site when useful.
+- Identify landmarks used in examination, imaging, or procedures.
+- Link a labelled image, atlas plate, or practical reference.

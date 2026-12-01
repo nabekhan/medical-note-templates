@@ -1,15 +1,20 @@
 # Concept
 
-## Core idea
-- Define the concept, process, or term in one or two sentences.
+## Define it
+- Name the term, process, or principle. Distinguish it from a term it is often confused with.
 
-## How it works
-- Explain the steps or relationships that make the concept useful.
-- For a hormone, consider its source, stimulus, target, and feedback loop.
-- For a nutrient, consider its sources, role, and the effects of deficiency or excess.
+## Explain how it works
+- Identify the inputs, key steps, and effects. Explain what regulates or limits the process.
+- For a hormone, trace production, stimulus, target, receptor effect, and feedback.
+- For a nutrient, trace sources, absorption, storage or metabolism, and physiological roles.
 
-## Application
-- Give one clinical example, prediction, or common misconception if useful.
+## Predict what changes
+- Explain what changes when the process is disrupted. Connect the mechanism to an observation or symptom.
+- For hormones or nutrients, compare deficiency, excess, and resistance when relevant.
 
-## Source
-- A reference, figure, or linked note that explains the concept.
+## Apply the concept
+- Use a worked example or a question that can be answered from the mechanism.
+- Note a useful measurement and what it does or does not show. Link an investigation or condition note if the clinical workup needs more detail.
+
+## Sources
+- Link a diagram, reference, or related note that supports the explanation.

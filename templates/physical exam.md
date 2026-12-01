@@ -1,15 +1,23 @@
 # Physical examination
 
 ## Purpose
-- State the clinical question and which findings would change the next step.
+- Name the system, region, or manoeuvre and the clinical question it addresses.
+- Identify the structure or function being tested and why the result matters.
 
-## Setup and technique
-- Position, consent, exposure, and equipment as applicable.
-- List the examination or manoeuvre in the order it is performed. State how to elicit and recognize a positive finding.
+## Set up
+- Explain the examination, obtain consent, and position the patient.
+- Specify exposure, equipment, and comfort or safety precautions that affect the exam.
 
-## Interpretation
-- Expected findings, meaningful abnormalities, and what they suggest.
-- Confounders and limitations. Explain what a negative result still leaves open.
+## Perform the examination
+1. Observe the patient, movement, or region before contact.
+2. Use the relevant components in the correct order. Include landmarks, technique, and comparison with the opposite side when useful.
+3. Add targeted manoeuvres. For each, describe position, examiner action, and what counts as positive.
 
-## Source
-- Examination reference or evidence for any test performance estimate.
+## Interpret findings
+- Describe the expected response and what an abnormal response suggests. Link abnormal findings to anatomy or physiology.
+- Identify findings that need urgent action and combinations that distinguish common possibilities.
+- Explain what a normal result leaves open. Note technique or patient factors that can make the exam misleading.
+
+## Document and follow up
+- Record the side, location, severity or grade, and meaningful negatives when relevant.
+- State what the findings would prompt next. Link a technique demonstration or source for any performance estimate.

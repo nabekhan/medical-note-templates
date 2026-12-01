@@ -1,14 +1,23 @@
 # Case reasoning
 
-## Case
-- Use a fictional or de-identified case. Summarize the presentation in one sentence with context, time course, and key findings.
+## Present the case
+- Use a fictional or de-identified case. State the setting and the decision at hand.
+- Summarize the presentation in one sentence using context, time course, and key findings.
 
-## Reasoning before the outcome
-- Compare the leading possibilities using the findings available at the time.
-- What was uncertain? Which question, test, or finding would most change the next decision?
+## Reason with the information available
+- Rank a short differential. Give evidence for and against each leading possibility.
+- Include a time-critical alternative if plausible. Explain what makes it urgent.
+- Identify one uncertainty and the next question, exam finding, or result that would help resolve it.
 
-## Next step and outcome
-- Record the proposed or chosen action and why. Add the outcome only if known.
+## Work through the next decision
+1. Choose a next action using the information available at that point.
+2. Explain why it is preferable to the closest alternative.
+3. If more information becomes available, update the differential and plan before looking at the outcome.
 
-## Learning point
-- What would you do differently in a similar case? Record one question to follow up.
+## Review the outcome
+- Record what happened if known. Identify which clue changed the reasoning and which clue was misleading.
+- Separate what could be known at the time from what became clear later.
+
+## Apply the lesson
+- State one thing to do differently in a similar case.
+- Write one question to take to a supervisor or look up. Add the source and answer when available.

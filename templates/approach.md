@@ -1,20 +1,40 @@
 # Approach to a presentation
 
-## Scope and immediate risks
-- Define the presenting problem, population, and setting.
-- Which findings require action now, and which diagnoses must be considered early?
+## Define the problem
+- Name the symptom, sign, or abnormal result. Specify the population and care setting.
+- Define useful cutoffs or subtypes when they change the approach.
+- Explain the mechanisms that give rise to the presentation.
 
-## Organize the differential
-- Group causes in a way that fits the presentation, such as by anatomy, mechanism, or time course.
-- Prioritize common and dangerous causes. Give the findings that distinguish the leading possibilities.
+## Identify immediate risks
+- List red flags. Pair each with the concern it raises and what needs to happen now.
+- Name time-critical diagnoses and what can be done before confirmation.
+- For an acute pathway, identify who needs early help and which assessment and treatment steps can run in parallel.
 
-## Focused assessment
-- History and examination findings that move the differential.
-- First tests and what to do with their results. Include a second step when the initial findings are inconclusive.
+## Build the differential
+- Group causes by the anatomy, mechanism, or time course that best fits the presentation. Use VITAMIN C/D to check for missed categories when useful.
+- Prioritize common causes and dangerous mimics in the stated setting.
+- Give one clue for or against each leading possibility. Use `*` for common causes if helpful.
 
-## Initial management and disposition
-- What to do while the cause is uncertain.
-- When to escalate, refer, admit, or arrange follow-up. Include return precautions when relevant.
+## Narrow the possibilities
+### History
+- Ask about onset, evolution, associated symptoms, exposures, medications, and risk factors that change the ranking.
+
+### Physical examination
+- List targeted findings and key negatives. State what each adds to the differential.
+
+### Investigations
+- Start with tests that could change treatment or disposition. Link each to a question.
+- Explain what to do with positive, negative, or equivocal results. Include a next step if the initial workup is unrevealing.
+- Name any decision rule and who it applies to.
+
+## Manage and reassess
+### Initial management
+- Describe what to do while the cause is uncertain. Link to condition notes for diagnosis-specific treatment.
+- For a known emergency, give the trigger for definitive treatment and any important exceptions. Add a timeline only when the order or timing matters.
+
+### Reassessment and disposition
+- Give reassessment targets, timing, and signs that the initial plan is failing.
+- State when to consult, transfer, admit, or discharge. Include follow-up and return precautions.
 
 ## Sources
-- References and any pathway tied to a particular setting.
+- Link the relevant guidance or local pathway. Record its version and scope for time-critical steps or thresholds.

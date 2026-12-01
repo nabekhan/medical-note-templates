@@ -1,20 +1,31 @@
 # Investigation
 
-## Clinical question
-- What does the test measure or show? When would it change a decision?
-- Specify the test's role, such as screening, diagnosis, or monitoring.
+## What the test measures
+- Name the test and explain the physiology, anatomy, or measurement behind it.
+- Explain how that measurement answers a clinical question.
 
-## Ordering and preparation
-- Timing, preparation, and specimen requirements or imaging protocol when they affect the result.
-- Precautions or contraindications that change test selection.
+## When to order it
+- State whether the aim is screening, diagnosis, severity assessment, or monitoring.
+- Identify when the result changes care. Note when another test or no test is preferable.
 
-## Interpretation and next step
-- Expected findings, meaningful patterns, and what to do with an abnormal or equivocal result.
-- For a lab test, include units and the applicable lab's reference interval or decision threshold when needed. Distinguish the two.
+## Preparation and collection
+### Laboratory tests
+- Record the specimen, timing, and preparation when they affect interpretation.
+- Include collection or handling requirements from the performing lab when relevant.
 
-## Limitations
-- Common misleading results and relevant effects of timing, technique, or pretest probability.
-- Include test performance only when it helps interpret the result. Specify the setting and comparator.
+### Imaging and other studies
+- Specify the relevant protocol, patient preparation, and important contraindications or precautions.
+- Explain when technique, contrast, or views affect interpretation.
+
+## Interpret the result
+- Describe expected findings and meaningful abnormal patterns. Explain relevant mechanisms.
+- Give units and the applicable reference interval. Distinguish reference intervals, decision thresholds, and critical reporting values.
+- Describe high, low, or equivocal results and how a trend or paired test changes interpretation.
+
+## Limits and next steps
+- Explain common false positives and negatives, including effects of timing, technique, and pretest probability.
+- Report test performance only when useful. Specify population, threshold, and reference standard.
+- State when to confirm, repeat, follow a reflex pathway, or escalate.
 
 ## Sources
-- Laboratory, protocol, guideline, or study used for the details above.
+- Link the performing lab, protocol, study, or guideline for specific cutoffs or instructions.

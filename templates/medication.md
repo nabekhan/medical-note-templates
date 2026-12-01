@@ -1,19 +1,33 @@
 # Medication
 
-## Role and mechanism
-- State the drug or class and the indications covered by this note.
-- Explain how it works and when to choose it over relevant alternatives.
+## What it is
+- Give the generic name, class, and relevant formulations.
+- Explain the target and downstream effect. Connect the mechanism to the benefit or adverse effects when useful.
 
-## Prescribing
-- For the relevant indication and population, note formulation, route, starting dose, titration, and duration when applicable.
-- Include dose adjustments or stopping instructions when they change prescribing.
+## Where it fits
+- List the indications covered. Distinguish authorized uses from off-label uses when relevant.
+- Identify where it sits in treatment and when a similar option is a better fit.
+- Describe the expected benefit and time to response. Note trade-offs that affect selection, such as sedation, monitoring, or access.
 
-## Safety and monitoring
-- Contraindications, significant interactions, and common or serious adverse effects that matter for this use.
-- What to check before and after starting, when to check it, and what would prompt a change.
+## How to prescribe
+- Specify the indication, population, formulation, route, and schedule for each regimen.
+- Record starting dose, titration, usual range or maximum, and treatment duration as appropriate.
+- Note when to adjust for renal or hepatic function, age, weight, pregnancy, or breastfeeding.
+- Give stopping or tapering instructions when applicable.
 
-## Counselling
-- How to take it, expected benefit, and when to seek advice.
+## Safety
+### Contraindications and precautions
+- Separate reasons to avoid the drug from situations that need caution or an adjustment.
+
+### Adverse effects
+- Separate common effects from serious ones. Give practical prevention or response measures where relevant.
+
+### Interactions
+- Name the interacting medicine or substance, expected effect, and action to take.
+
+## Monitoring and counselling
+- List baseline checks and follow-up measures for benefit and harm. Give timing and what would trigger an adjustment.
+- Explain how to take it, what improvement to expect, and when to seek advice.
 
 ## Sources
-- Product monograph or prescribing reference and the guideline used for treatment context.
+- Link the product monograph or prescribing reference and guideline. Include version, jurisdiction, and population where they affect the recommendation.

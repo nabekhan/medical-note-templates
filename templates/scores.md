@@ -1,14 +1,21 @@
 # Clinical scores and decision rules
 
-## Purpose and eligible population
-- Identify the score or rule, the decision it supports, and who it was validated for.
+## Purpose and scope
+- Name the tool and the decision it supports. State the outcome and time horizon if it predicts risk.
+- Identify the setting and population for which it was developed or validated. List key exclusions.
 
-## Inputs and calculation
-- Provide variables, units, and scoring. Note how missing values are handled if specified.
+## Calculate
+- Define each input, units, timing, and scoring or branching rule.
+- Explain how to handle missing or ambiguous inputs if the rule specifies it.
+- Add a short worked calculation if it clarifies the method.
 
-## Interpretation
-- Link each relevant threshold to the corresponding decision. Include the outcome and time horizon when applicable.
+## Interpret
+- Map each relevant result or range to its meaning and recommended action, if one is specified.
+- Distinguish the original rule from action thresholds set by a separate guideline.
 
-## Limits and source
-- Exclusions and settings where the rule may perform differently.
-- Link the original rule or validated version and the source for any action thresholds.
+## Limits
+- Describe where performance may differ, including populations and settings.
+- State when a result should prompt reassessment or when the rule does not apply.
+
+## Sources
+- Link the original rule, validation, or guideline and specify the version.

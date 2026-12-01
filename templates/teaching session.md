@@ -1,16 +1,22 @@
 # Teaching session
 
-## Session
-- Topic, presenter or source, date, and intended audience.
+## Identify the session
+- Record topic, presenter, date, and setting.
+- Link slides, a handout, or a recording. Add page numbers or timestamps for key points.
 
-## Objectives or takeaways
-- What should a learner be able to explain, recognize, or do after the session?
+## State the learning objectives
+- List what the learner should be able to explain, recognize, or do.
+- Identify the prior knowledge needed for the central point.
 
-## Notes
-- Organize the main points by objective or topic. Capture a case, demonstration, or decision example if useful.
+## Organize the notes
+- Group the main points by objective. Explain the reasoning or mechanism behind each key takeaway.
+- Record a worked example, clinical decision, or demonstration when it helps explain a point.
+- Attribute local practice or instructor preference when it differs from published guidance.
 
-## Questions to revisit
-- Record unanswered questions or one short recall question.
+## Check understanding
+1. Write a recall or application question about the central point.
+2. Try it before checking the answer.
+3. Add a short explanation and point to the relevant part of the session.
 
-## Materials
-- Link slides, recording timestamps, handouts, or references.
+## Follow up
+- Record unanswered questions. Link the relevant condition, approach, or evidence note when available.

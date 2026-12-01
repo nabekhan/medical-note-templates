@@ -1,17 +1,23 @@
 # Evidence appraisal
 
-## Citation and question
-- Link the article. State the study question and the population, comparison, and outcomes when applicable.
+## Identify the paper and question
+- Record the citation and link. State what decision the study might inform.
+- Define the participants, intervention or exposure, comparator, and outcomes as applicable.
 
-## Design
-- Describe how participants were selected, what was measured, and over what period.
+## Check how the study was done
+- Identify design, recruitment, setting, and follow-up.
+- Explain how groups were assigned or selected, how outcomes were measured, and how missing data were handled.
+- Choose the appraisal criteria that fit the design.
 
-## Results
-- Summarize the primary result and precision. Include absolute effects and harms when reported and relevant.
+## Read the results
+- Record the primary outcome, effect estimate, and uncertainty. Include denominators, time horizon, and absolute effects when available.
+- Note relevant harms and whether secondary or subgroup findings were planned.
+- Distinguish what the authors reported from your interpretation.
 
-## Appraisal
-- Which design or reporting limitations most affect confidence in the result?
-- Separate the findings from the authors' interpretation. Note relevant funding or conflicts.
+## Assess confidence
+- Identify the most consequential sources of bias or imprecision. Explain their likely impact when possible.
+- Consider relevant funding, conflicts, and discrepancies between the protocol and the report.
 
-## Applicability
-- Who does this apply to? What would change in practice, and what remains uncertain?
+## Apply the result
+- Compare the study population and setting with the group you care about.
+- State what the results support doing now and what question remains open.
