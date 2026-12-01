@@ -1,59 +1,20 @@
----
-aliases: 
-tags:
----
-# Overview
-- **Chief concern:** *e.g., syncope, thrombocytosis, cough*
-- Patient setting or population: *e.g., adult outpatient, paediatric ED*
-- Use this approach when...
-- Other good to know information for clinical understanding (*e.g. relevant pathophysiology like thrombocytes arise from megakaryocytes*, definitions)
+# Approach to a presentation
 
-# Red Flags
-- Clinical features that mandate urgent intervention or specialist consultation
+## Scope and immediate risks
+- Define the presenting problem, population, and setting.
+- Which findings require action now, and which diagnoses must be considered early?
 
-# Can’t-Miss Diagnoses
-- Life-threatening or high-risk conditions to exclude early
+## Organize the differential
+- Group causes in a way that fits the presentation, such as by anatomy, mechanism, or time course.
+- Prioritize common and dangerous causes. Give the findings that distinguish the leading possibilities.
 
-#  Differential Diagnosis
-- Organize causes by category (e.g., spurious, reactive, clonal, familial)
-	- Define the category (eg. reactive: when conditions extrinsic (to the hematopoietic stem cell) leads to persistent stimulation of megakaryopoiesis)
-- Or by system (e.g., infectious, neoplastic, inflammatory)
-- Include benign, common, and rare causes
-- Flag mimics, typical presentations, and differentiating features
+## Focused assessment
+- History and examination findings that move the differential.
+- First tests and what to do with their results. Include a second step when the initial findings are inconclusive.
 
-# Investigations
-### General Principles
-- 
-### History
-- Focused questions by key diagnostic pivot points
-	- Onset, duration, associated symptoms
-	- Triggers, exposures, meds, comorbidities
-### Physical Exams
-- Signs that narrow or support differential
-- Include key negatives (e.g., no JVP elevation, no hepatosplenomegaly)
-### Labs/Imaging
-- Initial labs and imaging and what they rule in/out
-- Reflexive or advanced labs depending on findings
-### Special Tests
-- Maneuvers, scoring tools, or decision aids (e.g., ECG, PAS score)
+## Initial management and disposition
+- What to do while the cause is uncertain.
+- When to escalate, refer, admit, or arrange follow-up. Include return precautions when relevant.
 
-# Management Framework
-### General Principles
-- Treat the Underlying Cause
-- Lifestyle, education, multidisciplinary care
-### Immediate Stabilization (if applicable)
-* Analgesia, ABCs, empiric therapy if warranted, symptom control
-### Supportive Care
-- Fluids, oxygen, symptomatic measures  
-### Etiology‑Specific Treatment
-- Dependent on etiology
-* Examples of interventions for common categories
-### When to Refer
-- Criteria for subspecialty referral or admission
-
-# Disposition & Follow‑Up
-* Admission vs discharge criteria
-* Outpatient follow‑up timeline and red‑flag return precautions
-
-# Notes
-- Anything that does not fit in the above sections that is important to know
+## Sources
+- References and any pathway tied to a particular setting.

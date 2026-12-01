@@ -1,61 +1,18 @@
----
-aliases:
-tags:
----
-# Description
-- What is it? (e.g., muscle, nerve, organ)
+# Anatomy
 
-# Location
-- Location and regional relationships (e.g., anterior thigh, deep to fascia lata)
+## Orientation
+- Name the structure or region. Describe where it is, its boundaries, and useful landmarks.
 
-# Function
-- Primary function(s)
-- Secondary/supportive functions
-- Physiological or mechanical roles
+## Structures and relationships
+- Identify the parts, their neighbours, and key contents or routes through the region.
+- For a single structure, add its important course or attachments. For a region, group structures by compartment or function.
 
-# Structure
-- Physical characteristics (size, shape, tissue type)
-- Subdivisions (e.g., lobes, branches, heads)
-- Layers or coverings (e.g., peritoneum, epineurium)
+## Function
+- Describe the action or role. Add relevant innervation, blood supply, or drainage.
 
-# Clinical Significance
-- Injuries, pathologies, syndromes
-- Relevant exams or diagnostic maneuvers
-	- Physical exams and maneuvers that can assess function/structure of anatomical part
-	- Appearance on X-ray, MRI, CT, or ultrasound and key radiographic landmarks
-- Surgical relevance
+## Clinical application
+- Connect a lesion, examination finding, image, or procedure to the anatomy.
+- Include a variant only if it changes interpretation or technique.
 
-# Relationships
-- Borders and neighbouring structures
-- Compartments or spaces
-- Relevant surface landmarks
-
-# Innervation
-- Nerve supply (type and level: motor, sensory, autonomic)
-
-# Origin
-- (For muscles: proximal attachment)
-- (For vessels: parent artery/vein)
-- (For nerves: root or nucleus)
-- (For organs: embryologic derivation)
-
-# Insertion / Termination
-- (For muscles: distal attachment)
-- (For nerves: target structures)
-- (For vessels: drainage or supply areas)
-- (For ducts: outlet or opening)
-
-# Variants
-- Common anatomical variations
-- Congenital anomalies
-
-# Vascular Supply
-- Arterial supply
-- Venous drainage
-- Lymphatic drainage
-
-# Lymphatics
-- Associated lymph nodes or drainage path
-
-# Notes
-- Anything that does not fit in the above sections that is important to know
+## Diagram or reference
+- Link a labelled image, atlas plate, or source if useful.

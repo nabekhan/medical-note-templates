@@ -1,48 +1,17 @@
----
-aliases: 
-tags:
----
-# Description
-- What it is, theoretical foundation, main goals  
-- Where it fits in care pathways (e.g., first-line, adjunctive)
+# Psychotherapy
 
-# Theory
-- Core model (CBT, psychodynamic, interpersonal, etc.)  
-- Mechanisms of change (e.g., cognitive restructuring, behavioural activation)
+## Focus and fit
+- Name the therapy and the problem it addresses. Define the treatment goal and when an alternative or adaptation may fit better.
 
-# Indications
-- Conditions/symptoms it’s used for  
-- Patient factors predicting good response
+## How it works
+- Explain the model of the problem and what the therapy aims to change.
 
-# Contraindications
-- When not to use (risks, barriers, poor fit)
+## What sessions involve
+- Usual format and course, core techniques, and practice between sessions when applicable.
+- Briefly illustrate a representative technique if useful.
 
-# Delivery
-- Individual vs group, in-person vs virtual  
-- Typical duration (# sessions, frequency, time to effect)  
-- Manualized vs flexible
+## Progress and follow-up
+- How to assess response and decide when to adapt, stop, or refer.
 
-# Session Structure
-- Usual flow (agenda → intervention → wrap-up)  
-- Phases if relevant (assessment, working, termination)
-
-# Core Techniques
-- Key strategies used  
-- Therapist stance (e.g., collaborative, supportive, directive)
-
-# Monitoring
-- How progress is tracked (rating scales, check-ins)  
-- What to do if not improving
-
-# Adaptations
-- Variations for special populations (youth, perinatal, comorbidity, brief versions)
-
-# Completion & Follow-Up
-- Criteria for ending  
-- Relapse prevention, booster sessions, self-management tools
-
-# Example
-- Short vignette of use in practice
-
-# Notes
-- Pearls, pitfalls, links to manuals/worksheets
+## Sources
+- Treatment manual, guideline, or evidence for the stated population.

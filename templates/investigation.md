@@ -1,46 +1,20 @@
----
-aliases:
-tags:
----
-# Description
-- ⭐ Imaging modality & sequence (e.g., CT chest w/ IV contrast)  
-- 🧪 Sample / specimen type (e.g., serum, whole blood)  
+# Investigation
 
-# Purpose
-- What does this investigation clarify or rule out?
+## Clinical question
+- What does the test measure or show? When would it change a decision?
+- Specify the test's role, such as screening, diagnosis, or monitoring.
 
-# Indications
-- Typical scenarios, guideline thresholds, pre-test probability notes  
+## Ordering and preparation
+- Timing, preparation, and specimen requirements or imaging protocol when they affect the result.
+- Precautions or contraindications that change test selection.
 
-# Contraindications & Precautions
-- Allergies (contrast, latex), pregnancy, implants, renal function, etc.
+## Interpretation and next step
+- Expected findings, meaningful patterns, and what to do with an abnormal or equivocal result.
+- For a lab test, include units and the applicable lab's reference interval or decision threshold when needed. Distinguish the two.
 
-# Procedure
-### Patient Prep
-- Fasting, hydration, meds to hold, consent points  
-### Technique
-- ⭐ Scanner settings, phases, patient positioning  
-- 🧪 Collection tube colour, anticoagulant, handling instructions  
-### Variants
-- Portable vs. departmental, low-dose protocols, reflex testing
+## Limitations
+- Common misleading results and relevant effects of timing, technique, or pretest probability.
+- Include test performance only when it helps interpret the result. Specify the setting and comparator.
 
-# Normal Findings
-- Expected appearances / reference ranges  
-- Key anatomic landmarks or values worth memorizing
-
-# Interpretation Results
-- Classic pathologic signs, pattern recognition, common mimics  
-- Sensitivity / specificity, likelihood ratios if known  
-
-# Limitations
-- ⭐ Artifacts (motion, metal, beam hardening)  
-- 🧪 Haemolysis, lipaemia, timing of draw  
-- Clinical confounders (comorbidities, medications)
-
-# Safety and Risks
-- ⭐ Radiation dose (mGy, DLP) & ALARA notes  
-- Contrast nephropathy risk & prophylaxis  
-- 🧪 Bleeding, infection, needlestick injuries  
-
-# Notes
-- Include anything that didnt fit above in here
+## Sources
+- Laboratory, protocol, guideline, or study used for the details above.

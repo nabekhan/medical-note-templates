@@ -1,35 +1,15 @@
----
-aliases: 
-tags:
----
-# Purpose
-- What are you looking for? (e.g., volume status, murmurs, focal deficits)
+# Physical examination
 
-# Principles
-- Considerations throughout exam
+## Purpose
+- State the clinical question and which findings would change the next step.
 
-# Inspection
-- General appearance
-- Skin/nails
-- Posture, gait, deformities
+## Setup and technique
+- Position, consent, exposure, and equipment as applicable.
+- List the examination or manoeuvre in the order it is performed. State how to elicit and recognize a positive finding.
 
-# Palpation
-- Tenderness
-- Masses, thrills, pulses
-- Temperature, turgor
+## Interpretation
+- Expected findings, meaningful abnormalities, and what they suggest.
+- Confounders and limitations. Explain what a negative result still leaves open.
 
-# Percussion
-- Note resonance, dullness, or tympany (if applicable)
-
-# Auscultation
-- Sounds (e.g., heart, breath, bowel)
-- Location-specific findings
-
-# Special Tests
-- Named tests (e.g., Murphy's, Brudzinski's, McMurray’s)
-- Provocative maneuvers (e.g., straight leg raise)
-
-# Notes
-- Red flags
-- Pearls/pitfalls
-- Related guidelines or scoring systems
+## Source
+- Examination reference or evidence for any test performance estimate.
