@@ -6,7 +6,7 @@ Reusable Markdown outlines for medical study, teaching, and clinical documentati
 
 | To write about… | Template |
 | --- | --- |
-| A known diagnosis | [Condition](templates/condition.md) |
+| A known diagnosis, from mechanism and presentation through management | [Condition](templates/condition.md) |
 | A symptom or finding before the diagnosis is known | [Approach to a presentation](templates/approach.md) |
 | A condition where the sequence and timing of actions matter | [Emergency condition](templates/condition%20emergency.md) |
 | An anatomical structure or region | [Anatomy](templates/anatomy.md) |
@@ -29,7 +29,7 @@ There is also an [audio embed snippet](snippets/audio.md).
 ## Design references
 
 - [StudyVault](https://github.com/ctrlaltwill/StudyVault/tree/main/System/Templates) provided examples of condition, concept, lecture, and workshop notes. The lecture and workshop examples use the same basic outline, so one teaching session template covers both.
-- [UC San Diego’s illness script handout](https://ucsdim.com/wp-content/uploads/2019/11/clinical-reasoning-curriculum-diagnostic-schema-and-illness-scripts-handout.pdf), [Penn Frameworks](https://www.med.upenn.edu/frameworks/), and [The Clinical Problem Solvers](https://clinicalproblemsolving.com/reasoning-content/) informed the clinical snapshot and the use of presentation-specific groupings in the approach template.
+- [UC San Diego’s illness script handout](https://ucsdim.com/wp-content/uploads/2019/11/clinical-reasoning-curriculum-diagnostic-schema-and-illness-scripts-handout.pdf), [Penn Frameworks](https://www.med.upenn.edu/frameworks/), and [The Clinical Problem Solvers](https://clinicalproblemsolving.com/reasoning-content/) informed the use of presentation-specific groupings in the approach template.
 - The [MedEdPORTAL illness script worksheet](https://www.mededportal.org/doi/full/10.15766/mep_2374-8265.10445) and the [SNAPPS case presentation model](https://pubmed.ncbi.nlm.nih.gov/14507619/) informed the case reasoning template.
 - The [GenAI Medical Education prompt library](https://github.com/omarzbaba/GenAI-Medical-Education/tree/main/library/pillar-1-learning/prompts) provided examples of comparison by discriminating features and of tracing claims to their sources. A [published study of generated medical education materials](https://pmc.ncbi.nlm.nih.gov/articles/PMC10852982/#T2) gave a reference point for broad disease summaries and reported limits when using them as complete study guides.
 - [Critical Appraisal Skills Programme checklists](https://casp-uk.net/casp-tools-checklists/) informed the evidence appraisal template. Use the checklist for the study design when a fuller appraisal is needed.
