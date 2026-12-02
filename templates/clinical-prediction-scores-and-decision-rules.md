@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Clinical prediction scores and decision rules
 
 ## Clinical Indication and Eligibility

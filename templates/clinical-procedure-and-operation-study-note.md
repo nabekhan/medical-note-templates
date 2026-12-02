@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Clinical procedure and operation study note
 
 ## Indications, Contraindications, and Alternatives

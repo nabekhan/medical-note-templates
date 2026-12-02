@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Medical concept and mechanism
 
 ## Definition

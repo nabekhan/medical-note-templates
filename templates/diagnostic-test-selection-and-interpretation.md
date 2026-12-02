@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Diagnostic test selection and interpretation
 
 ## Test Principle and Purpose

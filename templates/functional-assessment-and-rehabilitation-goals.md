@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Functional assessment and rehabilitation goals
 
 ## Indication and Patient Priorities

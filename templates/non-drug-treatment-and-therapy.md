@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Non-drug treatment and therapy
 
 ## Treatment Objectives and Mechanism

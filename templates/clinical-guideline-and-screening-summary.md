@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Clinical guideline and screening summary
 
 ## Source and Scope

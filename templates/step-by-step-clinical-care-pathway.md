@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Step-by-step clinical care pathway
 
 ## Purpose and Eligibility

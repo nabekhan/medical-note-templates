@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Physical examination and bedside manoeuvres
 
 ## Indications

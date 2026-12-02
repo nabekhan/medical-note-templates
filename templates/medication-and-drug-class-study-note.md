@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Medication and drug class study note
 
 ## Drug Class and Mechanism of Action

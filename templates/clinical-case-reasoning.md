@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Clinical case reasoning
 
 ## Case Presentation

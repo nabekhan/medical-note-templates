@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Anatomical structures and regions
 
 ## Location and Landmarks

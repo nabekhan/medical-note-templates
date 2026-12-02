@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Research paper critical appraisal
 
 ## Citation and Research Question

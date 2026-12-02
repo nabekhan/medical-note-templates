@@ -1,3 +1,8 @@
+---
+aliases:
+tags:
+---
+
 # Diagnostic approach to a symptom or finding
 
 ## Definition and Clinical Context
