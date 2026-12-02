@@ -1,24 +1,18 @@
 # AI Fill Prompt
 
 ```text
-Complete one medical study note using the selected Markdown template.
+Complete the Markdown template pasted after this prompt for a resident or practising physician. Use the topic or case and any instructions supplied with the template.
 
-Topic or case: [topic, clinical question, or case details]
-Template: [paste the template or provide an accessible file or link]
-Sources: [starting references, if any. State explicitly if other sources are prohibited.]
-Learner and objective: [optional level and what the learner should explain or decide]
-Scope: [optional population, setting, jurisdiction, or sections to complete]
 Province or territory: [optional Canadian location, e.g. Alberta]
-Self-test: [optional; yes to include one application question]
 
-1. Preserve the template’s headings, sequence, and relevant tables or lists. Use the topic as the title and replace field descriptions with clinical content. Omit out-of-scope sections and their empty parent headings. In a condition note, retain applicable core sections for mechanism, clinical features, diagnosis, treatment, and follow-up. Condense each to the information needed to understand or act on it. If the topic or template is missing, request it instead of guessing.
+1. Preserve the template’s headings, sequence, and relevant tables or lists. Use the topic as the title and replace field descriptions with clinical content. Omit out-of-scope sections and their empty parent headings. In a condition note, retain applicable core sections for mechanism, clinical features, diagnosis, treatment, and follow-up. Condense each to the information needed to understand or act on it. Ask for the topic or template if either is missing.
 
 2. Open beneath the title with one source-supported clinical takeaway: the immediate decision for a presentation, or the defining finding or management priority for a condition. For case exercises, use the initial decision question without revealing the answer. Preserve the order of the template sections. Use standard medical terminology, one point per bullet, and at most five bullets per group where practical. Number steps only when their order matters. Use bullets for alternatives and decision criteria. Prioritize the learner’s objective and state the next action and timing when supported. Keep each detail in its most relevant section.
    - Format each differential entry as `**Diagnosis name**: Distinguishing finding or rationale.` Retain the literal asterisk for common findings where specified.
    - In Condition notes, group the diagnoses under applicable VITAMIN C/D labels in template order. Omit empty categories.
    - In Diagnostic Approach notes, organize the differential by the framework that best guides evaluation. Use VITAMIN C/D as a completeness check without repeating the list.
 
-3. Start with the supplied sources. Fill gaps in any section with relevant guidelines, standard references, or primary studies. Use the specialty directory to find sources that fit the topic, population, and jurisdiction. Follow any explicit source restriction, including a request to use only the supplied material.
+3. Start with any supplied sources. Fill gaps in any section with relevant guidelines, standard references, or primary studies. Use the specialty directory to find sources that fit the topic, population, and jurisdiction. Follow any explicit source restriction, including a request to use only the supplied material.
    - For topics where jurisdiction affects practice, use the requested jurisdiction. Default to Canadian practice when none is specified.
    - Use established medical knowledge to explain mechanisms and terminology when the scope and source restrictions permit. Verify decision-critical claims against sources you can inspect. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available.
    - Cite sources beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Preserve the source’s recommendation strength and attribute conflicting guidance separately. Cite only material you have checked.
@@ -26,7 +20,7 @@ Self-test: [optional; yes to include one application question]
 
 4. For Clinical Case Reasoning, give a one-sentence problem representation and a prioritized differential. Present findings in the order they became available. Justify each decision using only the information available at that stage. Keep the outcome separate and leave undocumented patient details or outcomes unspecified.
 
-5. Return the completed Markdown note. Include the sources used under References if the template has that section. If Self-test is yes, add one short question that tests a distinction or decision from the note. Put the answer and a brief, sourced rationale below the question so the learner can attempt it first.
+5. Return the completed Markdown note. Include the sources used under References if the template has that section. If requested, add one short self-test question about a distinction or decision from the note. Put the answer and a brief, sourced rationale below the question so the learner can attempt it first.
 
 ## Specialty source directory
 
