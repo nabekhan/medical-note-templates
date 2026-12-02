@@ -1,6 +1,6 @@
 # Clinical case reasoning
 
-## Case Presentation and Problem Representation
+## Case Presentation
 - Use a fictional or de-identified case. State the clinical setting and the decision under consideration.
 - Summarize the clinical context, time course, and key findings in one sentence. Withhold the diagnosis during the initial presentation.
 
@@ -19,7 +19,7 @@
 - Record what happened if known. Identify which findings changed the diagnostic ranking and which were misleading.
 - Separate what could be known at the time from what became clear later.
 
-## Debrief and Application
+## Debrief
 - State one thing to do differently in a similar case.
 - Change one important finding. Ask how the differential or next action would change, then explain the answer.
 - Write one question to take to a supervisor or look up. Add the source and answer when available. Separate lessons from the case from recommendations that apply more broadly.

@@ -1,6 +1,6 @@
 # Physical examination and bedside manoeuvres
 
-## Purpose and Indications
+## Indications
 - Specify the system, region, or manoeuvre and its clinical indication.
 - Identify the structure or function being tested and why the result matters.
 - Specify whether this is a screening examination, a focused exam, or an individual manoeuvre.

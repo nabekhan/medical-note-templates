@@ -26,19 +26,17 @@ tags:
 
 - Identify relevant modifiable and nonmodifiable risk factors. Distinguish factors that increase disease risk from findings that raise diagnostic suspicion.
 
-## Clinical Presentation
-
-### Clinical Course
+## Clinical Course
 
 - Describe onset, duration, progression, and severity. Include asymptomatic presentation and incidental detection when relevant.
 - Describe important variants and associated comorbidities.
 
-### Clinical Features
+## Clinical Features
 
 - List characteristic symptoms and signs. Put a literal `*` after each common finding.
 - Link findings to their pathophysiology when established. Highlight findings that distinguish the condition, even when uncommon.
 
-## Diagnosis and Investigations
+## Diagnostic Evaluation
 
 ### Diagnostic Criteria
 
@@ -75,7 +73,7 @@ tags:
 
 ## Management
 
-### Initial Management
+### Initial Priorities
 
 - Identify immediate priorities, indications for urgent escalation, and criteria for referral.
 
@@ -83,30 +81,28 @@ tags:
 
 - Describe primary prevention and measures to reduce recurrence when applicable.
 
-### Nonpharmacologic Management
+### Nonpharmacologic Treatment
 
 - Specify indications and goals for education, lifestyle measures, rehabilitation, or other therapies. Link a [therapy note](non-drug-treatment-and-therapy.md) for details on delivery.
 
-### Pharmacologic Management
+### Pharmacotherapy
 
 - Identify first-line treatment, alternatives, and factors that affect selection. Include dosing when central to the management decision.
 
-### Procedural and Surgical Management
+### Procedures and Surgery
 
 - State indications, referral criteria, and factors that favour alternative treatment.
 
-## Follow-up and Outcomes
-
-### Follow-up and Monitoring
+## Follow-up and Monitoring
 
 - Specify reassessment intervals, monitoring measures, and findings that would prompt a change in management. Include surveillance for recurrence or late treatment effects when applicable.
 - Link a [care pathway](step-by-step-clinical-care-pathway.md) if follow-up requires a separate timeline.
 
-### Prognosis
+## Prognosis
 
 - Describe the expected course with and without treatment when known, including recovery, recurrence, and long-term sequelae.
 
-### Complications
+## Complications
 
 - Identify common or serious complications and their implications for monitoring or counselling. Distinguish disease complications from adverse effects of treatment.
 

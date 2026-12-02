@@ -20,7 +20,7 @@
 - Describe common technical difficulties and signs of procedural failure.
 - For major complications, state the presenting findings, immediate management, and indications to stop or escalate.
 
-## Immediate Postprocedural Care and Handover
+## Postprocedural Care and Handover
 - Specify immediate monitoring, specimen handling, analgesia, and criteria for discharge or transfer.
 - Record site, technique, findings, complications, and who follows pending results when relevant.
 

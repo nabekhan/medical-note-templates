@@ -20,7 +20,7 @@
 - Give one finding for or against each leading diagnosis. Use a literal `*` to mark common causes if useful.
 
 ## Diagnostic Evaluation
-### Diagnostic Discriminators
+### Discriminating Findings
 - Identify the features that divide the differential, such as abrupt versus gradual onset.
 - For each branch, state how the differential changes and which history, examination finding, or investigation would discriminate further.
 - When localization drives the differential, identify the likely anatomic site before listing etiologies.

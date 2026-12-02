@@ -1,6 +1,6 @@
 # Anatomical structures and regions
 
-## Anatomical Location and Landmarks
+## Location and Landmarks
 - Locate the structure or region using surface anatomy, boundaries, and adjacent compartments.
 - Identify the imaging plane, projection, or dissection view that demonstrates it.
 
@@ -13,7 +13,7 @@
 - Identify relevant arterial supply, venous and lymphatic drainage, and innervation.
 - For nerves, trace origin and distribution. Distinguish motor, sensory, or autonomic functions when relevant.
 
-## Function and Anatomical Variants
+## Function and Variants
 - Connect position and structure to movement, sensation, or organ function.
 - For a joint or region, map movement to the relevant structures and show how they work together. Use a labelled view or table if it helps.
 - Describe variants only when they affect identification, function, or clinical care.

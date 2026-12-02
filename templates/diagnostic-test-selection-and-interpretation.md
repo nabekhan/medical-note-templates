@@ -1,6 +1,6 @@
 # Diagnostic test selection and interpretation
 
-## Test Principle and Clinical Purpose
+## Test Principle and Purpose
 - Identify the test and the physiologic, anatomic, or analytic basis of its measurement.
 - State the clinical question it answers and whether it is used for screening, diagnosis, staging, or monitoring.
 
@@ -8,7 +8,7 @@
 - State the indications and how the result could alter management.
 - Compare relevant alternatives. Specify when observation, repeat testing, or no testing is appropriate.
 
-## Preparation, Acquisition, and Quality
+## Preparation and Acquisition
 - Specify timing, patient preparation, contraindications, and precautions.
 - For **laboratory testing**, specify specimen type, collection, and handling requirements.
 - For **imaging**, identify the modality, views or sequences, contrast, and adequacy.

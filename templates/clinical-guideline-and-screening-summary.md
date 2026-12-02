@@ -1,10 +1,10 @@
 # Clinical guideline and screening summary
 
-## Source, Scope, and Target Population
+## Source and Scope
 - Cite the issuing organization, guideline title, date or version, and jurisdiction.
 - Specify the target population, clinical setting, and exclusions.
 
-## Clinical Recommendations
+## Recommendations
 - Use one row per decision. Keep thresholds, timing, and exceptions with the recommendation they qualify.
 - Record **recommendation strength** (how firmly the action is advised) and **evidence certainty** (how confident the authors are in the supporting findings) separately. If either is missing, write “not reported.”
 
