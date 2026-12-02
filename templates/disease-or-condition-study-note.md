@@ -46,7 +46,7 @@ tags:
 ### Differential Diagnosis
 
 - Use **VITAMIN C/D** to review plausible mimics. List up to three per category. Give a distinguishing feature for each leading alternative.
-- Identify the closest mimic and any time-critical diagnoses. Omit empty categories or mark them “not applicable” when using the list for recall.
+- Identify the closest mimic and any time-critical diagnoses. Omit categories without a plausible diagnosis.
 
   - **V**ascular
   - **I**nfectious or inflammatory
