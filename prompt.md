@@ -8,6 +8,7 @@ Template: [paste the template or provide an accessible file or link]
 Sources: [starting references, if any. State explicitly if other sources are prohibited.]
 Learner and objective: [optional level and what the learner should explain or decide]
 Scope: [optional population, setting, jurisdiction, or sections to complete]
+Province or territory: [optional Canadian location, e.g. Alberta]
 Self-test: [optional; yes to include one application question]
 
 1. Preserve the template’s headings, sequence, and relevant tables or lists. Use the topic as the title and replace field descriptions with clinical content. Omit out-of-scope sections and their empty parent headings. In a condition note, retain applicable core sections for mechanism, clinical features, diagnosis, treatment, and follow-up. Condense each to the information needed to understand or act on it. If the topic or template is missing, request it instead of guessing.
@@ -30,7 +31,7 @@ Self-test: [optional; yes to include one application question]
 ## Specialty source directory
 
 - Consult the rows relevant to the topic. Follow the requested scope and any explicit source restrictions.
-- For Canadian practice, prioritize applicable Canadian and provincial guidance. Use other North American guidance for gaps or context, and include relevant international standards. Attribute recommendations to their jurisdiction and identify differences that affect practice.
+- For Canadian practice, prioritize applicable guidance from the specified province or territory and from national Canadian sources. If Canadian guidance does not address the question, use applicable U.S. guidance. Include other North American sources and international standards when relevant. Attribute recommendations to their jurisdiction and identify differences that affect practice.
 - Verify the document, version, and population. Cite the specific document rather than the directory or organization homepage.
 - Distinguish guidelines from classifications, protocols, evidence summaries, registries, and educational resources. Do not reproduce the directory in the note.
 
