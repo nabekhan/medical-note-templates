@@ -1,5 +1,7 @@
 # Medical Note Templates
 
+[AI fill prompt](prompt.md)
+
 ## Clinical topics and decisions
 
 | Template | Use it for |
