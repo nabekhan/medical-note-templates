@@ -36,7 +36,7 @@ tags:
 
 ## Clinical Features
 
-- Characteristic symptoms and signs; common findings marked with a literal `*`
+- Characteristic symptoms and signs; common findings marked with ⭐️
 - Pathophysiology of clinically relevant findings
 - Distinguishing findings, including uncommon features
 

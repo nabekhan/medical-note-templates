@@ -24,7 +24,7 @@ tags:
   - **V**ascular, **I**nfectious or inflammatory, **T**raumatic, **A**utoimmune, **M**etabolic
   - **I**diopathic (unknown cause) or iatrogenic (caused by medical care), **N**eoplastic (related to a tumour), **C**ongenital (present from birth), **D**egenerative
 - Clinically plausible diagnoses ranked by likelihood and urgency
-- Pertinent finding for or against each leading diagnosis; common causes marked with a literal `*`
+- Pertinent finding for or against each leading diagnosis; common causes marked with ⭐️
 
 ## Diagnostic Evaluation
 
