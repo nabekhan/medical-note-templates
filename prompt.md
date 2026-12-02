@@ -14,11 +14,120 @@ Self-test: [optional; yes to include one application question]
 
 2. Open beneath the title with one source-supported clinical takeaway: the immediate decision for a presentation, or the defining finding or management priority for a condition. For case exercises, use the initial decision question without revealing the answer. Preserve the order of the template sections. Use standard medical terminology, one point per bullet, and at most five bullets per group where practical. Number steps when their order matters. Prioritize the learner’s objective and state the next action and timing when supported. Keep each detail in its most relevant section. For diagnostic approaches, use the framework that best guides the workup. Apply VITAMIN C/D where useful without repeating the differential or filling empty categories. Retain the literal asterisk for common findings where specified.
 
-3. Support clinical claims with sources you can inspect. Start with supplied sources and respect any restriction on additional sources. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available. Place citations beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Check that each cited passage supports the stated claim and population. Preserve the source’s recommendation strength, and attribute conflicting guidance separately. Distinguish screening in asymptomatic populations from diagnostic testing or case finding. Flag missing evidence in a core section if it limits the explanation or a decision. Group other material limitations in one short note. Use “Not reported” for omissions in the source and “Not verified” for support that could not be checked. Do not invent citations.
+3. Support clinical claims with sources you can inspect. Start with supplied sources and respect any restriction on additional sources. Use the specialty directory below if additional sources are allowed. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available. Place citations beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Check that each cited passage supports the stated claim and population. Preserve the source’s recommendation strength, and attribute conflicting guidance separately. Distinguish screening in asymptomatic populations from diagnostic testing or case finding. Flag missing evidence in a core section if it limits the explanation or a decision. Group other material limitations in one short note. Use “Not reported” for omissions in the source and “Not verified” for support that could not be checked. Do not invent citations.
 
 4. For Clinical Case Reasoning, give a one-sentence problem representation and a prioritized differential. Present findings in the order they became available. Justify each decision using only the information available at that stage. Keep the outcome separate and leave undocumented patient details or outcomes unspecified.
 
 5. Return the completed Markdown note. Include the sources used under References if the template has that section. If Self-test is yes, add one short question that tests a distinction or decision from the note. Put the answer and a brief, sourced rationale below the question so the learner can attempt it first.
+
+## Specialty source directory
+
+- Consult only the rows relevant to the topic. Supplied Sources and Scope take precedence.
+- For Canadian practice, prioritize applicable Canadian or provincial guidance. Identify the jurisdiction and material differences when using other guidance.
+- Verify the document, version, and population. Cite the specific document rather than the directory or organization homepage.
+- Distinguish guidelines from classifications, protocols, evidence summaries, registries, and educational resources. Do not reproduce the directory in the note.
+
+### Specialties
+
+| Specialty | Sources to consult |
+| --- | --- |
+| Anesthesiology | Canadian Anesthesiologists’ Society (CAS, Guidelines to the Practice of Anesthesia); American Society of Anesthesiologists (ASA); ASRA Pain Medicine (regional anesthesia and pain) |
+| Cardiac Surgery | Canadian Cardiovascular Society (CCS); Society of Thoracic Surgeons (STS); American Association for Thoracic Surgery (AATS); American College of Cardiology (ACC); American Heart Association (AHA) |
+| Dermatology | Canadian Dermatology Association (CDA); American Academy of Dermatology (AAD) |
+| Diagnostic Radiology | Canadian Association of Radiologists (CAR, referral and practice guidelines); American College of Radiology (ACR, Appropriateness Criteria and RADS systems) |
+| Diagnostic & Clinical Pathology | Canadian Association of Pathologists (CAP-ACP); College of American Pathologists (CAP, synoptic cancer protocols); Canadian Society of Clinical Chemists (CSCC) |
+| Diagnostic & Molecular Pathology | CAP-ACP; CAP Cancer Protocols; WHO Classification of Tumours (Blue Books) |
+| Emergency Medicine | Canadian Association of Emergency Physicians (CAEP); American College of Emergency Physicians (ACEP); Heart & Stroke and AHA for Advanced Cardiovascular Life Support (ACLS) and Pediatric Advanced Life Support (PALS) |
+| Family Medicine | Canadian Task Force on Preventive Health Care (CTFPHC); PEER Tools for Practice (University of Alberta and College of Family Physicians of Canada resources); Choosing Wisely Canada |
+| General Surgery | Canadian Association of General Surgeons (CAGS); American College of Surgeons (ACS, Advanced Trauma Life Support); Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) |
+| Hematological Pathology | CAP-ACP; WHO Classification of Haematolymphoid Tumours; CAP; International Clinical Cytometry Society (ICCS) |
+| Internal Medicine (General) | Canadian Society of Internal Medicine (CSIM); American College of Physicians (ACP); Thrombosis Canada |
+| Medical Genetics & Genomics | Canadian College of Medical Geneticists (CCMG); American College of Medical Genetics and Genomics (ACMG); Clinical Genome Resource (ClinGen) |
+| Medical Microbiology | Association of Medical Microbiology and Infectious Disease Canada (AMMI Canada); Clinical and Laboratory Standards Institute (CLSI, susceptibility standards); Infectious Diseases Society of America (IDSA); American Society for Microbiology (ASM) |
+| Neurology | Heart & Stroke Canadian Stroke Best Practice Recommendations; American Academy of Neurology (AAN); Canadian Neurological Sciences Federation (CNSF) |
+| Pediatric Neurology | Canadian Association of Child Neurology (CACN); Child Neurology Society; International League Against Epilepsy (ILAE); AAN |
+| Neuropathology | Canadian Association of Neuropathologists (CANP); WHO Classification of Central Nervous System Tumours; CAP |
+| Neurosurgery | Canadian Neurosurgical Society (CNSS); Congress of Neurological Surgeons (CNS) and American Association of Neurological Surgeons (AANS) joint guidelines; Brain Trauma Foundation |
+| Nuclear Medicine | Canadian Association of Nuclear Medicine (CANM); Society of Nuclear Medicine and Molecular Imaging (SNMMI) |
+| Obstetrics & Gynecology | Society of Obstetricians and Gynaecologists of Canada (SOGC); American College of Obstetricians and Gynecologists (ACOG); Society for Maternal-Fetal Medicine (SMFM) |
+| Ophthalmology | Canadian Ophthalmological Society (COS); American Academy of Ophthalmology (AAO, Preferred Practice Patterns) |
+| Orthopedic Surgery | Canadian Orthopaedic Association (COA); American Academy of Orthopaedic Surgeons (AAOS); AO Foundation (trauma and fractures) |
+| Otolaryngology–Head & Neck Surgery | Canadian Society of Otolaryngology–Head & Neck Surgery (CSO-HNS); American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS); National Comprehensive Cancer Network (NCCN, head and neck oncology) |
+| Pediatrics | Canadian Paediatric Society (CPS, position statements and practice points); American Academy of Pediatrics (AAP); National Advisory Committee on Immunization (NACI) |
+| Physical Medicine & Rehabilitation | Canadian Association of Physical Medicine and Rehabilitation (CAPM&R); American Academy of Physical Medicine and Rehabilitation (AAPM&R); Heart & Stroke (stroke rehabilitation); American Spinal Injury Association (ASIA) |
+| Plastic Surgery | Canadian Society of Plastic Surgeons (CSPS); American Society of Plastic Surgeons (ASPS) |
+| Psychiatry | Canadian Network for Mood and Anxiety Treatments (CANMAT); Canadian Psychiatric Association (CPA); American Psychiatric Association (APA, DSM-5-TR and practice guidelines) |
+| Public Health & Preventive Medicine | Public Health Agency of Canada (PHAC); NACI; US Centers for Disease Control and Prevention (CDC); World Health Organization (WHO) |
+| Radiation Oncology | Canadian Association of Radiation Oncology (CARO); American Society for Radiation Oncology (ASTRO); NCCN |
+| Urology | Canadian Urological Association (CUA); American Urological Association (AUA); European Association of Urology (EAU) |
+| Vascular Surgery | Canadian Society for Vascular Surgery (CSVS); Society for Vascular Surgery (SVS) |
+
+### Internal medicine subspecialties
+
+| Subspecialty | Sources to consult |
+| --- | --- |
+| Cardiology | CCS; ACC; AHA |
+| Clinical Immunology & Allergy | Canadian Society of Allergy and Clinical Immunology (CSACI); Joint Task Force on Practice Parameters of the American Academy of Allergy, Asthma & Immunology (AAAAI) and American College of Allergy, Asthma & Immunology (ACAAI) |
+| Critical Care Medicine | Canadian Critical Care Society (CCCS); Society of Critical Care Medicine (SCCM); Surviving Sepsis Campaign |
+| Endocrinology & Metabolism | Diabetes Canada; Endocrine Society; American Thyroid Association (ATA) |
+| Gastroenterology | Canadian Association of Gastroenterology (CAG); American College of Gastroenterology (ACG); American Gastroenterological Association (AGA); American Association for the Study of Liver Diseases (AASLD) |
+| Geriatric Medicine | Canadian Geriatrics Society (CGS); American Geriatrics Society (AGS, Beers Criteria); Canadian Consensus Conference on the Diagnosis and Treatment of Dementia (CCCDTD) |
+| Hematology | American Society of Hematology (ASH); Thrombosis Canada; NCCN (hematologic malignancies) |
+| Infectious Diseases | IDSA; AMMI Canada; PHAC and NACI (Canadian Immunization Guide); PHAC (sexually transmitted and blood-borne infection guidance) |
+| Medical Oncology | NCCN; American Society of Clinical Oncology (ASCO); BC Cancer and Ontario Health (Cancer Care Ontario) for provincial regimens and protocols |
+| Nephrology | Canadian Society of Nephrology (CSN); Kidney Disease: Improving Global Outcomes (KDIGO); Kidney Disease Outcomes Quality Initiative (KDOQI) |
+| Respirology | Canadian Thoracic Society (CTS); American Thoracic Society (ATS); CHEST; Global Initiative for Asthma (GINA); Global Initiative for Chronic Obstructive Lung Disease (GOLD) |
+| Rheumatology | Canadian Rheumatology Association (CRA); American College of Rheumatology (ACR); European Alliance of Associations for Rheumatology (EULAR) |
+
+### Laboratory and occupational medicine
+
+| Specialty | Sources to consult |
+| --- | --- |
+| Medical Biochemistry | CSCC; Association for Diagnostics & Laboratory Medicine (ADLM, formerly AACC); International Federation of Clinical Chemistry and Laboratory Medicine (IFCC) |
+| Occupational Medicine | Occupational and Environmental Medical Association of Canada (OEMAC); American College of Occupational and Environmental Medicine (ACOEM); Canadian Centre for Occupational Health and Safety (CCOHS) |
+
+### Surgical, obstetric, and imaging subspecialties
+
+| Subspecialty | Sources to consult |
+| --- | --- |
+| Colorectal Surgery | Canadian Society of Colon and Rectal Surgeons (CSCRS); American Society of Colon and Rectal Surgeons (ASCRS); NCCN |
+| General Surgical Oncology | Canadian Society of Surgical Oncology (CSSO); Society of Surgical Oncology (SSO); NCCN |
+| Pediatric Surgery | Canadian Association of Paediatric Surgeons (CAPS); American Pediatric Surgical Association (APSA); Children’s Oncology Group (COG) |
+| Thoracic Surgery | Canadian Association of Thoracic Surgeons (CATS); STS; AATS; NCCN (lung and esophageal oncology) |
+| Gynecologic Oncology | Society of Gynecologic Oncology of Canada (GOC); Society of Gynecologic Oncology (SGO); NCCN |
+| Reproductive Endocrinology & Infertility | Canadian Fertility and Andrology Society (CFAS); SOGC; American Society for Reproductive Medicine (ASRM) |
+| Maternal-Fetal Medicine | SOGC obstetric and maternal-fetal medicine guidance; SMFM; ACOG |
+| Interventional Radiology | Canadian Association for Interventional Radiology (CAIR); Society of Interventional Radiology (SIR) |
+| Neuroradiology | Canadian Society of Neuroradiology (CSNR); American Society of Neuroradiology (ASNR); American College of Radiology (ACR) |
+| Pediatric Radiology | Canadian Society of Pediatric Radiology (CanSPR); CAR; Society for Pediatric Radiology (SPR); Image Gently |
+
+### Pediatric, psychiatric, and pathology subspecialties
+
+| Subspecialty | Sources to consult |
+| --- | --- |
+| Adolescent Medicine | CPS Adolescent Health Committee; Society for Adolescent Health and Medicine (SAHM); AAP |
+| Developmental Pediatrics | CPS; Canadian ADHD Resource Alliance (CADDRA); AAP; Society for Developmental and Behavioral Pediatrics (SDBP) |
+| Neonatal-Perinatal Medicine | CPS Fetus and Newborn Committee; Canadian Neonatal Network (CNN); AAP Neonatal Resuscitation Program (NRP) |
+| Pediatric Emergency Medicine | Translating Emergency Knowledge for Kids (TREKK); Pediatric Emergency Research Canada (PERC); CAEP; AAP |
+| Pediatric Hematology/Oncology | C17 Council; Canadian Pediatric Cancer Consortium; COG; American Society of Pediatric Hematology/Oncology (ASPHO) |
+| Child & Adolescent Psychiatry | Canadian Academy of Child and Adolescent Psychiatry (CACAP); American Academy of Child and Adolescent Psychiatry (AACAP); CADDRA |
+| Forensic Psychiatry | Canadian Academy of Psychiatry and the Law (CAPL); American Academy of Psychiatry and the Law (AAPL); Criminal Code of Canada, Part XX.1 |
+| Geriatric Psychiatry | Canadian Academy of Geriatric Psychiatry (CAGP); Canadian Coalition for Seniors’ Mental Health (CCSMH); American Association for Geriatric Psychiatry (AAGP) |
+| Forensic Pathology | CAP-ACP Forensic Pathology Section; National Association of Medical Examiners (NAME); Ontario Forensic Pathology Service standards |
+| Dermatopathology | CAP-ACP; American Society of Dermatopathology (ASDP); WHO Classification of Skin Tumours |
+
+### Other clinical fields
+
+| Field | Sources to consult |
+| --- | --- |
+| Addiction Medicine | Canadian Research Initiative in Substance Matters (CRISM, opioid and alcohol guidelines); Canadian Society of Addiction Medicine (CSAM); American Society of Addiction Medicine (ASAM) |
+| Clinical Pharmacology & Toxicology | Canadian Society of Pharmacology and Therapeutics (CSPT); American College of Medical Toxicology (ACMT); American Academy of Clinical Toxicology (AACT); Canadian poison centres |
+| Pain Medicine | Canadian Pain Society; Michael G. DeGroote National Pain Centre, McMaster University (Canadian Opioid Guideline); ASRA Pain Medicine; International Association for the Study of Pain (IASP) |
+| Palliative Medicine | Canadian Society of Palliative Medicine (CSPM); Pallium Canada (Learning Essential Approaches to Palliative Care, LEAP); American Academy of Hospice and Palliative Medicine (AAHPM); NCCN |
+| Sleep Disorder Medicine | Canadian Sleep Society (CSS); Canadian Thoracic Society (sleep-disordered breathing); American Academy of Sleep Medicine (AASM) |
+| Sport & Exercise Medicine | Canadian Academy of Sport and Exercise Medicine (CASEM); Concussion in Sport Group (CISG, Sport Concussion Assessment Tool 6); American Medical Society for Sports Medicine (AMSSM) |
+| Transfusion Medicine | Canadian Society for Transfusion Medicine (CSTM); Canadian Blood Services Clinical Guide to Transfusion; AABB |
+| Aerospace / Hyperbaric Medicine | Transport Canada Handbook for Civil Aviation Medical Examiners; Canadian Undersea and Hyperbaric Medical Association (CUHMA); Undersea and Hyperbaric Medical Society (UHMS); Aerospace Medical Association (AsMA) |
 ```
 
 - **Medical education:** Targeted fields and staged cases draw on [AI-assisted medical education](https://pmc.ncbi.nlm.nih.gov/articles/PMC10852982/) and [case-based illness scripts](https://www.mededportal.org/doi/full/10.15766/mep_2374-8265.10445).
