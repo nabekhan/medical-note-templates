@@ -1,10 +1,10 @@
 # Clinical guideline and screening summary
 
-## Identify the source and scope
-- Record the organization, title, date or version, jurisdiction, and link.
-- Specify the intended population, setting, and exclusions.
+## Source, Scope, and Target Population
+- Cite the issuing organization, guideline title, date or version, and jurisdiction.
+- Specify the target population, clinical setting, and exclusions.
 
-## Extract the recommendations
+## Clinical Recommendations
 - Use one row per decision. Keep thresholds, timing, and exceptions with the recommendation they qualify.
 - Record **recommendation strength** (how firmly the action is advised) and **evidence certainty** (how confident the authors are in the supporting findings) separately. If either is missing, write “not reported.”
 
@@ -12,16 +12,16 @@
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-## Apply the guidance
-- Put related decisions in the order they occur. Include any reassessment, stopping, or escalation criteria.
+## Clinical Application
+- Present recommendations in clinical sequence. Include criteria for reassessment, discontinuation, or escalation.
 - Note resources, patient preferences, or setting details that affect whether the recommendation applies.
 
-### Screening and prevention, when relevant
-- Specify who is eligible, when to start and stop, and how often to repeat.
+### Screening and Prevention
+- Specify eligibility, initiation and cessation criteria, and screening intervals.
 - Note benefits and harms that affect the decision. Include options for people at higher risk when addressed.
-- State what happens after an abnormal result and who arranges follow-up.
+- Specify evaluation after an abnormal result and responsibility for follow-up.
 
-## Compare versions or guidance
+## Guideline Comparison and Evidence Gaps
 - If comparing sources, identify the specific decision on which they differ.
 - Record whether population, evidence date, benefits and harms, or local resources might explain the difference. Keep each recommendation tied to its own source.
 - List questions the guideline leaves open.

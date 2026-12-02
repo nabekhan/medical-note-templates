@@ -3,51 +3,54 @@ aliases:
 tags:
 ---
 
-# Condition name
+# Condition Name
 
-## Definition and scope
+## Definition
 
-- Define the condition in one or two lines. Give the feature or mechanism that sets it apart.
-- Name the population or setting if it changes how the condition presents, is diagnosed, or is treated.
+- Define the condition and its distinguishing clinical or pathophysiologic features.
+- Specify the population or clinical setting if it changes presentation, diagnosis, or management.
 
-## Causes, mechanism, and risk
+## Etiology, Pathophysiology, and Epidemiology
 
-### Causes and subtypes
+### Etiology
 
-- Name the main causes and clinically relevant subtypes. Explain which distinctions change the workup or treatment.
+- Identify the principal causes and clinically relevant subtypes. Specify which distinctions affect evaluation or treatment.
 
-### How it develops
+### Pathophysiology
 
-- Trace the cause to the changes it produces in the body. Include cellular or molecular detail when it explains a finding, complication, or treatment.
+- Relate the underlying mechanism to organ dysfunction and clinical manifestations. Include cellular or molecular mechanisms when they explain a finding, complication, or treatment response.
 
-### Who gets it
+### Epidemiology
 
-- Give the incidence (how often new cases occur) or prevalence (how common existing cases are) when useful. State the population, setting, and time period.
-- Identify factors that change an individual's risk. Note which are modifiable and which help you recognize the condition.
+- Report incidence (new cases) or prevalence (existing cases) when useful. Specify the population, setting, and period.
 
-## Presentation and clinical findings
+### Risk Factors
 
-### Typical course
+- Identify relevant modifiable and nonmodifiable risk factors. Distinguish factors that increase disease risk from findings that raise diagnostic suspicion.
 
-- Describe onset, progression, and severity. Include an asymptomatic phase or how the condition is first detected when relevant.
-- Describe important variants of the usual presentation and conditions that commonly occur alongside it.
+## Clinical Presentation
 
-### Symptoms and signs
+### Clinical Course
 
-- Put a literal `*` after each common finding's name. Explain why the finding occurs when the mechanism is known and useful.
-- Highlight findings that make the diagnosis more or less likely, including uncommon but distinctive ones.
+- Describe onset, duration, progression, and severity. Include asymptomatic presentation and incidental detection when relevant.
+- Describe important variants and associated comorbidities.
 
-## Diagnosis and workup
+### Clinical Features
 
-### What establishes the diagnosis
+- List characteristic symptoms and signs. Put a literal `*` after each common finding.
+- Link findings to their pathophysiology when established. Highlight findings that distinguish the condition, even when uncommon.
 
-- Explain what is required to make the diagnosis. Name formal criteria and their source when applicable.
-- Separate diagnostic criteria from staging or risk categories. Explain what a stage or risk category changes in care.
+## Diagnosis and Investigations
 
-### What else could look like it
+### Diagnostic Criteria
 
-- Use **VITAMIN C/D** to check for plausible alternatives. List up to three per category and give one clue that helps distinguish each major alternative.
-- Name the closest alternative and flag any that require urgent action. Skip empty categories or mark them “not applicable” if using the note for recall.
+- State what establishes the diagnosis. Cite formal criteria when applicable.
+- Distinguish diagnostic criteria from staging and prognostic classifications. Explain which categories alter management.
+
+### Differential Diagnosis
+
+- Use **VITAMIN C/D** to review plausible mimics. List up to three per category. Give a distinguishing feature for each leading alternative.
+- Identify the closest mimic and any time-critical diagnoses. Omit empty categories or mark them “not applicable” when using the list for recall.
 
   - **V**ascular
   - **I**nfectious or inflammatory
@@ -59,48 +62,56 @@ tags:
   - **C**ongenital (present from birth)
   - **D**egenerative
 
-### Screening, when applicable
+### Screening
 
-- State who is screened before symptoms appear, why, and what follows an abnormal screen.
+- When applicable, specify the asymptomatic population, screening purpose, and follow-up of an abnormal screen.
 
-### Focused history and examination
+### History and Physical Examination
 
-- Identify the questions and findings that help confirm the diagnosis or distinguish close alternatives. Include absent findings when they change your assessment.
+- Specify the history and examination findings that support the diagnosis or distinguish mimics. Include pertinent negatives.
 
-### Test selection and interpretation
+### Laboratory Tests and Imaging
 
-- Explain what the workup needs to confirm, exclude, or assess for severity.
-- List the initial tests and when confirmation is needed. Explain what a positive, negative, or unclear result would change.
-- If the diagnosis depends on a measurement, give the method, setting, and when to repeat or confirm it. Include additional testing if it changes staging, treatment, or monitoring.
+- State what the investigations need to confirm, exclude, or stage. List initial and confirmatory tests and how their results affect management.
+- For measurement-based criteria, specify technique, setting, and indications for repeat or confirmatory measurement. Include other investigations when they affect staging, treatment, or monitoring.
 
 ## Management
 
-### Immediate priorities
+### Initial Management
 
-- State what to address first, what can wait, and which findings require urgent escalation or referral.
+- Identify immediate priorities, indications for urgent escalation, and criteria for referral.
 
 ### Prevention
 
-- Describe relevant measures for people at risk and ways to prevent recurrence.
+- Describe primary prevention and measures to reduce recurrence when applicable.
 
-### Treatment options
+### Nonpharmacologic Management
 
-- **Non-drug treatment:** Explain what education, lifestyle measures, rehabilitation, or other therapy aims to change and who is likely to benefit. Link a [therapy note](non-drug-treatment-and-therapy.md) if delivery needs more detail.
-- **Medication:** Identify the usual first choice, reasonable alternatives, and factors that change the choice. Include dosing when it is central to understanding care.
-- **Procedures or surgery:** Explain who may benefit, when to refer, and what would favour an alternative.
+- Specify indications and goals for education, lifestyle measures, rehabilitation, or other therapies. Link a [therapy note](non-drug-treatment-and-therapy.md) for details on delivery.
 
-## Follow-up and outcomes
+### Pharmacologic Management
 
-### Follow-up
+- Identify first-line treatment, alternatives, and factors that affect selection. Include dosing when central to the management decision.
 
-- State what to monitor, when to reassess, and which findings would change the plan. Include checks for recurrence or late treatment effects when relevant.
-- Link a [care pathway](step-by-step-clinical-care-pathway.md) if follow-up needs its own timeline.
+### Procedural and Surgical Management
 
-### Prognosis and complications
+- State indications, referral criteria, and factors that favour alternative treatment.
 
-- Describe the usual course with and without treatment when known, including recovery, recurrence, or lasting effects.
-- Explain how common or serious complications change monitoring or counselling. Distinguish complications of the condition from harms of treatment.
+## Follow-up and Outcomes
 
-## Sources
+### Follow-up and Monitoring
 
-- Give the source for diagnostic criteria, thresholds, and treatment recommendations. Include the version or date and the population or setting where relevant.
+- Specify reassessment intervals, monitoring measures, and findings that would prompt a change in management. Include surveillance for recurrence or late treatment effects when applicable.
+- Link a [care pathway](step-by-step-clinical-care-pathway.md) if follow-up requires a separate timeline.
+
+### Prognosis
+
+- Describe the expected course with and without treatment when known, including recovery, recurrence, and long-term sequelae.
+
+### Complications
+
+- Identify common or serious complications and their implications for monitoring or counselling. Distinguish disease complications from adverse effects of treatment.
+
+## References
+
+- Cite sources for diagnostic criteria, thresholds, and management recommendations. Include version or date, population, and setting where relevant.

@@ -52,6 +52,10 @@ The review sampled chapter outlines and relevant sections across specialties. It
 | Muhammad Sohail Yaqub and Bruce A. Molitoris, [Acute Kidney Injury, CURRENT Nephrology](https://accessmedicine.mhmedical.com/content.aspx?bookid=2287&sectionid=177427024), and [Approach to Endocrine Disorders, Harrison’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=295623398) | Use Condition for definition and staging. Use Concept for feedback loops and Investigation for interpretation of measurements. |
 | Rahul S. Dalal, Jerry S. Trier, and Jessica R. Allegretti, [Acute Diarrheal Disorders, CURRENT Gastroenterology](https://accessmedicine.mhmedical.com/content.aspx?bookid=3204&sectionid=266860473), and Chandawarkar et al., [Plastic and Reconstructive Surgery, Schwartz’s](https://accessmedicine.mhmedical.com/content.aspx?bookid=2576&sectionid=216217749) | Use Approach for sorting causes of diarrhea. Use Procedure to weigh reconstructive options and study a particular operation. |
 
+## Clinical editorial conventions
+
+Headings use standard medical nomenclature. [Harrison’s hypertension chapter](https://accessmedicine.mhmedical.com/content.aspx?bookid=3541&sectionid=294354164) distinguishes pathophysiology, prevalence, investigations, and treatment. [CURRENT Medical Diagnosis & Treatment](https://accessmedicine.mhmedical.com/content.aspx?bookid=3594&sectionid=299406555) distinguishes symptoms and signs from laboratory findings. [Symptom to Diagnosis](https://accessmedicine.mhmedical.com/content.aspx?bookid=2715&sectionid=249058849) uses a ranked differential, and [Principles and Practice of Hospital Medicine](https://accessmedicine.mhmedical.com/content.aspx?bookid=1872&sectionid=146979039) separates indications, contraindications, and procedural preparation. These conventions guide the terminology. Short bullets and consistent nesting support scanning.
+
 ## Curriculum standard
 
 - **One purpose per template.** A template earns its own file when it produces a different kind of learning note. A short mention of a score or an investigation can stay inside an approach note.
