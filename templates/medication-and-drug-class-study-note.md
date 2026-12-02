@@ -10,26 +10,19 @@
 - Describe the expected benefit and time to response. Note trade-offs that affect selection, such as sedation, monitoring, or access.
 - For a drug class, explain what members share. Compare representative drugs on differences that change the choice, such as onset, duration, route, or safety. Keep prescribing regimens with the specific drug and indication.
 
-## How to prescribe
-- Specify the indication, population, formulation, route, and schedule for each regimen.
-- Record the starting dose, how and when to adjust it (titration), the usual range or maximum, and how long to treat when relevant.
-- Note when to adjust for renal or hepatic function, age, weight, pregnancy, or breastfeeding.
-- Give stopping or tapering instructions when applicable.
+## Before starting
+- Separate reasons to avoid the drug from situations that need caution or a different dose. Note when kidney or liver function, age, weight, pregnancy, or breastfeeding affects the choice.
+- Identify medicines or substances that interact with it. Give the expected effect and what to do about it.
+- List checks needed before starting and explain what results would change the plan.
 
-## Safety
-### Contraindications and precautions
-- Separate reasons to avoid the drug from situations that need caution or an adjustment.
+## Prescribe and explain
+- For each regimen, name the indication, population, formulation, route, and schedule.
+- Record the starting dose, how and when to adjust it (titration), the usual range or maximum, and how long to treat.
+- Explain how to take it and when improvement is expected. Distinguish common side effects from warning signs that need prompt advice.
 
-### Adverse effects
-- Separate common effects from serious ones. Give practical prevention or response measures where relevant.
-
-### Interactions
-- Name the interacting medicine or substance, expected effect, and action to take.
-
-## Monitoring and counselling
-- List baseline checks and follow-up measures for benefit and harm. Give timing and what would trigger an adjustment.
-- Explain how to take it, what improvement to expect, and when to seek advice.
-- State when to review whether the drug is still needed. Include the decision to reduce, switch, or stop when relevant.
+## Review response and decide whether to continue
+- State when to review benefit and harm, what to measure, and what would change the plan.
+- Explain when to continue, reduce, switch, or stop. Give tapering instructions when relevant.
 
 ## Sources
 - Link the product monograph or prescribing reference and guideline. Include version, jurisdiction, and population where they affect the recommendation.

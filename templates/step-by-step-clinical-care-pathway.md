@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | | | |
 
-- State which result or change leads to a different action. Write each as “if this happens, do this next.”
+- State which result or change leads to a different action. Write each as “if this happens, do this next.” Name who acts when the responsible team changes.
 - Identify thresholds, time windows, and exceptions that come from the source.
 - Note where local resources or referral criteria change the next step. Mark departures from the source protocol as local adaptations.
 - For longitudinal care, use follow-up milestones as triggers. Include the checks and decisions due at each stage.

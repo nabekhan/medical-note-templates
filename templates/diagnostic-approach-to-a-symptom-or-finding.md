@@ -38,14 +38,15 @@
 - Identify when the initial findings support observation or reassessment. Link a [test note](diagnostic-test-selection-and-interpretation.md) for detailed interpretation.
 - Name any [decision rule](clinical-prediction-scores-and-decision-rules.md) and who it applies to.
 
-## Manage and reassess
-### Initial management
-- Describe what to do while the cause is uncertain. Link [condition notes](disease-or-condition-study-note.md) for diagnosis-specific treatment.
+## Decide what to do now
+- State the most likely cause, what remains uncertain, and what would change the plan.
+- Explain what to do while the cause is uncertain. Link [condition notes](disease-or-condition-study-note.md) for diagnosis-specific treatment.
 - Link a [care pathway](step-by-step-clinical-care-pathway.md) when the sequence, timing, or handoff needs its own note.
 
-### Reassessment and disposition
-- Say what to check again, when to check it, and what would show that the initial plan is failing.
-- State when to consult, transfer, admit, or discharge. Include follow-up and return precautions.
+## Plan what happens next
+- State who can go home and when to consult, transfer, or admit.
+- Say what to check again, when to check it, and who reviews pending results.
+- Name findings that show the plan is failing and symptoms that should prompt earlier review.
 
 ## Sources
 - Link the relevant guidance or local pathway. Record its version and scope for time-critical steps or thresholds.

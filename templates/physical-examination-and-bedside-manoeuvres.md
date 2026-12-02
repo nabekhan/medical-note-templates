@@ -21,6 +21,6 @@
 - Explain what a normal result leaves open. Note technique or patient factors that can make the exam misleading.
 - If a finding changes the probability of a diagnosis, give its direction or magnitude only where supported. Specify the relevant setting.
 
-## Document and follow up
-- Record the side, location, severity or grade, and meaningful negatives when relevant.
-- State what the findings would prompt next. Link a technique demonstration or source for any performance estimate.
+## Finish the examination and decide what comes next
+- Explain the findings and record what was actually examined. Include the side, location, severity, or important absent findings when relevant.
+- State what needs action now, a more focused examination, or review later. Link a technique demonstration or source for any performance estimate.

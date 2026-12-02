@@ -13,6 +13,7 @@
 1. Choose a next action using the information available at that point.
 2. Explain why it is preferable to the closest alternative.
 3. Put new findings after the initial decision so the reader can pause before seeing them. Update the differential and plan at each point where the new information changes either.
+4. Before revealing the outcome, state the working decision, what still needs checking, and when to revisit it if relevant.
 
 ## Review the outcome
 - Record what happened if known. Identify which clue changed the reasoning and which clue was misleading.

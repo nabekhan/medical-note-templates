@@ -23,7 +23,7 @@
 - Explain how treatment progresses and how to adapt it to symptoms, goals, or ability.
 
 ## Judge response and adjust
-- State the outcomes that matter to the patient and when to reassess.
+- Agree on an outcome that matters to the patient. Record where they are starting, what improvement would look like, and when to reassess.
 - Describe expected benefits, possible harms, and how certain those estimates are.
 - Explain when to continue, change, combine, stop, or refer. Include maintenance or relapse prevention when relevant.
 

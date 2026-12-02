@@ -7,6 +7,8 @@ Reusable Markdown notes for medical students and residents. Start with the templ
 3. **Add detail where it changes understanding or care.** Include thresholds, exceptions, follow-up, and uncertainty when they affect the decision.
 4. **Make the note usable on its own.** Spell out abbreviations and mnemonics where they first appear. Include the essential reasoning in the note. Link references for verification and related notes for depth.
 
+For clinical topics, organize the note around what to know before seeing the patient, what to look for during the encounter, what to decide before it ends, and what to check afterward.
+
 ## Clinical topics and decisions
 
 | Template | Use it for |

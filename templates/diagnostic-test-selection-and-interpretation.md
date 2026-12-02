@@ -9,7 +9,7 @@
 - Compare the closest alternative. Identify when waiting, repeating a simpler test, or forgoing testing is reasonable.
 
 ## Check how the result was obtained
-- Specify timing, preparation, contraindications, and factors that affect quality.
+- Specify when to test, how to prepare, and when the test should be deferred or avoided.
 - For a **lab test**, describe specimen type and relevant collection or handling requirements.
 - For **imaging**, identify the modality, views or sequences, contrast, and adequacy.
 - For a **tracing or functional study**, describe acquisition, calibration or quality checks, and the features or measurements to review.
@@ -22,10 +22,13 @@
 - Label numerical values by purpose. A **reference interval** describes results in a reference group. A **decision threshold** guides diagnosis or treatment. A **critical reporting value** triggers urgent notification under the lab’s policy.
 - Separate the observed finding from the likely explanation. Address uncertainty, incidental findings, or normal variants that affect the next step.
 
-## Limits and next steps
+### Limits of interpretation
 - Explain how likely the condition was before testing (pretest probability). Note how timing, technique, or other conditions can alter the result.
 - If reporting diagnostic accuracy, name who was studied, what result counted as positive, and what method was used to decide who had the condition (the reference standard).
-- State what to do with a positive, negative, or uncertain result. Explain what to repeat if the result cannot be interpreted because of poor quality.
+
+## Act on the result
+- State what to do with a positive, negative, or uncertain result. Say whether to repeat a poor-quality study or use a different test.
+- Identify findings that need urgent action. If follow-up is needed, state who reviews the result and when.
 
 ## Sources
 - Link the relevant lab, protocol, guideline, or validation study. Specify the setting, technique, and version for any thresholds or performance estimates.

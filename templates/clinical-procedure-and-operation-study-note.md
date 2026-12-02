@@ -20,8 +20,10 @@
 - Describe common ways the procedure fails and how to recognize them.
 - For important complications, state the signs, immediate response, and when to stop or get help.
 
-## Aftercare and documentation
-- Specify monitoring, specimen handling, pain control, and follow-up when applicable.
-- For an operation, note expected recovery milestones, early and late complications, and restrictions that affect discharge or return to activity. Use a [care pathway](step-by-step-clinical-care-pathway.md) if recovery or follow-up needs its own timeline.
-- Record site, technique, findings, complications, and disposition.
-- Link the technique reference or local protocol.
+## Finish and hand over
+- Explain immediate monitoring, specimen handling, and pain control when applicable. State what must be checked before the patient leaves or care is transferred.
+- Record site, technique, findings, complications, and who follows pending results when relevant.
+
+## Recovery and follow-up
+- Describe expected recovery, restrictions, and when to reassess. Explain which complications warrant earlier review.
+- Use a [care pathway](step-by-step-clinical-care-pathway.md) if recovery needs its own timeline. Link the technique reference or local protocol.
