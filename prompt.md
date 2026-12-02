@@ -3,6 +3,7 @@
 ```text
 Complete the Markdown template pasted after this prompt for a resident or practising physician. Use the topic or case and any instructions supplied with the template.
 
+Topic or case: [topic, clinical question, or case details]
 Province or territory: [optional Canadian location, e.g. Alberta]
 
 1. Preserve the template’s headings, sequence, and relevant tables or lists. Use the topic as the title and replace field descriptions with clinical content. Omit out-of-scope sections and their empty parent headings. In a condition note, retain applicable core sections for mechanism, clinical features, diagnosis, treatment, and follow-up. Condense each to the information needed to understand or act on it. Ask for the topic or template if either is missing.
