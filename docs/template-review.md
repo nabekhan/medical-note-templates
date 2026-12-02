@@ -67,7 +67,7 @@ The design draws on the [AAMC activities for entering residency](https://www.aam
 
 | Template | Decision |
 | --- | --- |
-| Condition | Keep the reasoning sequence and VITAMIN C/D. Add measurement and confirmation, what staging changes, and recurrence or late effects when they affect care. |
+| Condition | Keep the reasoning sequence and VITAMIN C/D. Group diagnosis and workup together. Give follow-up and outcomes their own section. |
 | Approach | Keep and refine. Use for a symptom or finding. Add localization and exposure timing when they drive the differential. |
 | Diagnostic Test Selection and Interpretation | Broaden Investigation to cover lab tests, imaging, tracings, and functional studies. Keep one structure for when to order, how to interpret, and what changes next. |
 | Medication | Keep. Describe shared class effects and compare drugs where the differences affect a choice. |
