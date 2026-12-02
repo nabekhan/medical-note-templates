@@ -33,7 +33,7 @@ Province or territory: [optional Canadian location, e.g. Alberta]
    - Format each differential entry as `**Diagnosis name**: Distinguishing finding or rationale.` Retain the literal asterisk for common findings where specified.
    - In Condition notes, group the diagnoses under applicable VITAMIN C/D labels in template order. Omit empty categories.
    - In Diagnostic Approach notes, organize the differential by the framework that best guides evaluation. Use VITAMIN C/D as a completeness check without repeating the list.
-   - For inline photographs, diagrams, and flowcharts, look first for a suitable figure in a clinical reference and cite it. If none is available, you may create an illustration, label it “AI-generated,” and cite the sources used.
+   - Include a published photograph, diagram, or flowchart inline when it helps explain a finding, anatomical relationship, or clinical decision. Cite the original figure. If the initial references lack a suitable visual, search across multiple clinical atlases, society guidelines, or peer-reviewed publications using the clinical finding and figure type as search terms. Use an AI-generated illustration only as a last resort after that search, label it “AI-generated,” and cite its clinical basis.
 
 3. Start with any supplied sources. Fill gaps in any section with relevant guidelines, standard references, or primary studies. Use the specialty directory to find sources that fit the topic, population, and jurisdiction. Follow any explicit source restriction, including a request to use only the supplied material.
    - For topics where jurisdiction affects practice, use the requested jurisdiction. Default to Canadian practice when none is specified.
