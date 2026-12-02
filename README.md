@@ -1,8 +1,6 @@
 # Medical Note Templates
 
-Save water. See if it has already been made: https://github.com/nabekhan/medical-notes-filled
-
-[AI fill prompt](prompt.md)
+[AI fill prompt](prompt.md) - Save water and see if it has already been made: https://github.com/nabekhan/medical-notes-filled
 
 ## Codex skill
 
