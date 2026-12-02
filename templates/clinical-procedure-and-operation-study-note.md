@@ -12,9 +12,9 @@
 - For an operation, note relevant preoperative risk, prior anaesthetic problems, medication changes, and what would change or defer the plan.
 
 ## Perform
-1. Establish the field and identify landmarks.
-2. Describe the sequence and the cues that confirm each critical step.
-3. Give the endpoint and how to verify completion.
+- Where relevant, specify how to prepare the working area and which anatomical landmarks to identify.
+- List the steps in order. Give the finding or check that tells the learner each critical step is complete.
+- Describe what a successful result looks like and how to verify it.
 
 ## Troubleshoot
 - Describe common ways the procedure fails and how to recognize them.

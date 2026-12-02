@@ -14,17 +14,17 @@ tags:
 - Include molecular or cellular mechanisms when they explain a finding, complication, or treatment.
 
 ### Epidemiology
-- Incidence or prevalence when useful. Give the population, setting, and time frame for any estimate.
+- Give the incidence (how often new cases occur) or prevalence (how common existing cases are) when useful. Name the population, setting, and time frame.
 
 ### Risk Factors
 - Modifiable and non-modifiable factors that raise suspicion in an individual patient.
 
 # Presentation
 - Typical onset, time course, progression, and severity. Include an asymptomatic phase or route to detection when relevant.
-- Hallmark patterns, important atypical presentations, and relevant comorbidities.
+- Typical patterns, important ways the condition can present differently, and other conditions that commonly occur alongside it.
 
 # Clinical Features
-- List key symptoms and signs. Mark common findings with `*`.
+- List key symptoms and signs. Put a literal `*` after the name of each common finding.
 - Explain why each finding occurs when the mechanism is known and useful.
 - Highlight findings that help distinguish the condition, including uncommon ones.
 
@@ -33,17 +33,17 @@ tags:
 - Distinguish criteria for diagnosis from those used for severity or staging. Explain what a stage or risk category changes in care.
 
 # Differential Diagnosis
-- Use **VITAMIN C/D** to scan for plausible mimics. Include up to three meaningful alternatives per category.
+- Use **VITAMIN C/D**, the memory aid spelled out below, to check for other diagnoses that could look similar. Include up to three plausible alternatives per category.
 - Give one clue that helps distinguish each major mimic. Mark the closest mimic and flag any time-critical alternative.
-- Use the category labels in order. Leave out categories with no meaningful alternatives or mark them N/A when using the note as a recall checklist.
+- Use the category labels in order. Skip categories with no plausible alternatives, or mark them “not applicable” if using the note as a recall checklist.
   - **Vascular**
   - **Infectious/Inflammatory**
   - **Traumatic**
   - **Autoimmune**
   - **Metabolic**
-  - **Idiopathic/Iatrogenic**
-  - **Neoplastic**
-  - **Congenital**
+  - **Idiopathic/Iatrogenic** (unknown cause or caused by medical care)
+  - **Neoplastic** (related to a tumour)
+  - **Congenital** (present from birth)
   - **Degenerative**
 
 # Investigations
@@ -60,7 +60,7 @@ tags:
 - Relevant positive findings and key negatives. Explain how they change suspicion.
 
 ### Labs, Imaging, and Other Tests
-- First-line and confirmatory tests. State what a positive, negative, or equivocal result would change.
+- List the tests to use first and tests used to confirm the diagnosis. State what a positive, negative, or unclear result would change.
 - If diagnosis depends on measurement, specify the method, setting, and when a reading needs to be repeated or confirmed another way.
 - Include additional testing when it affects staging, treatment, or monitoring.
 

@@ -1,7 +1,7 @@
 # Clinical case reasoning
 
 ## Present the case
-- Use a fictional or de-identified case. State the setting and the decision at hand.
+- Use a fictional case or one with details that could identify the patient removed. State the setting and what needs to be decided.
 - Present the initial findings without giving away the diagnosis. Summarize them in one sentence using context, time course, and key findings.
 
 ## Reason with the information available

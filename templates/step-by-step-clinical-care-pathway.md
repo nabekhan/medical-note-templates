@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | | | |
 
-- Specify which results or changes in status move the patient to a different branch.
+- State which result or change leads to a different action. Write each as “if this happens, do this next.”
 - Identify thresholds, time windows, and exceptions that come from the source.
 - Note where local resources or referral criteria change the next step. Mark departures from the source protocol as local adaptations.
 - For longitudinal care, use follow-up milestones as triggers. Include the checks and decisions due at each stage.
@@ -27,5 +27,5 @@
 
 ## End the pathway
 - Define completion, admission, or discharge criteria, as applicable.
-- Record follow-up timing, pending results, and who takes over.
+- Record when follow-up is due, which results are still pending, and who is responsible for acting on them.
 - Include instructions or return precautions that matter at the transition.

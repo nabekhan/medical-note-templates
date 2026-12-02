@@ -2,17 +2,17 @@
 
 ## What it is
 - Give the generic name, class, and relevant formulations.
-- Explain the target and downstream effect. Connect the mechanism to the benefit or adverse effects when useful.
+- Name what the drug acts on and what changes as a result. Connect that change to benefits or side effects when useful.
 
 ## Where it fits
-- List the indications covered. Distinguish authorized uses from off-label uses when relevant.
+- List the conditions or situations the drug is used for. Identify off-label uses, meaning uses outside what the regulator has approved in that jurisdiction.
 - Identify where it sits in treatment and when a similar option is a better fit.
 - Describe the expected benefit and time to response. Note trade-offs that affect selection, such as sedation, monitoring, or access.
 - For a drug class, explain what members share. Compare representative drugs on differences that change the choice, such as onset, duration, route, or safety. Keep prescribing regimens with the specific drug and indication.
 
 ## How to prescribe
 - Specify the indication, population, formulation, route, and schedule for each regimen.
-- Record starting dose, titration, usual range or maximum, and treatment duration as appropriate.
+- Record the starting dose, how and when to adjust it (titration), the usual range or maximum, and how long to treat when relevant.
 - Note when to adjust for renal or hepatic function, age, weight, pregnancy, or breastfeeding.
 - Give stopping or tapering instructions when applicable.
 

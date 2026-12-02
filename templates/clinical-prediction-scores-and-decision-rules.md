@@ -7,13 +7,13 @@ Use this for a note you can link to from several topics, such as a Wells score o
 - Identify the setting and population for which it was developed or validated. List key exclusions.
 
 ## Calculate
-- Define each input, units, timing, and scoring or branching rule. State which version you are using.
+- State which version you are using. List what to measure, in what units and when, plus the points or next step for each possible result.
 - Explain how to handle missing or ambiguous inputs if the rule specifies it.
 - Add a short worked calculation if it clarifies the method.
 
 ## Interpret
 - Map each relevant result or range to its meaning and recommended action, if one is specified.
-- Distinguish the original rule from action thresholds set by a separate guideline.
+- Separate the rule’s own categories from cutoffs a guideline uses to decide on testing or treatment.
 
 ## Limits
 - State where the rule has been validated. If you report a performance estimate, name the validation population and threshold.

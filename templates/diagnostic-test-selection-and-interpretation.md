@@ -19,13 +19,13 @@
 2. Describe expected findings and meaningful abnormal patterns. Connect them to the process being measured.
 3. Interpret the result in context. Include units, change from baseline, or comparison with prior studies when relevant.
 
-- Distinguish a reference interval, a diagnostic or treatment threshold, and a critical reporting value when they apply.
+- Label numerical values by purpose. A **reference interval** describes results in a reference group. A **decision threshold** guides diagnosis or treatment. A **critical reporting value** triggers urgent notification under the lab’s policy.
 - Separate the observed finding from the likely explanation. Address uncertainty, incidental findings, or normal variants that affect the next step.
 
 ## Limits and next steps
-- Explain how pretest probability, timing, technique, and confounders affect interpretation.
-- If reporting diagnostic accuracy, give the population, threshold, and reference standard.
-- State what action follows a positive, negative, equivocal, or inadequate result.
+- Explain how likely the condition was before testing (pretest probability). Note how timing, technique, or other conditions can alter the result.
+- If reporting diagnostic accuracy, name who was studied, what result counted as positive, and what method was used to decide who had the condition (the reference standard).
+- State what to do with a positive, negative, or uncertain result. Explain what to repeat if the result cannot be interpreted because of poor quality.
 
 ## Sources
 - Link the relevant lab, protocol, guideline, or validation study. Specify the setting, technique, and version for any thresholds or performance estimates.
