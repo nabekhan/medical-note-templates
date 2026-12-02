@@ -18,6 +18,7 @@ Self-test: [optional; yes to include one application question]
    - In Diagnostic Approach notes, organize the differential by the framework that best guides evaluation. Use VITAMIN C/D as a completeness check without repeating the list.
 
 3. Start with the supplied sources. Fill gaps in any section with relevant guidelines, standard references, or primary studies. Use the specialty directory to find sources that fit the topic, population, and jurisdiction. Follow any explicit source restriction, including a request to use only the supplied material.
+   - For topics where jurisdiction affects practice, use the requested jurisdiction. Default to Canadian practice when none is specified.
    - Use established medical knowledge to explain mechanisms and terminology when the scope and source restrictions permit. Verify decision-critical claims against sources you can inspect. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available.
    - Cite sources beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Preserve the source’s recommendation strength and attribute conflicting guidance separately. Cite only material you have checked.
    - Include optional sections only when there is substantive content that addresses the section. Omit empty headings and routine comments about source coverage. Flag a remaining evidence gap when it limits a core explanation or clinical decision, or when the user requests an evidence gap assessment.
@@ -29,7 +30,7 @@ Self-test: [optional; yes to include one application question]
 ## Specialty source directory
 
 - Consult the rows relevant to the topic. Follow the requested scope and any explicit source restrictions.
-- For Canadian practice, prioritize applicable Canadian or provincial guidance. Identify the jurisdiction and material differences when using other guidance.
+- For Canadian practice, prioritize applicable Canadian and provincial guidance. Use other North American guidance for gaps or context, and include relevant international standards. Attribute recommendations to their jurisdiction and identify differences that affect practice.
 - Verify the document, version, and population. Cite the specific document rather than the directory or organization homepage.
 - Distinguish guidelines from classifications, protocols, evidence summaries, registries, and educational resources. Do not reproduce the directory in the note.
 
