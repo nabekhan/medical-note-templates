@@ -4,8 +4,6 @@
 
 | Template or prompt | Dotphrase | OpenEvidence |
 | --- | --- | --- |
-| [AI fill prompt](#copy-and-paste-prompt) | `.canaifill` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=f8c407d1-b5c7-4ec0-ae95-e013cd36006a) |
-| Specialty source directory | `.canaisources` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=aa242526-9632-4555-b35d-76b5015b1504) |
 | [Disease or condition study note](templates/disease-or-condition-study-note.md) | `.cancondition` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=765b2ede-e85a-4db8-af7d-1726e6fda2fc) |
 | [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | `.candxapproach` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c6fd6863-a7ad-4609-a574-75e0483bcedf) |
 | [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | `.cancarepath` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=26460f80-c9a8-4fa5-a73c-2664ae232dbc) |
