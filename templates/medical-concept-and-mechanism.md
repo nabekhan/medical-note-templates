@@ -1,21 +1,26 @@
 # Medical concept and mechanism
 
 ## Definition
-- Define the concept and distinguish related entities where clinically relevant.
+
+- Definition and distinctions from related entities
 
 ## Mechanism and Regulation
-- Describe initiating factors, key steps, downstream effects, and regulation.
-- For a hormone, describe synthesis, stimuli for release, target tissues, receptor signalling, and feedback regulation.
-- For a nutrient, trace sources, absorption, storage or metabolism, and physiological roles.
-- For a cellular or tissue process, relate the initiating stimulus to morphologic or functional changes and their clinical manifestations.
+
+- Initiating factors, sequence of events, downstream effects, and regulation
+- **Hormones:** synthesis, secretion stimuli, target tissues, receptor signalling, and feedback
+- **Nutrients:** sources, absorption, storage or metabolism, and physiological roles
+- **Cellular or tissue processes:** initiating stimulus, morphologic or functional changes, and manifestations
 
 ## Effects of Dysfunction
-- Relate dysfunction to symptoms, signs, or investigation abnormalities.
-- For hormones or nutrients, compare deficiency, excess, and resistance when relevant.
+
+- Mechanistic basis of symptoms, signs, or investigation abnormalities
+- Consequences of deficiency, excess, or resistance for relevant hormones or nutrients
 
 ## Clinical Correlation
-- Use a worked example or a question that can be answered from the mechanism.
-- Note a useful measurement and what it does or does not show. Link an investigation or condition note if the clinical workup needs more detail.
+
+- Worked example or prediction based on the mechanism
+- Relevant measurement, interpretation, and limitations
 
 ## References
-- Link a diagram, reference, or related note that supports the explanation.
+
+- Supporting reference, diagram, or related note

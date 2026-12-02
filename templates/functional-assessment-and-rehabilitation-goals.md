@@ -1,28 +1,33 @@
 # Functional assessment and rehabilitation goals
 
 ## Indication and Patient Priorities
-- State the indication, care setting, and relevant diagnoses.
-- Record what the person wants to maintain, regain, or be able to do.
+
+- Indication, care setting, and relevant diagnoses
+- Patient priorities for maintaining or regaining function
 
 ## Baseline and Current Functional Status
-- Assess mobility, activities of daily living (such as dressing), and instrumental activities of daily living (such as managing medications or transport).
-- Note changes in communication, cognition, mood, or symptoms that affect these tasks.
-- Document independence, assistive devices, and level of assistance. Distinguish assessed capacity from performance at home or in the community.
+
+- Baseline and current mobility, activities of daily living (e.g. dressing), and instrumental activities of daily living (e.g. medication management)
+- Communication, cognition, mood, and symptoms affecting function
+- Independence, assistive devices, and level of assistance
+- Assessed capacity versus usual performance at home or in the community
 
 ## Impairments, Barriers, and Supports
-- Link each important limitation to contributing impairments or environmental barriers.
-- Identify assistive devices, home accessibility, caregiver capacity, and available services.
-- Flag immediate safety or discharge concerns and explain what makes them urgent.
+
+- Impairments and environmental barriers associated with each limitation
+- Home accessibility, assistive devices, caregiver capacity, and available services
+- Immediate safety concerns and implications for discharge
 
 ## Rehabilitation Goals and Interventions
 
-| Priority task | Current level of help | Goal and target date | Action or support |
+| Priority task | Current level of assistance | Goal and target date | Intervention or support |
 | --- | --- | --- | --- |
 | | | | |
 
-- Choose a way to measure progress. Link a validated tool if useful.
-- Explain how each [intervention](non-drug-treatment-and-therapy.md) or support addresses a barrier to the task.
+- Progress measure and validated tool where applicable
+- [Intervention](non-drug-treatment-and-therapy.md) or support matched to the barrier
 
 ## Reassessment and Transition of Care
-- Specify follow-up timing, responsible clinicians, and indications to revise the rehabilitation plan.
-- Record support, equipment, or training that needs to be in place before a transition.
+
+- Follow-up interval, responsible clinicians, and criteria to revise the rehabilitation plan
+- Equipment, support, or caregiver training required before transition

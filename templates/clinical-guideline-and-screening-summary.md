@@ -1,27 +1,32 @@
 # Clinical guideline and screening summary
 
 ## Source and Scope
-- Cite the issuing organization, guideline title, date or version, and jurisdiction.
-- Specify the target population, clinical setting, and exclusions.
+
+- Issuing organization, guideline, version or date, jurisdiction, and citation
+- Target population, clinical setting, and exclusions
 
 ## Recommendations
-- Use one row per decision. Keep thresholds, timing, and exceptions with the recommendation they qualify.
-- Record **recommendation strength** (how firmly the action is advised) and **evidence certainty** (how confident the authors are in the supporting findings) separately. If either is missing, write “not reported.”
+
+- One row per decision, including applicable thresholds, timing, and exceptions
+- Recommendation strength and evidence certainty as reported by the guideline; “not reported” if absent
 
 | Situation | Recommended action | Recommendation strength | Evidence certainty | Source section |
 | --- | --- | --- | --- | --- |
 | | | | | |
 
 ## Clinical Application
-- Present recommendations in clinical sequence. Include criteria for reassessment, discontinuation, or escalation.
-- Note resources, patient preferences, or setting details that affect whether the recommendation applies.
+
+- Clinical sequence and criteria for reassessment, discontinuation, or escalation
+- Patient preferences, resource requirements, and setting-specific constraints
 
 ### Screening and Prevention
-- Specify eligibility, initiation and cessation criteria, and screening intervals.
-- Note benefits and harms that affect the decision. Include options for people at higher risk when addressed.
-- Specify evaluation after an abnormal result and responsibility for follow-up.
+
+- Eligibility, start and stop criteria, and screening interval
+- Benefits, harms, and considerations for higher-risk groups
+- Evaluation after an abnormal result and responsibility for follow-up
 
 ## Guideline Comparison and Evidence Gaps
-- If comparing sources, identify the specific decision on which they differ.
-- Record whether population, evidence date, benefits and harms, or local resources might explain the difference. Keep each recommendation tied to its own source.
-- List questions the guideline leaves open.
+
+- Differences in recommendations, with source and version for each
+- Relevant differences in population, evidence, benefit–harm balance, or resources
+- Unresolved questions and evidence gaps

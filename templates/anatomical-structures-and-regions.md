@@ -1,25 +1,29 @@
 # Anatomical structures and regions
 
 ## Location and Landmarks
-- Locate the structure or region using surface anatomy, boundaries, and adjacent compartments.
-- Identify the imaging plane, projection, or dissection view that demonstrates it.
+
+- Surface anatomy, boundaries, and adjacent compartments
+- Representative imaging plane, projection, or dissection view
 
 ## Gross Anatomy and Relations
-- Describe its parts, layers, and relationships in a consistent direction.
-- List compartment contents and structures that traverse each compartment.
-- Describe the course, branches, attachments, and termination as applicable.
+
+- Parts, tissue layers, and anatomical relations
+- Compartment contents and traversing structures
+- Course, branches, attachments, and termination as applicable
 
 ## Vascular Supply, Lymphatic Drainage, and Innervation
-- Identify relevant arterial supply, venous and lymphatic drainage, and innervation.
-- For nerves, trace origin and distribution. Distinguish motor, sensory, or autonomic functions when relevant.
+
+- Arterial supply, venous and lymphatic drainage, and innervation
+- Nerve origin, distribution, and motor, sensory, or autonomic function
 
 ## Function and Variants
-- Connect position and structure to movement, sensation, or organ function.
-- For a joint or region, map movement to the relevant structures and show how they work together. Use a labelled view or table if it helps.
-- Describe variants only when they affect identification, function, or clinical care.
+
+- Relationship between regional anatomy and function
+- Movements and contributing structures
+- Variants relevant to identification, function, or clinical care
 
 ## Clinical Correlation
-- Correlate lesions with expected deficits and localize relevant clinical findings.
-- Identify landmarks used in examination, imaging, or procedures.
-- Describe what the reader should identify on a diagram or image. Name the view and key landmarks so the note can be reviewed by itself.
-- Link a labelled image, atlas plate, or practical reference.
+
+- Lesion localization and expected deficits
+- Surface, imaging, and procedural landmarks
+- Labelled figure or atlas reference with view and key structures

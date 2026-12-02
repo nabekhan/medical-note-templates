@@ -1,25 +1,32 @@
 # Clinical case reasoning
 
 ## Case Presentation
-- Use a fictional or de-identified case. State the clinical setting and the decision under consideration.
-- Summarize the clinical context, time course, and key findings in one sentence. Withhold the diagnosis during the initial presentation.
+
+- Fictional or de-identified case
+- Clinical setting and decision under consideration
+- One-sentence problem representation: context, time course, and key findings before disclosure of the diagnosis
 
 ## Prioritized Differential Diagnosis
-- Prioritize a short differential and identify findings for and against each leading diagnosis.
-- Include a time-critical alternative if plausible. Explain what makes it urgent.
-- Identify one uncertainty and the next question, exam finding, or result that would help resolve it.
+
+- Leading diagnoses and supporting or opposing findings
+- Time-critical alternative and reason for urgency
+- Principal uncertainty and next discriminating question, finding, or investigation
 
 ## Diagnostic and Management Decisions
-1. Choose a next action using the information available at that point.
-2. Justify the decision against the most reasonable alternative.
-3. Put new findings after the initial decision so the reader can pause before seeing them. Update the differential and plan at each point where the new information changes either.
-4. Before revealing the outcome, state the working diagnosis or management plan, unresolved questions, and indications for reassessment.
+
+1. Initial decision based on available information
+2. Rationale compared with the most plausible alternative
+3. New findings in chronological order, with changes to the differential and management at each decision point
+4. Working diagnosis or plan, outstanding questions, and indications for reassessment before outcome disclosure
 
 ## Clinical Course and Outcome
-- Record what happened if known. Identify which findings changed the diagnostic ranking and which were misleading.
-- Separate what could be known at the time from what became clear later.
+
+- Observed course and outcome, if known
+- Findings that changed diagnostic ranking or were misleading
+- Evidence available at the time of the decision versus information obtained later
 
 ## Debrief
-- State one thing to do differently in a similar case.
-- Change one important finding. Ask how the differential or next action would change, then explain the answer.
-- Write one question to take to a supervisor or look up. Add the source and answer when available. Separate lessons from the case from recommendations that apply more broadly.
+
+- Implication for similar cases
+- Alternate finding and its effect on the differential or next action
+- Unresolved clinical question and relevant evidence

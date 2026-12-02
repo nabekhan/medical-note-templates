@@ -1,23 +1,26 @@
 # Clinical prediction scores and decision rules
 
-Use this for a note you can link to from several topics, such as a Wells score or the Ottawa Ankle Rules. If the rule only needs a brief mention in one workup, put it in the [diagnostic approach](diagnostic-approach-to-a-symptom-or-finding.md).
-
 ## Clinical Indication and Eligibility
-- Name the rule and its intended clinical decision. For prognostic models, specify the outcome and prediction interval.
-- Specify the derivation or validation population, clinical setting, and major exclusions.
+
+- Rule name, clinical decision, and outcome and prediction interval where applicable
+- Derivation and validation populations, setting, and major exclusions
 
 ## Input Variables and Scoring
-- Specify the version, input variables, units, timing, and point assignments or rule logic.
-- Explain how to handle missing or ambiguous inputs if the rule specifies it.
-- Add a short worked calculation if it clarifies the method.
+
+- Version, input variables, units, timing, and point assignments or rule logic
+- Handling of missing or indeterminate inputs if specified
+- Worked calculation for multistep scoring
 
 ## Interpretation and Clinical Action
-- Map each relevant result or range to its meaning and recommended action, if one is specified.
-- Distinguish score categories from guideline thresholds for testing or treatment.
+
+- Score or result categories and their interpretation
+- Recommended action by result, with guideline-specific thresholds distinguished from the original rule
 
 ## Validation and Limitations
-- State where the rule has been validated. If you report a performance estimate, name the validation population and threshold.
-- State when a result should prompt reassessment or when the rule does not apply.
+
+- Validation setting, population, threshold, and performance estimates
+- Limitations, exclusions, and indications for reassessment
 
 ## References
-- Link the original rule, validation, or guideline and specify the version.
+
+- Original rule, validation study, or guideline, with version

@@ -1,34 +1,43 @@
 # Diagnostic test selection and interpretation
 
 ## Test Principle and Purpose
-- Identify the test and the physiologic, anatomic, or analytic basis of its measurement.
-- State the clinical question it answers and whether it is used for screening, diagnosis, staging, or monitoring.
+
+- Test name and physiologic, anatomical, or analytic basis
+- Clinical question and role in screening, diagnosis, staging, or monitoring
 
 ## Indications and Alternatives
-- State the indications and how the result could alter management.
-- Compare relevant alternatives. Specify when observation, repeat testing, or no testing is appropriate.
+
+- Indications and anticipated effect on management
+- Alternative tests, observation, repeat testing, or no testing
 
 ## Preparation and Acquisition
-- Specify timing, patient preparation, contraindications, and precautions.
-- For **laboratory testing**, specify specimen type, collection, and handling requirements.
-- For **imaging**, identify the modality, views or sequences, contrast, and adequacy.
-- For a **tracing or functional study**, describe acquisition, calibration or quality checks, and the features or measurements to review.
+
+- Timing, patient preparation, contraindications, and precautions
+- **Laboratory testing:** specimen type, collection, and handling
+- **Imaging:** modality, views or sequences, contrast, and technical adequacy
+- **Tracings and functional studies:** acquisition, calibration, quality checks, and measurements
 
 ## Result Interpretation
-1. Assess technical adequacy before interpretation. Review images or tracings in a systematic order.
-2. Describe expected findings and clinically relevant abnormalities. Relate each pattern to the underlying mechanism.
-3. Interpret the result in context. Include units, change from baseline, or comparison with prior studies when relevant.
 
-- Label numerical values by purpose. A **reference interval** describes results in a reference group. A **decision threshold** guides diagnosis or treatment. A **critical reporting value** triggers urgent notification under the lab’s policy.
-- Separate the observed finding from the likely explanation. Address uncertainty, incidental findings, or normal variants that affect the next step.
+1. Technical adequacy and systematic review sequence
+2. Expected findings, clinically relevant abnormalities, and underlying mechanisms
+3. Interpretation in clinical context, including units, change from baseline, and comparison with prior studies
+
+- **Reference interval:** values observed in a reference population
+- **Decision threshold:** value that guides diagnosis or treatment
+- **Critical reporting value:** value that triggers urgent notification under local laboratory policy
+- Observed findings, likely interpretation, uncertainty, and relevant incidental findings or variants
 
 ### Diagnostic Accuracy and Limitations
-- Explain how pretest probability affects interpretation. Identify relevant confounders, timing effects, and technical limitations.
-- When reporting diagnostic accuracy, give the study population, positivity threshold, and reference standard used to establish disease status.
+
+- Effect of pretest probability, confounders, timing, and technical limitations
+- Diagnostic accuracy by study population, positivity threshold, and reference standard
 
 ## Clinical Action and Follow-up
-- Specify the next step for positive, negative, indeterminate, or technically inadequate results.
-- Identify findings that need urgent action. If follow-up is needed, state who reviews the result and when.
+
+- Next step for positive, negative, indeterminate, or technically inadequate results
+- Urgent findings, follow-up interval, and responsibility for result review
 
 ## References
-- Link the relevant lab, protocol, guideline, or validation study. Specify the setting, technique, and version for any thresholds or performance estimates.
+
+- Laboratory protocol, guideline, or validation study, with setting, technique, and version for thresholds or performance estimates

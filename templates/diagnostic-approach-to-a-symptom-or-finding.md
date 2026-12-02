@@ -1,52 +1,63 @@
 # Diagnostic approach to a symptom or finding
 
 ## Definition and Clinical Context
-- Define the presenting symptom, sign, or investigation abnormality. Specify the population and clinical setting.
-- Specify diagnostic thresholds or subtypes that alter evaluation.
-- Summarize the relevant pathophysiology and identify the initial diagnostic discriminator.
+
+- Presenting symptom, sign, or investigation abnormality
+- Population, clinical setting, and thresholds or subtypes that affect evaluation
+- Relevant pathophysiology and initial diagnostic discriminator
 
 ## Red Flags and Initial Stabilization
-- List red flags and the corresponding time-critical diagnosis or immediate action.
-- Identify conditions that warrant empiric treatment before diagnostic confirmation.
-- For acute presentations, specify indications for urgent consultation and which aspects of evaluation and stabilization proceed concurrently.
+
+- Red flags, corresponding time-critical diagnoses, and immediate actions
+- Indications for empiric treatment before diagnostic confirmation
+- Urgent consultation and concurrent evaluation and stabilization
 
 ## Differential Diagnosis
-- Organize the differential by anatomic localization, mechanism, or time course.
-- Use **VITAMIN C/D** as an etiologic mnemonic when the differential is broad:
+
+- Differential organized by anatomical localization, mechanism, or time course
+- **VITAMIN C/D** etiologic categories:
   - **V**ascular, **I**nfectious or inflammatory, **T**raumatic, **A**utoimmune, **M**etabolic
   - **I**diopathic (unknown cause) or iatrogenic (caused by medical care), **N**eoplastic (related to a tumour), **C**ongenital (present from birth), **D**egenerative
-- Include relevant categories and rank diagnoses by the clinical findings.
-- Prioritize common causes and dangerous mimics in the stated setting.
-- Give one finding for or against each leading diagnosis. Use a literal `*` to mark common causes if useful.
+- Clinically plausible diagnoses ranked by likelihood and urgency
+- Pertinent finding for or against each leading diagnosis; common causes marked with a literal `*`
 
 ## Diagnostic Evaluation
+
 ### Discriminating Findings
-- Identify the features that divide the differential, such as abrupt versus gradual onset.
-- For each branch, state how the differential changes and which history, examination finding, or investigation would discriminate further.
-- When localization drives the differential, identify the likely anatomic site before listing etiologies.
+
+- Findings that separate diagnostic possibilities, such as abrupt versus gradual onset
+- Effect on the differential and next discriminating history, examination finding, or investigation
+- Relevant anatomical localization
 
 ### History
-- Elicit onset, time course, associated symptoms, exposures, medications, and risk factors that alter diagnostic likelihood.
-- If an exposure could explain the presentation, relate tasks and exposure timing to when symptoms appear or improve.
+
+- Onset, time course, associated symptoms, exposures, medications, and risk factors
+- Temporal relationship between exposures and symptoms
 
 ### Physical Examination
-- Specify pertinent positive and negative findings and how they affect the differential.
+
+- Pertinent positive and negative findings and their effect on the differential
 
 ### Investigations
-- Prioritize investigations that could alter management or disposition. State the clinical question for each.
-- State the management implications of positive, negative, and indeterminate results. Specify the next step after a nondiagnostic initial evaluation.
-- Identify when the initial findings support observation or reassessment. Link a [test note](diagnostic-test-selection-and-interpretation.md) for detailed interpretation.
-- Name any [decision rule](clinical-prediction-scores-and-decision-rules.md) and who it applies to.
+
+- Initial investigations prioritized by impact on management or disposition
+- Management implications of positive, negative, or indeterminate results
+- Next steps after nondiagnostic evaluation, including indications for observation or reassessment
+- Applicable [decision rules](clinical-prediction-scores-and-decision-rules.md) and eligibility criteria
+- Detailed [test selection and interpretation](diagnostic-test-selection-and-interpretation.md)
 
 ## Working Diagnosis and Initial Management
-- State the working diagnosis, residual uncertainty, and findings that would alter management.
-- Specify supportive or empiric management pending diagnostic clarification. Link [condition notes](disease-or-condition-study-note.md) for diagnosis-specific treatment.
-- Link a [care pathway](step-by-step-clinical-care-pathway.md) when the sequence, timing, or handoff needs its own note.
+
+- Working diagnosis, residual uncertainty, and findings that would alter management
+- Supportive or empiric treatment pending diagnostic clarification
+- Diagnosis-specific [management](disease-or-condition-study-note.md) or [care pathway](step-by-step-clinical-care-pathway.md)
 
 ## Disposition and Follow-up
-- Specify criteria for discharge, consultation, transfer, or admission.
-- Specify reassessment, timing, and responsibility for pending results.
-- Identify criteria for treatment failure and provide return precautions.
+
+- Criteria for discharge, consultation, transfer, or admission
+- Reassessment interval and responsibility for pending results
+- Criteria for treatment failure and return precautions
 
 ## References
-- Link the relevant guidance or local pathway. Record its version and scope for time-critical steps or thresholds.
+
+- Guideline or local pathway, with version and scope for time-critical actions or thresholds

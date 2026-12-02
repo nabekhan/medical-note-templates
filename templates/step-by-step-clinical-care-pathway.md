@@ -1,14 +1,16 @@
 # Step-by-step clinical care pathway
 
 ## Purpose and Eligibility
-- State the clinical problem and decision addressed by the pathway.
-- Specify the care setting, inclusion and exclusion criteria, and criteria for pathway activation.
-- Link the source protocol. Record the organization, version or date, and jurisdiction.
+
+- Clinical problem and decision addressed
+- Setting, inclusion and exclusion criteria, and activation criteria
+- Source protocol, issuing organization, version or date, and jurisdiction
 
 ## Initial Assessment and Management
-1. Check for findings that require a different pathway or urgent escalation.
-2. Specify initial actions, responsible team members, and interventions that proceed concurrently.
-3. Record baseline findings that will guide reassessment.
+
+1. Findings requiring immediate escalation or an alternate pathway
+2. Initial actions, responsible team members, and concurrent interventions
+3. Baseline findings for reassessment
 
 ## Management Algorithm
 
@@ -16,16 +18,18 @@
 | --- | --- | --- |
 | | | |
 
-- Specify each decision criterion and its corresponding intervention. Identify the responsible clinician or team at transitions.
-- Identify thresholds, time windows, and exceptions that come from the source.
-- Note where local resources or referral criteria change the next step. Mark departures from the source protocol as local adaptations.
-- For longitudinal care, use follow-up milestones as triggers. Include the checks and decisions due at each stage.
+- Decision criteria, corresponding interventions, and responsibility at transitions
+- Source-specific thresholds, time windows, and exceptions
+- Local adaptations, resource constraints, and referral criteria
+- Follow-up milestones and actions due at each stage for longitudinal care
 
 ## Reassessment and Escalation
-- State what to reassess, when, and what shows the plan is working.
-- Define treatment failure and indications for consultation, transfer, or transition to another pathway.
+
+- Reassessment parameters, intervals, and criteria for response
+- Treatment failure and indications for consultation, transfer, or another pathway
 
 ## Disposition and Follow-up
-- Define completion, admission, or discharge criteria, as applicable.
-- Record when follow-up is due, which results are still pending, and who is responsible for acting on them.
-- Specify discharge instructions and return precautions as applicable.
+
+- Completion, admission, transfer, or discharge criteria
+- Follow-up interval, pending results, and responsibility for review
+- Discharge instructions and return precautions

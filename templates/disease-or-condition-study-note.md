@@ -7,46 +7,50 @@ tags:
 
 ## Definition
 
-- Define the condition and its distinguishing clinical or pathophysiologic features.
-- Specify the population or clinical setting if it changes presentation, diagnosis, or management.
+- Condition and distinguishing clinical or pathophysiologic features
+- Population or setting when it affects presentation, diagnosis, or management
 
 ## Etiology
 
-- Identify the principal causes and clinically relevant subtypes. Specify which distinctions affect evaluation or treatment.
+- Principal causes and clinically relevant subtypes
+- Subtype distinctions that affect evaluation or treatment
 
 ## Pathophysiology
 
-- Relate the underlying mechanism to organ dysfunction and clinical manifestations. Include cellular or molecular mechanisms when they explain a finding, complication, or treatment response.
+- Mechanisms of organ dysfunction and clinical manifestations
+- Cellular or molecular mechanisms relevant to findings, complications, or treatment response
 
 ## Epidemiology
 
-- Report incidence (new cases) or prevalence (existing cases) when useful. Specify the population, setting, and period.
+- Incidence (new cases) or prevalence (existing cases), with population, setting, and period
 
 ## Risk Factors
 
-- Identify relevant modifiable and nonmodifiable risk factors. Distinguish factors that increase disease risk from findings that raise diagnostic suspicion.
+- Modifiable and nonmodifiable risk factors
+- Factors that increase disease risk versus findings that raise diagnostic suspicion
 
 ## Clinical Course
 
-- Describe onset, duration, progression, and severity. Include asymptomatic presentation and incidental detection when relevant.
-- Describe important variants and associated comorbidities.
+- Onset, duration, progression, and severity
+- Asymptomatic presentation, incidental detection, important variants, and associated comorbidities
 
 ## Clinical Features
 
-- List characteristic symptoms and signs. Put a literal `*` after each common finding.
-- Link findings to their pathophysiology when established. Highlight findings that distinguish the condition, even when uncommon.
+- Characteristic symptoms and signs; common findings marked with a literal `*`
+- Pathophysiology of clinically relevant findings
+- Distinguishing findings, including uncommon features
 
 ## Diagnostic Evaluation
 
 ### Diagnostic Criteria
 
-- State what establishes the diagnosis. Cite formal criteria when applicable.
-- Distinguish diagnostic criteria from staging and prognostic classifications. Explain which categories alter management.
+- Findings or formal criteria required for diagnosis
+- Staging and prognostic classifications that alter management
 
 ### Differential Diagnosis
 
-- Use **VITAMIN C/D** to review plausible mimics. List up to three per category. Give a distinguishing feature for each leading alternative.
-- Identify the closest mimic and any time-critical diagnoses. Omit categories without a plausible diagnosis.
+- **VITAMIN C/D**: up to three plausible diagnoses per relevant category. Omit empty categories.
+- Leading mimics and their distinguishing findings; time-critical alternatives
 
   - **V**ascular
   - **I**nfectious or inflammatory
@@ -60,52 +64,57 @@ tags:
 
 ### Screening
 
-- When applicable, specify the asymptomatic population, screening purpose, and follow-up of an abnormal screen.
+- Eligible asymptomatic population, screening purpose, and follow-up of abnormal results
 
 ### History and Physical Examination
 
-- Specify the history and examination findings that support the diagnosis or distinguish mimics. Include pertinent negatives.
+- Pertinent positive and negative findings that support the diagnosis or distinguish mimics
 
 ### Laboratory Tests and Imaging
 
-- State what the investigations need to confirm, exclude, or stage. List initial and confirmatory tests and how their results affect management.
-- For measurement-based criteria, specify technique, setting, and indications for repeat or confirmatory measurement. Include other investigations when they affect staging, treatment, or monitoring.
+- Investigations to confirm, exclude, or stage the condition
+- Initial and confirmatory tests and implications for management
+- Measurement technique, setting, and indications for repeat or confirmatory measurement
+- Additional investigations that affect staging, treatment, or monitoring
 
 ## Management
 
 ### Initial Priorities
 
-- Identify immediate priorities, indications for urgent escalation, and criteria for referral.
+- Immediate priorities and criteria for urgent escalation or referral
 
 ### Prevention
 
-- Describe primary prevention and measures to reduce recurrence when applicable.
+- Primary prevention and measures to reduce recurrence
 
 ### Nonpharmacologic Treatment
 
-- Specify indications and goals for education, lifestyle measures, rehabilitation, or other therapies. Link a [therapy note](non-drug-treatment-and-therapy.md) for details on delivery.
+- Indications and goals for education, lifestyle measures, rehabilitation, or [other therapies](non-drug-treatment-and-therapy.md)
 
 ### Pharmacotherapy
 
-- Identify first-line treatment, alternatives, and factors that affect selection. Include dosing when central to the management decision.
+- First-line treatment, alternatives, and factors affecting selection
+- Dosing when it affects the management decision
 
 ### Procedures and Surgery
 
-- State indications, referral criteria, and factors that favour alternative treatment.
+- Indications, referral criteria, and factors favouring alternatives
 
 ## Follow-up and Monitoring
 
-- Specify reassessment intervals, monitoring measures, and findings that would prompt a change in management. Include surveillance for recurrence or late treatment effects when applicable.
-- Link a [care pathway](step-by-step-clinical-care-pathway.md) if follow-up requires a separate timeline.
+- Reassessment intervals, monitoring parameters, and indications to change management
+- Surveillance for recurrence or late treatment effects
+- [Care pathway](step-by-step-clinical-care-pathway.md) for detailed follow-up schedules
 
 ## Prognosis
 
-- Describe the expected course with and without treatment when known, including recovery, recurrence, and long-term sequelae.
+- Expected course with and without treatment, including recovery, recurrence, and long-term sequelae
 
 ## Complications
 
-- Identify common or serious complications and their implications for monitoring or counselling. Distinguish disease complications from adverse effects of treatment.
+- Common or serious disease complications and adverse effects of treatment
+- Implications for monitoring and counselling
 
 ## References
 
-- Cite sources for diagnostic criteria, thresholds, and management recommendations. Include version or date, population, and setting where relevant.
+- Sources for diagnostic criteria, thresholds, and management recommendations, with version or date, population, and setting
