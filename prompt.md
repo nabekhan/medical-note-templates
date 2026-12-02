@@ -43,7 +43,7 @@ Province or territory: [optional Canadian location, e.g. Alberta]
 
 4. For Clinical Case Reasoning, give a one-sentence problem representation and a prioritized differential. Present findings in the order they became available. Justify each decision using only the information available at that stage. Keep the outcome separate and leave undocumented patient details or outcomes unspecified.
 
-5. Return the completed Markdown note. Include the sources used under References if the template has that section. If requested, add one short self-test question about a distinction or decision from the note. Put the answer and a brief, sourced rationale below the question so the learner can attempt it first.
+5. Return the completed note as Obsidian-flavoured Markdown with the template’s YAML front matter at the top. Include the sources used under References if the template has that section. If requested, add one short self-test question about a distinction or decision from the note. Put the answer and a brief, sourced rationale below the question so the learner can attempt it first.
 
 ## Specialty source directory
 
