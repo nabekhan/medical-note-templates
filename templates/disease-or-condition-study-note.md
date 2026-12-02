@@ -10,21 +10,19 @@ tags:
 - Define the condition and its distinguishing clinical or pathophysiologic features.
 - Specify the population or clinical setting if it changes presentation, diagnosis, or management.
 
-## Etiology, Pathophysiology, and Epidemiology
-
-### Etiology
+## Etiology
 
 - Identify the principal causes and clinically relevant subtypes. Specify which distinctions affect evaluation or treatment.
 
-### Pathophysiology
+## Pathophysiology
 
 - Relate the underlying mechanism to organ dysfunction and clinical manifestations. Include cellular or molecular mechanisms when they explain a finding, complication, or treatment response.
 
-### Epidemiology
+## Epidemiology
 
 - Report incidence (new cases) or prevalence (existing cases) when useful. Specify the population, setting, and period.
 
-### Risk Factors
+## Risk Factors
 
 - Identify relevant modifiable and nonmodifiable risk factors. Distinguish factors that increase disease risk from findings that raise diagnostic suspicion.
 
