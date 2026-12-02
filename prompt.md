@@ -5,7 +5,7 @@
 | Template or prompt | Dotphrase | OpenEvidence |
 | --- | --- | --- |
 | [Disease or condition study note](templates/disease-or-condition-study-note.md) | `.cancondition` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=765b2ede-e85a-4db8-af7d-1726e6fda2fc) |
-| [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | `.candxapproach` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c6fd6863-a7ad-4609-a574-75e0483bcedf) |
+| [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | `.canapproach` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c6fd6863-a7ad-4609-a574-75e0483bcedf) |
 | [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | `.cancarepath` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=26460f80-c9a8-4fa5-a73c-2664ae232dbc) |
 | [Diagnostic test selection and interpretation](templates/diagnostic-test-selection-and-interpretation.md) | `.candxtest` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=9cfce8c8-1e3c-4425-839d-d2cafc220f85) |
 | [Physical examination and bedside manoeuvres](templates/physical-examination-and-bedside-manoeuvres.md) | `.canexam` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=1212683a-e480-4d25-b5cd-ef54d940dba6) |
