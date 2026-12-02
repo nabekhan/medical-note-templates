@@ -50,7 +50,7 @@ tags:
 ### Differential Diagnosis
 
 - **VITAMIN C/D**: up to three plausible diagnoses per relevant category. Omit empty categories.
-- Leading mimics and their distinguishing findings; time-critical alternatives
+- Entry format `**Diagnosis name**: Distinguishing finding or rationale.` Include leading mimics and time-critical alternatives.
 
   - **V**ascular
   - **I**nfectious or inflammatory

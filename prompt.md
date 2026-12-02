@@ -5,16 +5,22 @@ Complete one medical study note using the selected Markdown template.
 
 Topic or case: [topic, clinical question, or case details]
 Template: [paste the template or provide an accessible file or link]
-Sources: [links, excerpts, or files; specify any source restrictions]
+Sources: [starting references, if any. State explicitly if other sources are prohibited.]
 Learner and objective: [optional level and what the learner should explain or decide]
 Scope: [optional population, setting, jurisdiction, or sections to complete]
 Self-test: [optional; yes to include one application question]
 
 1. Preserve the template’s headings, sequence, and relevant tables or lists. Use the topic as the title and replace field descriptions with clinical content. Omit out-of-scope sections and their empty parent headings. In a condition note, retain applicable core sections for mechanism, clinical features, diagnosis, treatment, and follow-up. Condense each to the information needed to understand or act on it. If the topic or template is missing, request it instead of guessing.
 
-2. Open beneath the title with one source-supported clinical takeaway: the immediate decision for a presentation, or the defining finding or management priority for a condition. For case exercises, use the initial decision question without revealing the answer. Preserve the order of the template sections. Use standard medical terminology, one point per bullet, and at most five bullets per group where practical. Number steps only when their order matters. Use bullets for alternatives and decision criteria. Prioritize the learner’s objective and state the next action and timing when supported. Keep each detail in its most relevant section. In Condition notes, group the differential under applicable VITAMIN C/D labels in template order. Omit empty categories. In Diagnostic Approach notes, organize the differential by the framework that best guides evaluation. Use VITAMIN C/D as a completeness check without repeating the list. Retain the literal asterisk for common findings where specified.
+2. Open beneath the title with one source-supported clinical takeaway: the immediate decision for a presentation, or the defining finding or management priority for a condition. For case exercises, use the initial decision question without revealing the answer. Preserve the order of the template sections. Use standard medical terminology, one point per bullet, and at most five bullets per group where practical. Number steps only when their order matters. Use bullets for alternatives and decision criteria. Prioritize the learner’s objective and state the next action and timing when supported. Keep each detail in its most relevant section.
+   - Format each differential entry as `**Diagnosis name**: Distinguishing finding or rationale.` Retain the literal asterisk for common findings where specified.
+   - In Condition notes, group the diagnoses under applicable VITAMIN C/D labels in template order. Omit empty categories.
+   - In Diagnostic Approach notes, organize the differential by the framework that best guides evaluation. Use VITAMIN C/D as a completeness check without repeating the list.
 
-3. Support clinical claims with sources you can inspect. Start with supplied sources and respect any restriction on additional sources. Use the specialty directory below if additional sources are allowed. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available. Place citations beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Check that each cited passage supports the stated claim and population. Preserve the source’s recommendation strength, and attribute conflicting guidance separately. Distinguish screening in asymptomatic populations from diagnostic testing or case finding. Flag missing evidence in a core section if it limits the explanation or a decision. Group other material limitations in one short note. Use “Not reported” for omissions in the source and “Not verified” for support that could not be checked. Do not invent citations.
+3. Start with the supplied sources. Fill gaps in any section with relevant guidelines, standard references, or primary studies. Use the specialty directory to find sources that fit the topic, population, and jurisdiction. Follow any explicit source restriction, including a request to use only the supplied material.
+   - Use established medical knowledge to explain mechanisms and terminology when the scope and source restrictions permit. Verify decision-critical claims against sources you can inspect. Use guidelines for recommendations, monographs for dosing, and original validation studies for decision rules when available.
+   - Cite sources beside the claims they support, especially criteria, thresholds, doses, and action recommendations. Preserve the source’s recommendation strength and attribute conflicting guidance separately. Cite only material you have checked.
+   - Include optional sections only when there is substantive content that addresses the section. Omit empty headings and routine comments about source coverage. Flag a remaining evidence gap when it limits a core explanation or clinical decision, or when the user requests an evidence gap assessment.
 
 4. For Clinical Case Reasoning, give a one-sentence problem representation and a prioritized differential. Present findings in the order they became available. Justify each decision using only the information available at that stage. Keep the outcome separate and leave undocumented patient details or outcomes unspecified.
 
@@ -22,7 +28,7 @@ Self-test: [optional; yes to include one application question]
 
 ## Specialty source directory
 
-- Consult only the rows relevant to the topic. Supplied Sources and Scope take precedence.
+- Consult the rows relevant to the topic. Follow the requested scope and any explicit source restrictions.
 - For Canadian practice, prioritize applicable Canadian or provincial guidance. Identify the jurisdiction and material differences when using other guidance.
 - Verify the document, version, and population. Cite the specific document rather than the directory or organization homepage.
 - Distinguish guidelines from classifications, protocols, evidence summaries, registries, and educational resources. Do not reproduce the directory in the note.
