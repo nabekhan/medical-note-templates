@@ -2,6 +2,22 @@
 
 [AI fill prompt](prompt.md)
 
+## Codex skill
+
+Install the skill by asking Codex:
+
+```text
+$skill-installer install https://github.com/nabekhan/medical-note-templates/tree/main/skills/medical-note-templates
+```
+
+Use the same [dotphrases](prompt.md#openevidence-dotflows) to select templates:
+
+```text
+$medical-note-templates .cancondition Overt primary hypothyroidism in adults, Alberta
+```
+
+The skill reads the current prompt and template from this repository when invoked. It uses the working copy when you run it inside this repository and the published `main` branch elsewhere.
+
 ## Clinical topics and decisions
 
 | Template | Use it for |
