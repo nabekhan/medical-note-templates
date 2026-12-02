@@ -1,6 +1,25 @@
-# AI Prompt
+## Dotflows
 
-## Copy-and-paste prompt
+| Template or prompt | Dotphrase | OpenEvidence |
+| --- | --- | --- |
+| [Disease or condition study note](templates/disease-or-condition-study-note.md) | `.cancondition` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=765b2ede-e85a-4db8-af7d-1726e6fda2fc) |
+| [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | `.candxapproach` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c6fd6863-a7ad-4609-a574-75e0483bcedf) |
+| [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | `.cancarepath` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=26460f80-c9a8-4fa5-a73c-2664ae232dbc) |
+| [Diagnostic test selection and interpretation](templates/diagnostic-test-selection-and-interpretation.md) | `.candxtest` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=9cfce8c8-1e3c-4425-839d-d2cafc220f85) |
+| [Physical examination and bedside manoeuvres](templates/physical-examination-and-bedside-manoeuvres.md) | `.canexam` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=1212683a-e480-4d25-b5cd-ef54d940dba6) |
+| [Medication and drug class study note](templates/medication-and-drug-class-study-note.md) | `.candrug` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=a08895d8-8b6e-44db-8c5d-5e135afc73cc) |
+| [Non-drug treatment and therapy](templates/non-drug-treatment-and-therapy.md) | `.cannondrug` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=b4923bbb-5ea3-4778-8e63-0a9d5c19a0f6) |
+| [Clinical procedure and operation study note](templates/clinical-procedure-and-operation-study-note.md) | `.canprocedure` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=cbffa274-31e7-4315-8ae3-9c3b2579eb29) |
+| [Paediatric growth and development](templates/paediatric-growth-and-development.md) | `.canpedsgrowth` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=be25e866-357b-4f85-a4e2-10e0ed3b7e13) |
+| [Functional assessment and rehabilitation goals](templates/functional-assessment-and-rehabilitation-goals.md) | `.canrehab` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=02a04dad-a11c-4c91-b060-9a6f26b4ec9d) |
+| [Clinical prediction scores and decision rules](templates/clinical-prediction-scores-and-decision-rules.md) | `.candecisionrule` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=759f4e76-b6d6-41c0-96b7-b71a1b40392f) |
+| [Anatomical structures and regions](templates/anatomical-structures-and-regions.md) | `.cananatomy` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=7a30e418-29f8-44c5-856a-21ffc6c0ae15) |
+| [Medical concept and mechanism](templates/medical-concept-and-mechanism.md) | `.canmechanism` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=dd91165a-bdb3-4ae7-aced-ad40df506750) |
+| [Clinical case reasoning](templates/clinical-case-reasoning.md) | `.cancasereason` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=92049766-6f38-4864-86cf-978659d53980) |
+| [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | `.canappraisal` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=fb0699e7-7c07-4654-ad0a-5639ed36fe8c) |
+| [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | `.canguideline` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c63dd94e-77a6-4e7a-9972-d8c2ad5308a7) |
+
+## Prompt
 
 ```text
 Complete the Markdown template pasted after this prompt for a resident or practising physician. Use the topic or case and any instructions supplied with the template.
@@ -134,24 +153,3 @@ Province or territory: [optional Canadian location, e.g. Alberta]
 | Transfusion Medicine | Canadian Society for Transfusion Medicine (CSTM); Canadian Blood Services Clinical Guide to Transfusion; AABB |
 | Aerospace / Hyperbaric Medicine | Transport Canada Handbook for Civil Aviation Medical Examiners; Canadian Undersea and Hyperbaric Medical Association (CUHMA); Undersea and Hyperbaric Medical Society (UHMS); Aerospace Medical Association (AsMA) |
 ```
-
-## OpenEvidence Dotflows
-
-| Template or prompt | Dotphrase | OpenEvidence |
-| --- | --- | --- |
-| [Disease or condition study note](templates/disease-or-condition-study-note.md) | `.cancondition` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=765b2ede-e85a-4db8-af7d-1726e6fda2fc) |
-| [Diagnostic approach to a symptom or finding](templates/diagnostic-approach-to-a-symptom-or-finding.md) | `.candxapproach` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c6fd6863-a7ad-4609-a574-75e0483bcedf) |
-| [Step-by-step clinical care pathway](templates/step-by-step-clinical-care-pathway.md) | `.cancarepath` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=26460f80-c9a8-4fa5-a73c-2664ae232dbc) |
-| [Diagnostic test selection and interpretation](templates/diagnostic-test-selection-and-interpretation.md) | `.candxtest` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=9cfce8c8-1e3c-4425-839d-d2cafc220f85) |
-| [Physical examination and bedside manoeuvres](templates/physical-examination-and-bedside-manoeuvres.md) | `.canexam` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=1212683a-e480-4d25-b5cd-ef54d940dba6) |
-| [Medication and drug class study note](templates/medication-and-drug-class-study-note.md) | `.candrug` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=a08895d8-8b6e-44db-8c5d-5e135afc73cc) |
-| [Non-drug treatment and therapy](templates/non-drug-treatment-and-therapy.md) | `.cannondrug` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=b4923bbb-5ea3-4778-8e63-0a9d5c19a0f6) |
-| [Clinical procedure and operation study note](templates/clinical-procedure-and-operation-study-note.md) | `.canprocedure` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=cbffa274-31e7-4315-8ae3-9c3b2579eb29) |
-| [Paediatric growth and development](templates/paediatric-growth-and-development.md) | `.canpedsgrowth` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=be25e866-357b-4f85-a4e2-10e0ed3b7e13) |
-| [Functional assessment and rehabilitation goals](templates/functional-assessment-and-rehabilitation-goals.md) | `.canrehab` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=02a04dad-a11c-4c91-b060-9a6f26b4ec9d) |
-| [Clinical prediction scores and decision rules](templates/clinical-prediction-scores-and-decision-rules.md) | `.candecisionrule` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=759f4e76-b6d6-41c0-96b7-b71a1b40392f) |
-| [Anatomical structures and regions](templates/anatomical-structures-and-regions.md) | `.cananatomy` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=7a30e418-29f8-44c5-856a-21ffc6c0ae15) |
-| [Medical concept and mechanism](templates/medical-concept-and-mechanism.md) | `.canmechanism` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=dd91165a-bdb3-4ae7-aced-ad40df506750) |
-| [Clinical case reasoning](templates/clinical-case-reasoning.md) | `.cancasereason` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=92049766-6f38-4864-86cf-978659d53980) |
-| [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | `.canappraisal` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=fb0699e7-7c07-4654-ad0a-5639ed36fe8c) |
-| [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | `.canguideline` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c63dd94e-77a6-4e7a-9972-d8c2ad5308a7) |
