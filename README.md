@@ -23,22 +23,6 @@
 | [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | `.canappraisal` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=fb0699e7-7c07-4654-ad0a-5639ed36fe8c) |
 | [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | `.canguideline` | [Open Dotflow](https://www.openevidence.com/dotflows?libraryId=c63dd94e-77a6-4e7a-9972-d8c2ad5308a7) |
 
-## Codex skill
-
-Install the skill by asking Codex:
-
-```text
-$skill-installer install https://github.com/nabekhan/medical-note-templates/tree/main/skills/medical-note-templates
-```
-
-Use the dot phrases to select templates:
-
-```text
-$medical-note-templates .cancondition Overt primary hypothyroidism in adults, Alberta
-```
-
-The skill reads the current prompt and template from this repository when invoked. It uses the working copy when you run it inside this repository and the published `main` branch elsewhere.
-
 ## Clinical topics and decisions
 
 | Template | Use it for |
@@ -69,3 +53,19 @@ The skill reads the current prompt and template from this repository when invoke
 | [Clinical case reasoning](templates/clinical-case-reasoning.md) | How a case unfolds and why each new finding does or does not change the plan |
 | [Research paper critical appraisal](templates/research-paper-critical-appraisal.md) | What a study found, how much to trust it, and where it applies |
 | [Clinical guideline and screening summary](templates/clinical-guideline-and-screening-summary.md) | What a guideline recommends, for whom, and when to screen or follow up |
+
+## Codex skill
+
+Install the skill by asking Codex:
+
+```text
+$skill-installer install https://github.com/nabekhan/medical-note-templates/tree/main/skills/medical-note-templates
+```
+
+Use the dot phrases to select templates:
+
+```text
+$medical-note-templates .cancondition Overt primary hypothyroidism in adults, Alberta
+```
+
+The skill reads the current prompt and template from this repository when invoked. It uses the working copy when you run it inside this repository and the published `main` branch elsewhere.
