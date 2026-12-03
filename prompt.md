@@ -1,4 +1,3 @@
-```text
 Complete the Markdown template pasted after this prompt for a resident or practising physician. Use the topic or case and any instructions supplied with the template.
 
 Topic or case: [topic, clinical question, or case details]
@@ -130,4 +129,3 @@ Province or territory: [optional Canadian location, e.g. Alberta]
 | Sport & Exercise Medicine | Canadian Academy of Sport and Exercise Medicine (CASEM); Concussion in Sport Group (CISG, Sport Concussion Assessment Tool 6); American Medical Society for Sports Medicine (AMSSM) |
 | Transfusion Medicine | Canadian Society for Transfusion Medicine (CSTM); Canadian Blood Services Clinical Guide to Transfusion; AABB |
 | Aerospace / Hyperbaric Medicine | Transport Canada Handbook for Civil Aviation Medical Examiners; Canadian Undersea and Hyperbaric Medical Association (CUHMA); Undersea and Hyperbaric Medical Society (UHMS); Aerospace Medical Association (AsMA) |
-```
