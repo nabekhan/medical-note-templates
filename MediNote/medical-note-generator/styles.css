@@ -1,0 +1,23 @@
+.medical-note-chat-panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+.medical-note-chat-panel > [role="status"]:not(:empty) {
+  padding: var(--size-4-2) var(--size-4-3);
+  border-bottom: var(--border-width) solid var(--background-modifier-border);
+  font-size: var(--font-ui-small);
+}
+
+.medical-note-chat-guest {
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.medical-note-chat-guest > webview {
+  width: 100%;
+  height: 100%;
+}
