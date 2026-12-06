@@ -1,9 +1,0 @@
-{
-  "id": "medical-note-prep",
-  "name": "Medical Note Prep",
-  "version": "1.2.3",
-  "minAppVersion": "1.8.0",
-  "description": "Clean pasted citations and diagrams, repair note properties, and save dated notes and local images.",
-  "author": "Nabeel Khan",
-  "isDesktopOnly": true
-}

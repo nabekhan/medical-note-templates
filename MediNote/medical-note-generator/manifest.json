@@ -1,9 +1,9 @@
 {
   "id": "medical-note-generator",
   "name": "MediNote",
-  "version": "1.3.3",
+  "version": "1.4.0",
   "minAppVersion": "1.8.0",
-  "description": "Draft sourced medical study notes in an embedded ChatGPT panel and save them with Medical Note Prep.",
+  "description": "Draft, import, and clean up medical study notes in Obsidian desktop using ChatGPT.",
   "author": "Nabeel Khan",
   "isDesktopOnly": true
 }
