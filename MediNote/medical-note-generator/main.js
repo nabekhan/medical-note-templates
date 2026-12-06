@@ -218,8 +218,10 @@ function readResponse() {
   for (const [index, element] of liveCandidates.entries()) {
     const rect = element.getBoundingClientRect();
     const duplicate = element.parentElement?.closest('[data-medical-note-visual]');
+    const scoreOptions = element.querySelector('input[type="radio"],[role="radio"]')
+      && /\bcalculator\b/i.test(element.querySelector('h1,h2,h3,h4,h5,h6,[role="heading"]')?.textContent ?? '');
     if (duplicate || !copy.contains(candidates[index]) || (!calculators.has(element) && (rect.width < 145 || rect.height < 95))
-      || element.closest('button, [aria-hidden="true"]') || element.querySelector('img,svg[viewBox]')) continue;
+      || scoreOptions || element.closest('button, [aria-hidden="true"]') || element.querySelector('img,svg[viewBox]')) continue;
     const marker = 'OBSIDIANCHATVISUAL' + visuals.length + 'PLACEHOLDER';
     const label = element.getAttribute('aria-label') || element.getAttribute('title')
       || element.querySelector('h1,h2,h3,h4,h5,strong')?.textContent || 'ChatGPT diagram';
@@ -255,6 +257,13 @@ function readResponse() {
   }
   for (const [index, field] of copiedFields.entries()) {
     if (copy.contains(field) && liveFields[index].value) field.replaceWith(document.createTextNode(liveFields[index].value));
+  }
+  for (const button of copy.querySelectorAll('button[role="radio"]')) {
+    const label = button.innerText || button.textContent || button.getAttribute('aria-label');
+    if (!label?.trim()) continue;
+    const option = document.createElement('div');
+    option.textContent = label.trim();
+    button.replaceWith(option);
   }
   const equations = [];
   for (const math of copy.querySelectorAll('.katex-display, .katex')) {
@@ -895,6 +904,83 @@ function captureSvg(source, assets) {
   return `\uE000note-svg-${assets.push(asset) - 1}\uE001`;
 }
 
+function escapeSvgText(text) {
+  return text.replace(/[&<>]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
+}
+
+function flattenedScoreCard(lines, start) {
+  const heading = lines[start].match(/^(#{1,6})[ \t]+(.+)$/);
+  if (!heading || !/\bcalculator\b/i.test(heading[2])) return null;
+  const title = plainLabel(heading[2]);
+  const entries = lines.slice(start + 1, start + 200).flatMap((line, offset) =>
+    line.trim() ? [{ text: line.trim().replace(/^\\(?=[<>+])/, ''), index: start + offset + 1 }] : []);
+  const score = /^[+−-][ \t]*\d{1,4}$/;
+  const shortLabel = text => text && text.length <= 60 && !/^(?:[#|]|>\s|[-*+]\s|!\[|\[\^)/.test(text) && !score.test(text);
+
+  function groupAt(start) {
+    const label = entries[start]?.text;
+    if (!shortLabel(label)) return null;
+    const options = [];
+    let next = start + 1;
+    for (; next < entries.length;) {
+      const text = entries[next].text;
+      const combined = text.match(/^(.+?)\s+([+−-][ \t]*\d{1,4})$/);
+      const value = combined?.[1] ?? text;
+      const points = combined?.[2] ?? entries[next + 1]?.text;
+      if (!shortLabel(value) || !score.test(points ?? '')) break;
+      options.push({ label: plainLabel(value), points: points.replace(/[ \t]/g, '') });
+      next += combined ? 1 : 2;
+    }
+    return options.length >= 2 ? { label: plainLabel(label), options, next } : null;
+  }
+
+  let first = 0;
+  let group = groupAt(first);
+  if (!group && shortLabel(entries[0]?.text)) group = groupAt(++first);
+  if (!group) return null;
+  const groups = [];
+  let next;
+  while (group) {
+    groups.push(group);
+    next = group.next;
+    group = groupAt(next);
+  }
+  if (groups.length < 2) return null;
+
+  let remainder = '';
+  const summary = entries[next + 2]?.text.match(/^0\s+of\s+(\d+) parameters entered\. Complete all parameters before interpreting\.\s*(.*)$/);
+  if (/^Partial\b/i.test(entries[next]?.text ?? '')
+    && /^#+\s+\*\*0\*\*\s+\*\*\/\s*\d+\*\*$/.test(entries[next + 1]?.text ?? '')
+    && Number(summary?.[1]) === groups.length) {
+    next += 3;
+    remainder = summary[2];
+  }
+  return { title, groups, subtitle: first ? entries[0].text : '', end: entries[next - 1].index, remainder };
+}
+
+function scoreCardSvg({ title, groups }) {
+  let top = 34;
+  const sections = groups.map(({ label, options }) => {
+    const header = `<text x="28" y="${top + 16}" fill="#a8ceff" font-weight="600">${escapeSvgText(label)}</text>`;
+    const rows = options.map((option, index) => {
+      const y = top + 43 + 25 * index;
+      return `<text x="28" y="${y}">${escapeSvgText(option.label)}</text><text x="612" y="${y}" text-anchor="end">${escapeSvgText(option.points)}</text>`;
+    }).join('');
+    top += 57 + 25 * (options.length - 1);
+    return header + rows + `<path d="M28 ${top}H612" stroke="#4b5058"/>`;
+  }).join('');
+  const description = groups.map(({ label, options }) =>
+    label + ': ' + options.map(option => option.label + ' ' + option.points).join(', ')).join('. ');
+  const height = top + 14;
+  return `<svg viewBox="0 0 640 ${height}" width="640" height="${height}" role="img" aria-labelledby="title desc">
+  <title id="title">${escapeSvgText(title)}</title><desc id="desc">${escapeSvgText(description)}</desc>
+  <rect width="640" height="${height}" rx="8" fill="#202226"/>
+  <g fill="#f1f2f4" font-family="system-ui, sans-serif" font-size="16">
+    <text x="612" y="23" text-anchor="end" fill="#c9cdd3">Points</text>${sections}
+  </g>
+</svg>`;
+}
+
 function flattenedBarChart(lines, start) {
   const title = lines[start].match(/^#{2,6}[ \t]+(.+)$/)?.[1].replace(/^(\*\*|__)(.*)\1$/, '$2').trim();
   if (!title) return null;
@@ -927,7 +1013,7 @@ function flattenedBarChart(lines, start) {
 }
 
 function barChartSvg({ title, series, rows }) {
-  const xml = text => text.replace(/[&<>]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
+  const xml = escapeSvgText;
   const colors = ['#ed9a76', '#82b7fa', '#aacd83'];
   const numbers = rows.flatMap(row => row.numbers);
   const minimum = Math.min(0, ...numbers);
@@ -1043,6 +1129,22 @@ function cleanMarkup(markdown, existing = '', assets = []) {
         if (data[2].trim()) assets[assets.length - 1].label = data[2];
         output.push(data[1] + svg);
         if (data[5].trim()) output.push('', data[1] + data[5].trim());
+        continue;
+      }
+    }
+    const scoreCard = flattenedScoreCard(lines, index);
+    if (scoreCard) {
+      const svg = captureSvg(scoreCardSvg(scoreCard), assets);
+      if (svg) {
+        const previous = output.findLast(entry => entry.trim())?.match(/^(#{1,6})[ \t]+/);
+        const heading = line.match(/^#+/)[0];
+        const caption = previous && heading.length <= previous[1].length
+          ? '#'.repeat(Math.min(6, previous[1].length + 1)) + line.slice(heading.length) : line;
+        output.push(caption, '');
+        if (scoreCard.subtitle) output.push(cleanMarkupLine(scoreCard.subtitle, stats), '');
+        output.push(svg);
+        if (scoreCard.remainder) output.push('', cleanMarkupLine(scoreCard.remainder, stats));
+        index = scoreCard.end;
         continue;
       }
     }
