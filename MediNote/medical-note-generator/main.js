@@ -423,7 +423,7 @@ class ChatGPTPanel extends ItemView {
 
   reloadChat() {
     this.error.empty();
-    try { this.frame.reload(); } catch { this.openNewChat(); }
+    try { this.frame.reload(); } catch { this.openNewChat(this.conversation || undefined); }
   }
 
   openNewChat(url = chatOrigin + '/') {
@@ -1235,7 +1235,10 @@ module.exports = class MediNote extends Plugin {
     this.addCommand({ id: 'reload-chatgpt-panel', name: 'Reload ChatGPT panel', checkCallback: checking => {
       const leaf = this.app.workspace.getLeavesOfType(chatViewType)[0];
       if (!leaf) return false;
-      if (!checking) leaf.view.reloadChat();
+      if (!checking) {
+        void this.revealChatPanel(leaf).then(view => view.reloadChat())
+          .catch(error => new Notice(error.message || 'Could not reload the ChatGPT panel.'));
+      }
       return true;
     } });
     this.addCommand({ id: 'cancel-note-draft', name: 'Cancel medical note draft', checkCallback: checking => {
@@ -1287,16 +1290,22 @@ module.exports = class MediNote extends Plugin {
   async openPanel({ fresh = false } = {}) {
     const workspace = this.app.workspace;
     let leaf = workspace.getLeavesOfType(chatViewType)[0];
+    const existing = Boolean(leaf);
     if (!leaf) {
       leaf = workspace.getRightLeaf(false);
       if (!leaf) throw new Error('Could not open the right sidebar.');
       await leaf.setViewState({ type: chatViewType, active: true });
-    } else if (fresh) {
-      leaf.view.openNewChat();
     }
-    await workspace.revealLeaf(leaf);
-    if (leaf.view.getViewType() !== chatViewType) throw new Error('Could not open the ChatGPT panel.');
+    const view = await this.revealChatPanel(leaf);
+    if (fresh && existing && !this.job) view.openNewChat();
     return leaf;
+  }
+
+  async revealChatPanel(leaf) {
+    // A saved sidebar tab can be a placeholder until Obsidian reveals it.
+    await this.app.workspace.revealLeaf(leaf);
+    if (!(leaf.view instanceof ChatGPTPanel)) throw new Error('Could not open the ChatGPT panel.');
+    return leaf.view;
   }
 
   async openChat(input, prompt, template) {
@@ -1312,7 +1321,7 @@ module.exports = class MediNote extends Plugin {
 
   watch(job) {
     job.timer = setTimeout(async () => {
-      if (this.job !== job || job.leaf.view?.getViewType() !== chatViewType) {
+      if (this.job !== job || !(job.leaf.view instanceof ChatGPTPanel)) {
         if (this.job === job) this.stopWatching();
         return;
       }
@@ -1422,7 +1431,9 @@ module.exports = class MediNote extends Plugin {
     job.reopened = true;
     job.effortApplied = false;
     job.enterSent = false;
-    if (!await onChatPage(frame, openFreshChat, null) && this.job === job) job.leaf.view.openNewChat();
+    if (!await onChatPage(frame, openFreshChat, null) && this.job === job && job.leaf.view instanceof ChatGPTPanel) {
+      job.leaf.view.openNewChat();
+    }
   }
 
   async importClipboard(job) {
@@ -1438,7 +1449,8 @@ module.exports = class MediNote extends Plugin {
 
   async importFinishedReply(leaf) {
     try {
-      if (leaf.view.conversation && leaf.view.lastImport === leaf.view.conversation) {
+      const view = await this.revealChatPanel(leaf);
+      if (view.conversation && view.lastImport === view.conversation) {
         new Notice('This ChatGPT conversation was already imported.');
         return;
       }
@@ -1450,7 +1462,7 @@ module.exports = class MediNote extends Plugin {
       }
       const note = readChatNote(responseMarkdown(response));
       if (!note) throw new Error('The panel has no finished Markdown note to import.');
-      if (!this.job) this.job = { leaf, topic: response.title || 'Medical Note', status: leaf.view.draftStatus };
+      if (!this.job) this.job = { leaf, topic: response.title || 'Medical Note', status: view.draftStatus };
       await this.saveNote(this.job, note, response.visuals ?? []);
     } catch (error) {
       new Notice(error.message || 'Could not import the finished note.');
