@@ -11,6 +11,7 @@ const api = 'https://api.github.com/repos/' + repository;
 const raw = 'https://raw.githubusercontent.com/' + repository;
 const defaultTemplate = 'disease-or-condition-study-note.md';
 const chatOrigin = 'https://chatgpt.com';
+const temporaryChatUrl = chatOrigin + '/?temporary-chat=true';
 const chatViewType = 'medical-note-chatgpt';
 const thinkingEfforts = ['Instant', 'Medium', 'High', 'Extra High', 'Pro'];
 
@@ -70,16 +71,18 @@ async function onChatPage(frame, action, parameters) {
   }
 }
 
-function sendInChat(prompt) {
+function sendInChat({ prompt, temporary }) {
   if (location.origin !== 'https://chatgpt.com') return 'unavailable';
   if (document.querySelector('[data-testid="login-button"], [data-testid="signup-button"]')
     || Array.from(document.querySelectorAll('header button')).some(button => /^log in$/i.test(button.textContent.trim()))) {
     return 'sign-in';
   }
   const normalize = text => text.replace(/[\s\u200B\u200E\u200F\uFEFF]/g, '');
-  if (/^\/(?:g\/[^/]+\/)?c\//.test(location.pathname)) {
-    const messages = document.querySelectorAll('[data-message-author-role="user"]');
-    const last = messages[messages.length - 1];
+  const messages = document.querySelectorAll('[data-message-author-role="user"],article[data-turn="user"]');
+  const last = messages[messages.length - 1];
+  const inTemporaryChat = Boolean(document.querySelector('[aria-label="Turn off temporary chat" i]'));
+  if (temporary !== inTemporaryChat) return 'chat-mode-mismatch';
+  if (last || /^\/(?:g\/[^/]+\/)?c\//.test(location.pathname)) {
     const fields = prompt.match(/^Topic or case:.*\r?\nProvince or territory:[^\r\n]*/m);
     return last && fields && normalize(last.textContent).includes(normalize(fields[0])) ? 'sent' : 'existing-chat';
   }
@@ -196,6 +199,73 @@ function readResponse() {
   const fields = 'input[type="number"],input[inputmode="numeric"],input[inputmode="decimal"],[role="spinbutton"]';
   const liveFields = [...markdown.querySelectorAll(fields)];
   const copiedFields = [...copy.querySelectorAll(fields)];
+  const widgetSelector = '[data-d-component="card"],[data-d-component="grid"],form,[role="form"]';
+  const widgets = [...markdown.querySelectorAll(widgetSelector)];
+  const widgetCopies = [...copy.querySelectorAll(widgetSelector)];
+  const widgetSnapshots = [];
+  const controlsSelector = 'input:not([type="hidden"]),select,textarea,[role="spinbutton"],[role="slider"],[role="radio"],[role="checkbox"],[role="switch"]';
+  const headingSelector = '[data-d-component="title"],h1,h2,h3,h4,h5,h6,[role="heading"]';
+  for (const [index, card] of widgets.entries()) {
+    const clonedCard = widgetCopies[index];
+    const previous = card.previousElementSibling;
+    const external = previous?.matches(headingSelector) ? previous
+      : previous?.previousElementSibling?.matches(headingSelector) && card.matches('[data-d-component="grid"]') ? previous.previousElementSibling
+        : previous?.matches('p,[data-d-component="text"]') && (previous.innerText || previous.textContent).trim().length <= 150 ? previous : null;
+    const titleNode = [...card.children].find(child => child.matches(headingSelector))
+      ?? (card.firstElementChild?.matches('[data-d-component="caption"]') ? card.firstElementChild : null) ?? external;
+    if (!copy.contains(clonedCard) || !titleNode || card.closest('[aria-hidden="true"]') || card.querySelector('iframe,canvas,table')) continue;
+    const title = titleNode.innerText?.trim() || titleNode.textContent.trim();
+    const controls = [...card.querySelectorAll(controlsSelector)].filter(control => !control.closest('[aria-hidden="true"]'));
+    const layout = card.matches('[data-d-component="grid"]') || card.querySelector('[data-d-component="grid"],[data-d-component="chart"],[data-d-component="bar"],[data-d-component="stat"],[role="progressbar"]')
+      || card.querySelectorAll('[data-d-component="row"],[data-d-component="box"]').length >= 2;
+    const bodyText = card.innerText || card.textContent;
+    if (!title || (!controls.length && (!layout || (bodyText.match(/(?:[<>≤≥]\s*\d|\d[.,\d]*\s*(?:%|kg|g\/day|points?\b))/g) ?? []).length < 2))) continue;
+
+    const choice = control => /^(?:checkbox|radio|switch)$/.test(control.getAttribute('role') || control.type);
+    const checked = control => control.checked || control.getAttribute('aria-checked') === 'true';
+    const untouched = controls.length > 0 && controls.every(control => choice(control) && !checked(control));
+    const blocks = [];
+    const children = [...card.children].flatMap(child => child.matches('[data-d-component="grid"]') && !child.querySelector(controlsSelector) ? [...child.children] : [child]);
+    for (const child of children) {
+      if (child === titleNode || child.hidden || child.matches('svg,img,[aria-hidden="true"]')) continue;
+      const text = child.innerText ?? child.textContent;
+      const lines = text.split(/\n+/).map(line => line.trim()).filter(Boolean);
+      if (lines.length === 1 && /^reset\b/i.test(lines[0]) && (child.matches('button') || child.querySelector('button'))) continue;
+      if (untouched && /^(?:total|partial)(?: score| points)?\b/i.test(lines[0] ?? '') && lines.some(line => /^0\s*\/\s*\d+/.test(line))) continue;
+      const containedFields = controls.filter(control => child === control || child.contains(control));
+      for (const control of containedFields) {
+        const label = control.labels?.[0]?.innerText || control.getAttribute('aria-label')
+          || control.getAttribute('aria-labelledby')?.split(/\s+/).map(id => document.getElementById(id)?.innerText).filter(Boolean).join(' ')
+          || (child.previousElementSibling?.matches('label') ? child.previousElementSibling.innerText : '');
+        if (choice(control)) {
+          if (label && !text.includes(label)) lines.push(label);
+          if (checked(control) && label) lines.push('Selected: ' + label);
+        } else {
+          const value = control.selectedOptions?.[0]?.textContent ?? control.getAttribute('aria-valuetext') ?? control.value ?? control.getAttribute('aria-valuenow');
+          if (value != null && String(value).trim()) {
+            const labelIndex = label ? lines.indexOf(label.trim()) : -1;
+            const valueText = (label ? label.trim() + ': ' : '') + value;
+            if (labelIndex >= 0) lines[labelIndex] = valueText;
+            else lines.push(valueText);
+          }
+          if (control.matches('select')) lines.push('Options: ' + [...control.options].map(option => option.textContent.trim()).join(' · '));
+        }
+      }
+      if (lines.length) blocks.push(lines);
+    }
+    if (!blocks.length || title.length + blocks.flat().join(' ').length > 12_000) continue;
+    const marker = 'OBSIDIANCHATWIDGET' + widgetSnapshots.length + 'PLACEHOLDER';
+    widgetSnapshots.push({ marker, title, blocks, interactive: controls.length > 0, untouched });
+    const heading = document.createElement(/^H[2-6]$/.test(titleNode.tagName) ? titleNode.tagName : 'strong');
+    heading.textContent = title;
+    const markerNode = document.createElement('p');
+    markerNode.textContent = marker;
+    const figures = [...clonedCard.querySelectorAll('img,svg')].filter(element => !element.closest('button,[aria-hidden="true"]'));
+    const citations = [...clonedCard.querySelectorAll('a[href]')].filter(link => /^https?:\/\//i.test(link.href) && link.textContent.trim());
+    const links = document.createElement('p');
+    citations.forEach((link, i) => { if (i) links.append(' · '); links.append(link.cloneNode(true)); });
+    clonedCard.replaceWith(...(titleNode === external ? [] : [heading]), markerNode, ...figures, ...(citations.length ? [links] : []));
+  }
   const calculators = new Set();
   for (const [index, field] of liveFields.entries()) {
     let card = field.parentElement;
@@ -278,7 +348,7 @@ function readResponse() {
     math.replaceWith(replacement);
   }
   copy.querySelectorAll('button,[aria-hidden="true"]').forEach(element => element.remove());
-  return { html: copy.innerHTML, title: markdown.querySelector('h1')?.textContent, visuals, equations };
+  return { html: copy.innerHTML, title: markdown.querySelector('h1')?.textContent, visuals, equations, widgetSnapshots };
 }
 
 async function visualBounds(marker) {
@@ -330,8 +400,11 @@ function responseMarkdown(response) {
       image.replaceWith(pre);
     } catch { /* Leave malformed image data visible for manual recovery. */ }
   }
-  const markdown = normalizeRenderedMarkdown(htmlToMarkdown(fragment.content))
+  let markdown = normalizeRenderedMarkdown(htmlToMarkdown(fragment.content))
     .replace(/OBSIDIANCHATEQUATION(\d+)PLACEHOLDER/g, (marker, index) => response.equations?.[index] ?? marker);
+  for (const widget of response.widgetSnapshots ?? []) {
+    markdown = markdown.replace(widget.marker, () => '\n\n```svg\n' + widgetSnapshotSvg(widget) + '\n```\n\n');
+  }
   return readChatNote(markdown) || (response.title ? readChatNote('# ' + response.title.trim() + '\n\n' + markdown) : '');
 }
 
@@ -397,7 +470,7 @@ class ChatGPTPanel extends ItemView {
   getState() {
     const job = this.plugin.job;
     return { conversation: this.conversation ?? '', lastImport: this.lastImport ?? '',
-      pendingTopic: job?.leaf === this.leaf && job.sent ? job.topic : '' };
+      pendingTopic: this.conversation && job?.leaf === this.leaf && job.sent ? job.topic : '' };
   }
 
   async setState(state, result) {
@@ -431,13 +504,19 @@ class ChatGPTPanel extends ItemView {
   }
 
   reloadChat() {
+    if (this.temporary && this.plugin.job?.leaf === this.leaf) {
+      new Notice('Finish or cancel the temporary draft before reloading ChatGPT.');
+      return;
+    }
     this.error.empty();
-    try { this.frame.reload(); } catch { this.openNewChat(this.conversation || undefined); }
+    try { this.frame.reload(); } catch { this.openNewChat(this.temporary ? temporaryChatUrl : this.conversation || undefined); }
   }
 
   openNewChat(url = chatOrigin + '/') {
     this.guest.empty();
     this.error.empty();
+    this.temporary = url === temporaryChatUrl;
+    this.lastTemporaryImport = '';
     // Adapted from Smart Chat's sc_chatgpt.obsidian.js. See LICENSE.smart-chat.
     const frame = this.guest.createEl('webview', { attr: { 'aria-label': 'ChatGPT' } });
     frame.setAttribute('allowpopups', '');
@@ -451,7 +530,7 @@ class ChatGPTPanel extends ItemView {
     });
     frame.addEventListener('dom-ready', () => this.error.empty());
     const remember = event => {
-      const current = conversationUrl(event.url);
+      const current = this.temporary ? '' : conversationUrl(event.url);
       if (current && current !== this.conversation) {
         this.conversation = current;
         this.app.workspace.requestSaveLayout();
@@ -460,7 +539,7 @@ class ChatGPTPanel extends ItemView {
     frame.addEventListener('did-navigate', remember);
     frame.addEventListener('did-navigate-in-page', remember);
     this.frame = frame;
-    this.conversation = conversationUrl(url);
+    this.conversation = this.temporary ? '' : conversationUrl(url);
     frame.setAttribute('src', url);
   }
 
@@ -480,9 +559,8 @@ class GenerateNoteModal extends Modal {
   onOpen() {
     this.setTitle('Generate medical note');
     let topic = '';
-    let region = '';
+    let { region, effort, temporary } = this.plugin.generatorPreferences;
     let template = '';
-    let effort = '';
     let catalog;
     new Setting(this.contentEl).setName('Topic')
       .addText(text => {
@@ -491,14 +569,17 @@ class GenerateNoteModal extends Modal {
         text.inputEl.focus();
       });
     new Setting(this.contentEl).setName('Province or territory')
-      .addText(text => text.setPlaceholder('Canada').onChange(value => { region = value.trim(); }));
+      .addText(text => text.setPlaceholder('Canada').setValue(region).onChange(value => { region = value.trim(); }));
     let dropdown;
     new Setting(this.contentEl).setName('Template').addDropdown(control => { dropdown = control; });
     new Setting(this.contentEl).setName('Thinking effort').addDropdown(control => {
       control.addOption('', 'Keep ChatGPT’s current setting');
       for (const option of thinkingEfforts) control.addOption(option, option);
-      control.onChange(value => { effort = value; });
+      control.setValue(effort).onChange(value => { effort = value; });
     });
+    new Setting(this.contentEl).setName('Temporary Chat')
+      .setDesc('Keep the draft out of ChatGPT history.')
+      .addToggle(control => control.setValue(temporary).onChange(value => { temporary = value; }));
     const status = this.contentEl.createDiv({ cls: 'setting-item-description', attr: { role: 'status' } });
     let busy = false;
     const submit = async () => {
@@ -514,7 +595,8 @@ class GenerateNoteModal extends Modal {
           requestUrl(source + '/templates/' + template).then(response => response.text),
         ]);
         if (!this.modalEl.isConnected) return;
-        await this.plugin.openChat({ topic, region, effort }, prompt, blankNote);
+        await this.plugin.openChat({ topic, region, effort, temporary }, prompt, blankNote);
+        void this.plugin.rememberGeneratorPreferences({ region, template, effort, temporary });
         this.close();
       } catch (error) {
         status.setText(error.message || 'Could not open ChatGPT.');
@@ -529,7 +611,8 @@ class GenerateNoteModal extends Modal {
       try {
         catalog = await templateCatalog();
         for (const file of catalog.templates) dropdown.addOption(file, templateLabel(file));
-        template = catalog.templates.includes(defaultTemplate) ? defaultTemplate : catalog.templates[0];
+        const previous = this.plugin.generatorPreferences.template;
+        template = [previous, defaultTemplate, catalog.templates[0]].find(file => catalog.templates.includes(file));
         dropdown.setValue(template).onChange(value => { template = value; });
         dropdown.setDisabled(false);
         status.setText('Press Enter or ⌘Enter to send your GitHub prompt and template in a new ChatGPT conversation.');
@@ -584,7 +667,7 @@ function propertyValues(value) {
   if (Array.isArray(value)) return value.flatMap(propertyValues);
   if (value == null || typeof value === 'object') return [];
   if (typeof value !== 'string') return [String(value)];
-  const text = plainLabel(value);
+  const text = plainLabel(value).replace(/^(\[[\s\S]*\])(?:\*\*|__)$/, '$1');
   if (!text) return [];
   if (text.startsWith('[') && text.endsWith(']')) {
     try {
@@ -630,7 +713,8 @@ function readSplitAliasList(lines, start, insideFrontMatter = false) {
 
 function readLooseProperties(lines, start, insideFrontMatter = false) {
   const line = plainLabel(lines[start].trim().replace(/^---[ \t]+(?=aliases?\s*:)/i, '')
-    .replace(/^#{1,6}\s+/, '').replace(/^[-+]\s+/, ''))
+    .replace(/^#{1,6}\s+/, '').replace(/^[-+]\s+/, '')
+    .replace(/(\*\*|__)((?:aliases?|tags?)\s*:\s*\[[^\]]*\])\1/gi, '$2'))
     .replace(/(?:\*\*|__)(aliases?|tags?|title)(?:\*\*|__)?\s*:(?:\*\*|__)?/gi, '$1:');
   const quoteOrList = /\[[^\]]*\]|"(?:\\.|[^"\\])*"|'(?:''|[^'])*'/g;
   const protectedText = line.replace(quoteOrList, match => ' '.repeat(match.length));
@@ -965,14 +1049,78 @@ function escapeSvgText(text) {
   return text.replace(/[&<>]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[char]);
 }
 
+function widgetSnapshotSvg({ title, blocks, interactive, untouched }) {
+  const escape = escapeSvgText;
+  const width = 720;
+  const measure = document.createElement('canvas').getContext('2d');
+  const wrap = (line, font) => {
+    if (measure) measure.font = font + ' system-ui';
+    const rows = [];
+    let text = '';
+    for (const word of line.split(/\s+/)) {
+      const next = text ? text + ' ' + word : word;
+      if (text && (measure ? measure.measureText(next).width > width - 48 : next.length > 72)) {
+        rows.push(text);
+        text = word;
+      } else text = next;
+    }
+    if (text) rows.push(text);
+    return rows;
+  };
+  let y = 39;
+  const render = (line, size, weight, color) => wrap(line, `${weight} ${size}px`).map(part => {
+    const markup = `<text x="24" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}">${escape(part)}</text>`;
+    y += size + 6;
+    return markup;
+  }).join('');
+  const shapes = [render(title, 22, 700, '#f4f5f7')];
+  if (interactive) shapes.push(render(untouched ? 'Static reference · no options selected' : 'Static snapshot · displayed inputs and results', 14, 500, '#adc8e9'));
+  for (const lines of blocks) {
+    y += 8;
+    const first = lines[0];
+    const alternate = lines.length === 2 && /^[+−-]?\d+(?:[.,]\d+)?(?:\s*%)?$/.test(lines[1]);
+    if (alternate && first.length + lines[1].length < 70) shapes.push(render(first + '   ·   ' + lines[1], 16, 500, '#f4f5f7'));
+    else for (const [i, line] of lines.entries()) shapes.push(render(line, 16, i === 0 && lines.length > 1 ? 650 : 400, '#f4f5f7'));
+  }
+  return `<svg viewBox="0 0 ${width} ${y}" width="${width}" height="${y}" role="img" aria-labelledby="title desc">
+  <title id="title">${escape(title)}</title><desc id="desc">${escape(blocks.map(lines => lines.join(' ')).join('. '))}</desc>
+  <rect width="${width}" height="${y}" rx="8" fill="#202226"/>
+  <g font-family="system-ui, sans-serif">${shapes.join('')}</g>
+</svg>`;
+}
+
 function flattenedScoreCard(lines, start) {
   const heading = lines[start].match(/^(#{1,6})[ \t]+(.+)$/);
-  if (!heading || !/\bcalculator\b/i.test(heading[2])) return null;
+  if (!heading || !/\b(?:calculator|score)\b/i.test(heading[2])) return null;
   const title = plainLabel(heading[2]);
   const entries = lines.slice(start + 1, start + 200).flatMap((line, offset) =>
     line.trim() ? [{ text: line.trim().replace(/^\\(?=[<>+])/, ''), index: start + offset + 1 }] : []);
   const score = /^[+−-][ \t]*\d{1,4}$/;
   const shortLabel = text => text && text.length <= 60 && !/^(?:[#|]|>\s|[-*+]\s|!\[|\[\^)/.test(text) && !score.test(text);
+
+  // Checkbox-based scores flatten to criterion/point pairs and an initial total.
+  const criteria = [];
+  let nextCriterion = 0;
+  while (nextCriterion < entries.length) {
+    const text = entries[nextCriterion].text;
+    const combined = text.match(/^(.+?)\s+(\+[ \t]*\d{1,4})$/);
+    const label = combined?.[1] ?? text;
+    const points = (combined?.[2] ?? entries[nextCriterion + 1]?.text)?.replace(/[ \t]/g, '');
+    if (!shortLabel(label) || !/^\+[1-9]\d{0,3}$/.test(points ?? '')) break;
+    criteria.push({ label: plainLabel(label), points });
+    nextCriterion += combined ? 1 : 2;
+  }
+  const total = plainLabel(entries[nextCriterion + 1]?.text.replace(/^#{1,6}\s+/, '') ?? '')
+    .replace(/[*_\s]/g, '').match(/^0\/(\d{1,5})$/);
+  if (criteria.length >= 3 && /^total(?: score)?$/i.test(plainLabel(entries[nextCriterion]?.text ?? ''))
+    && Number(total?.[1]) === criteria.reduce((sum, row) => sum + Number(row.points), 0)) {
+    let end = nextCriterion + 1;
+    if (/^(?:very )?low risk$/i.test(plainLabel(entries[end + 1]?.text ?? ''))
+      && /^reassess clinical findings$/i.test(plainLabel(entries[end + 2]?.text ?? ''))) end += 2;
+    return { title, groups: [{ label: 'Criteria', options: criteria }], maximum: total[1], end: entries[end].index };
+  }
+
+  if (!/\bcalculator\b/i.test(title)) return null;
 
   function groupAt(start) {
     const label = entries[start]?.text;
@@ -1015,7 +1163,7 @@ function flattenedScoreCard(lines, start) {
   return { title, groups, subtitle: first ? entries[0].text : '', end: entries[next - 1].index, remainder };
 }
 
-function scoreCardSvg({ title, groups }) {
+function scoreCardSvg({ title, groups, maximum }) {
   let top = 34;
   const sections = groups.map(({ label, options }) => {
     const header = `<text x="28" y="${top + 16}" fill="#a8ceff" font-weight="600">${escapeSvgText(label)}</text>`;
@@ -1027,13 +1175,15 @@ function scoreCardSvg({ title, groups }) {
     return header + rows + `<path d="M28 ${top}H612" stroke="#4b5058"/>`;
   }).join('');
   const description = groups.map(({ label, options }) =>
-    label + ': ' + options.map(option => option.label + ' ' + option.points).join(', ')).join('. ');
-  const height = top + 14;
+    label + ': ' + options.map(option => option.label + ' ' + option.points).join(', ')).join('. ')
+    + (maximum ? `. Maximum score ${maximum}.` : '');
+  const height = top + (maximum ? 48 : 14);
   return `<svg viewBox="0 0 640 ${height}" width="640" height="${height}" role="img" aria-labelledby="title desc">
   <title id="title">${escapeSvgText(title)}</title><desc id="desc">${escapeSvgText(description)}</desc>
   <rect width="640" height="${height}" rx="8" fill="#202226"/>
   <g fill="#f1f2f4" font-family="system-ui, sans-serif" font-size="16">
     <text x="612" y="23" text-anchor="end" fill="#c9cdd3">Points</text>${sections}
+    ${maximum ? `<text x="28" y="${top + 30}" font-weight="600">Maximum score</text><text x="612" y="${top + 30}" text-anchor="end">${maximum}</text>` : ''}
   </g>
 </svg>`;
 }
@@ -1392,7 +1542,14 @@ async function requestImage(url) {
 }
 
 module.exports = class MediNote extends Plugin {
-  onload() {
+  async onload() {
+    const saved = await this.loadData().catch(() => null);
+    this.generatorPreferences = {
+      region: typeof saved?.region === 'string' ? saved.region : '',
+      template: typeof saved?.template === 'string' ? saved.template : defaultTemplate,
+      effort: thinkingEfforts.includes(saved?.effort) ? saved.effort : '',
+      temporary: saved?.temporary !== false,
+    };
     this.preparing = new Set();
     this.addCommand({
       id: 'prepare-current-note',
@@ -1454,6 +1611,12 @@ module.exports = class MediNote extends Plugin {
     this.stopWatching();
   }
 
+  async rememberGeneratorPreferences(preferences) {
+    this.generatorPreferences = preferences;
+    try { await this.saveData(preferences); }
+    catch { new Notice('Could not save the medical note preferences.'); }
+  }
+
   stopWatching() {
     const previous = this.job;
     clearTimeout(this.job?.timer);
@@ -1471,17 +1634,16 @@ module.exports = class MediNote extends Plugin {
     }
   }
 
-  async openPanel({ fresh = false } = {}) {
+  async openPanel({ fresh = false, temporary = false } = {}) {
     const workspace = this.app.workspace;
     let leaf = workspace.getLeavesOfType(chatViewType)[0];
-    const existing = Boolean(leaf);
     if (!leaf) {
       leaf = workspace.getRightLeaf(false);
       if (!leaf) throw new Error('Could not open the right sidebar.');
       await leaf.setViewState({ type: chatViewType, active: true });
     }
     const view = await this.revealChatPanel(leaf);
-    if (fresh && existing && !this.job) view.openNewChat();
+    if (fresh && !this.job) view.openNewChat(temporary ? temporaryChatUrl : undefined);
     return leaf;
   }
 
@@ -1495,9 +1657,10 @@ module.exports = class MediNote extends Plugin {
   async openChat(input, prompt, template) {
     if (this.job) throw new Error('A medical note is already in progress.');
     const message = makePrompt(input, prompt, template);
-    const leaf = await this.openPanel({ fresh: true });
+    const temporary = input.temporary ?? this.generatorPreferences.temporary;
+    const leaf = await this.openPanel({ fresh: true, temporary });
     if (this.job) throw new Error('A medical note is already in progress.');
-    const job = { leaf, topic: input.topic, effort: input.effort, prompt: message, status: leaf.view.draftStatus };
+    const job = { leaf, topic: input.topic, effort: input.effort, temporary, prompt: message, status: leaf.view.draftStatus };
     this.job = job;
     job.status.setText('Opening a new ChatGPT conversation…');
     this.watch(job);
@@ -1562,12 +1725,13 @@ module.exports = class MediNote extends Plugin {
       }
       job.effortApplied = true;
     }
-    let result = await onChatPage(frame, sendInChat, job.prompt);
+    const send = { prompt: job.prompt, temporary: job.temporary };
+    let result = await onChatPage(frame, sendInChat, send);
     if (this.job !== job) return;
     if (result === 'ready') {
       try {
         frame.focus();
-        result = await onChatPage(frame, sendInChat, job.prompt);
+        result = await onChatPage(frame, sendInChat, send);
         if (this.job !== job) return;
         if (result === 'ready') {
           await frame.insertText(job.prompt);
@@ -1584,7 +1748,7 @@ module.exports = class MediNote extends Plugin {
     }
     if (result === 'filled' && typeof frame.sendInputEvent === 'function' && !job.enterSent) {
       frame.focus();
-      result = await onChatPage(frame, sendInChat, job.prompt);
+      result = await onChatPage(frame, sendInChat, send);
       if (this.job !== job) return;
       if (result === 'filled') {
         try {
@@ -1603,6 +1767,7 @@ module.exports = class MediNote extends Plugin {
       unavailable: 'Waiting for the ChatGPT message field…',
       filled: 'Waiting for ChatGPT to accept the prepared prompt…',
       occupied: 'Clear the other text in the ChatGPT composer to send the prepared prompt.',
+      'chat-mode-mismatch': job.temporary ? 'Waiting for ChatGPT to confirm Temporary Chat…' : 'Waiting for a regular ChatGPT conversation…',
     };
     if (messages[result] && job.status.textContent !== messages[result]) job.status.setText(messages[result]);
   }
@@ -1615,8 +1780,8 @@ module.exports = class MediNote extends Plugin {
     job.reopened = true;
     job.effortApplied = false;
     job.enterSent = false;
-    if (!await onChatPage(frame, openFreshChat, null) && this.job === job && job.leaf.view instanceof ChatGPTPanel) {
-      job.leaf.view.openNewChat();
+    if ((job.temporary || !await onChatPage(frame, openFreshChat, null)) && this.job === job && job.leaf.view instanceof ChatGPTPanel) {
+      job.leaf.view.openNewChat(job.temporary ? temporaryChatUrl : undefined);
     }
   }
 
@@ -1646,6 +1811,10 @@ module.exports = class MediNote extends Plugin {
       }
       const note = readChatNote(responseMarkdown(response));
       if (!note) throw new Error('The panel has no finished Markdown note to import.');
+      if (view.temporary && view.lastTemporaryImport === createHash('sha256').update(note).digest('hex')) {
+        new Notice('This Temporary Chat reply was already imported.');
+        return;
+      }
       if (!this.job) this.job = { leaf, topic: response.title || 'Medical Note', status: view.draftStatus };
       await this.saveNote(this.job, note, response.visuals ?? []);
     } catch (error) {
@@ -1658,6 +1827,7 @@ module.exports = class MediNote extends Plugin {
     job.saving = true;
     clearTimeout(job.timer);
     job.status?.setText('Saving the note and its figures…');
+    const importKey = createHash('sha256').update(note).digest('hex');
     try {
       const vault = this.app.vault;
       if (!job.file) {
@@ -1688,7 +1858,8 @@ module.exports = class MediNote extends Plugin {
         job.status?.setText('The note is saved. Run Import finished ChatGPT reply to retry cleanup.');
         return;
       }
-      if (job.leaf?.view) job.leaf.view.lastImport = job.leaf.view.conversation;
+      if (job.leaf?.view?.temporary) job.leaf.view.lastTemporaryImport = importKey;
+      else if (job.leaf?.view) job.leaf.view.lastImport = job.leaf.view.conversation;
       await this.app.workspace.getLeaf('tab').openFile(job.file);
       this.stopWatching();
     } catch (error) {
