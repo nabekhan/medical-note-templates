@@ -894,6 +894,7 @@ function detachedCaption(lines, index, allowDiagnosisLabel) {
 }
 
 function cleanMarkupLine(line, stats) {
+  const heading = /^ {0,3}#{1,6}[ \t]+/.test(line);
   let cursor = 0;
   const segments = [];
   for (const code of line.matchAll(inlineCode)) {
@@ -903,6 +904,11 @@ function cleanMarkupLine(line, stats) {
   return segments.join('') + clean(line.slice(cursor), true);
 
   function clean(text, atEnd) {
+    // The rich-text converter can put separate bold spans on either side of a mnemonic initial.
+    if (heading) {
+      text = text.replace(/(?<![\\*])\*\*[^*\\]+(?:\*{4}[^*\\]+)+\*\*(?!\*)/g,
+        spans => spans.replace(/\*{4}/g, ''));
+    }
     return text.replace(remoteLink, (original, embed, alt, space, destination) => {
       const cleaned = withoutTracking(destination);
       const url = webUrl(cleaned);
