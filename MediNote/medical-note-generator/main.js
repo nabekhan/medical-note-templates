@@ -598,8 +598,39 @@ function propertyValues(value) {
   return [text];
 }
 
-function readLooseProperties(lines, start) {
-  const line = plainLabel(lines[start].trim().replace(/^#{1,6}\s+/, '').replace(/^[-+]\s+/, ''))
+function readSplitAliasList(lines, start, insideFrontMatter = false) {
+  const aliases = [];
+  const tags = [];
+  let readingTags = false;
+  let next = start;
+  for (; next < lines.length; next++) {
+    const line = lines[next].trim();
+    if (!line) continue;
+    const item = line.match(listItem)?.[1];
+    if (!readingTags) {
+      const tagMarker = (item ?? line).match(/^(?:(.+?)\s+)?tags?\s*:\s*$/i);
+      if (tagMarker && (item || !tagMarker[1])) {
+        if (tagMarker[1]) aliases.push(plainLabel(tagMarker[1]));
+        readingTags = true;
+      } else if (item) {
+        aliases.push(plainLabel(item));
+      } else break;
+    } else if (item && /^#?[\p{L}\p{N}_/-]+$/u.test(item)) {
+      tags.push(item);
+    } else break;
+  }
+  if (!readingTags || !tags.length) return null;
+  if (!insideFrontMatter && /^(?:---|\\---\\?)$/.test(lines[next]?.trim() ?? '')) {
+    next++;
+    while (lines[next]?.trim() === '') next++;
+  }
+  if (insideFrontMatter ? next !== lines.length : !/^#[ \t]+\S/.test(lines[next] ?? '')) return null;
+  return { aliases, tags, next };
+}
+
+function readLooseProperties(lines, start, insideFrontMatter = false) {
+  const line = plainLabel(lines[start].trim().replace(/^---[ \t]+(?=aliases?\s*:)/i, '')
+    .replace(/^#{1,6}\s+/, '').replace(/^[-+]\s+/, ''))
     .replace(/(?:\*\*|__)(aliases?|tags?|title)(?:\*\*|__)?\s*:(?:\*\*|__)?/gi, '$1:');
   const quoteOrList = /\[[^\]]*\]|"(?:\\.|[^"\\])*"|'(?:''|[^'])*'/g;
   const protectedText = line.replace(quoteOrList, match => ' '.repeat(match.length));
@@ -607,10 +638,12 @@ function readLooseProperties(lines, start) {
   if (!keys.length || keys[0].index !== 0) return null;
 
   let next = start + 1;
+  const split = /^aliases?$/i.test(keys.at(-1)[1]) ? readSplitAliasList(lines, next, insideFrontMatter) : null;
   const entries = keys.map((match, index) => {
     const key = match[1].toLowerCase();
     const valueStart = match.index + match[0].length;
     const text = line.slice(valueStart, keys[index + 1]?.index ?? line.length).trim();
+    if (split && index === keys.length - 1) return [key, [...propertyValues(text), ...split.aliases]];
     let value = text;
     if (!text && index === keys.length - 1 && key !== 'title') {
       let itemIndex = next;
@@ -624,6 +657,7 @@ function readLooseProperties(lines, start) {
     }
     return [key, value];
   });
+  if (split) return { entries: [...entries, ['tags', split.tags]], next: split.next };
   return { entries, next };
 }
 
@@ -667,7 +701,15 @@ function readHeader(input, basename) {
             .replace(/(?<!\\)\\[ \t]*$/, ''));
         }
         let parsed;
-        try { parsed = parseYaml(yamlLines.join('\n')); } catch { /* Try the loose metadata reader below. */ }
+        // YAML can treat an accidentally joined "tags:" marker as a mapping inside aliases.
+        if (yamlLines.some(entry => /^\s*[-*+]\s+\S.*\s+tags?\s*:\s*$/i.test(entry))) {
+          const first = yamlLines.findIndex(entry => entry.trim());
+          const loose = readLooseProperties(yamlLines, first, true);
+          if (loose?.next === yamlLines.length) parsed = Object.fromEntries(loose.entries);
+        }
+        if (!parsed) {
+          try { parsed = parseYaml(yamlLines.join('\n')); } catch { /* Try the loose metadata reader below. */ }
+        }
         if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
           Object.entries(parsed).forEach(([key, value]) => merge(key, value));
           hasFrontMatter = true;
@@ -678,7 +720,7 @@ function readHeader(input, basename) {
         let cursor = 0;
         while (cursor < yamlLines.length) {
           if (!yamlLines[cursor].trim()) { cursor++; continue; }
-          const loose = readLooseProperties(yamlLines, cursor);
+          const loose = readLooseProperties(yamlLines, cursor, true);
           if (!loose) break;
           repaired.push(...loose.entries);
           cursor = loose.next;
@@ -695,6 +737,15 @@ function readHeader(input, basename) {
       }
     }
 
+    if (hasFrontMatter && !title && properties.has('aliases') && listItem.test(line)) {
+      const split = readSplitAliasList(lines, index);
+      if (split?.aliases.length) {
+        merge('aliases', split.aliases);
+        merge('tags', split.tags);
+        index = split.next;
+        continue;
+      }
+    }
     const loose = readLooseProperties(lines, index);
     if (loose) {
       loose.entries.forEach(([key, value]) => merge(key, value));
@@ -987,6 +1038,8 @@ function flattenedBarChart(lines, start) {
   // A flattened grouped chart has a legend, then repeated category and value blocks.
   const entries = lines.slice(start + 1, start + 90).flatMap((line, offset) =>
     line.trim() ? [{ text: line.trim(), index: start + offset + 1 }] : []);
+  const singleSeries = singleSeriesBarChart(title, entries);
+  if (singleSeries) return singleSeries;
   const legend = entries.slice(0, 3).map(entry => entry.text);
   const firstLabel = legend.findIndex(text => /^\*\*[^*]+\*\*$/.test(text));
   const series = firstLabel >= 0 ? legend.slice(0, firstLabel) : legend;
@@ -1012,30 +1065,51 @@ function flattenedBarChart(lines, start) {
   return rows.length >= 2 ? { title, series, rows, end } : null;
 }
 
+function singleSeriesBarChart(title, entries) {
+  // ChatGPT can render the cohort details above a stack of label and percentage pairs.
+  const subtitle = /\bn\s*=\s*[0-9][0-9,]*\b/i.test(entries[0]?.text ?? '') ? entries[0].text : '';
+  const rows = [];
+  let end;
+  for (let index = subtitle ? 1 : 0; index + 1 < entries.length; index += 2) {
+    const label = plainLabel(entries[index].text);
+    const value = entries[index + 1].text.match(/^(\d{1,3}(?:\.\d+)?)\s*%$/);
+    if (!/^[\p{L}][\p{L}\p{N} &/,()’.'-]{0,49}$/u.test(label) || !value || Number(value[1]) > 100) break;
+    rows.push({ label, numbers: [Number(value[1])], values: [value[0]] });
+    end = entries[index + 1].index;
+  }
+  if (rows.length < 3 || rows.length > 12) return null;
+  const total = rows.reduce((sum, row) => sum + row.numbers[0], 0);
+  if (!subtitle && Math.abs(total - 100) > 1) return null;
+  return { title, subtitle, series: [], rows, end };
+}
+
 function barChartSvg({ title, series, rows }) {
   const xml = escapeSvgText;
   const colors = ['#ed9a76', '#82b7fa', '#aacd83'];
   const numbers = rows.flatMap(row => row.numbers);
   const minimum = Math.min(0, ...numbers);
-  const maximum = Math.max(0, ...numbers);
+  const maximum = series.length ? Math.max(0, ...numbers) : 100;
   const x = value => 24 + 460 * ((value - minimum) / ((maximum - minimum) || 1));
   const baseline = x(0);
-  const groupHeight = 34 + series.length * 30;
-  const height = 53 + groupHeight * rows.length;
+  const rowCount = series.length || 1;
+  const groupHeight = 34 + rowCount * 30;
+  const firstGroup = series.length ? 52 : 16;
+  const height = firstGroup + groupHeight * rows.length + 1;
   const legend = series.map((label, index) => {
     const left = 24 + index * 192;
     return `<rect x="${left}" y="21" width="12" height="12" fill="${colors[index]}"/><text x="${left + 20}" y="32">${xml(label)}</text>`;
   }).join('');
   const groups = rows.map((row, index) => {
-    const top = 52 + index * groupHeight;
+    const top = firstGroup + index * groupHeight;
     const bars = row.numbers.map((number, column) => {
       const y = top + 25 + column * 30;
       const left = x(number);
       return `<rect x="${Math.min(left, baseline)}" y="${y}" width="${Math.abs(left - baseline)}" height="14" rx="2" fill="${colors[column]}"/><text x="504" y="${y + 12}">${xml(row.values[column])}</text>`;
     }).join('');
-    return `<text x="24" y="${top + 12}" font-weight="600">${xml(row.label)}</text><path d="M${baseline} ${top + 21}v${series.length * 30 - 10}" stroke="#8b929c"/>${bars}`;
+    return `<text x="24" y="${top + 12}" font-weight="600">${xml(row.label)}</text><path d="M${baseline} ${top + 21}v${rowCount * 30 - 10}" stroke="#8b929c"/>${bars}`;
   }).join('');
-  const description = rows.map(row => row.label + ': ' + row.values.map((value, index) => series[index] + ' ' + value).join(', ')).join('. ');
+  const description = rows.map(row => row.label + ': ' + row.values.map((value, index) =>
+    series[index] ? series[index] + ' ' + value : value).join(', ')).join('. ');
   return `<svg viewBox="0 0 630 ${height}" width="630" height="${height}" role="img" aria-labelledby="title desc">
   <title id="title">${xml(title)}</title><desc id="desc">${xml(description)}</desc>
   <rect width="630" height="${height}" rx="8" fill="#202226"/>
@@ -1152,7 +1226,9 @@ function cleanMarkup(markdown, existing = '', assets = []) {
     if (chart) {
       const svg = captureSvg(barChartSvg(chart), assets);
       if (svg) {
-        output.push(line, '', svg);
+        output.push(line, '');
+        if (chart.subtitle) output.push(cleanMarkupLine(chart.subtitle, stats), '');
+        output.push(svg);
         index = chart.end;
         continue;
       }
